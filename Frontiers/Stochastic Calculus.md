@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 last_checked: 2026-11-17
 tags: [strange-calculi, stochastic-calculus, probability, finance]
 sources: [mathunion.org, ocw.mit.edu]
@@ -44,6 +44,7 @@ In 2006 Itô became the first winner of the **Gauss Prize** for applications of 
 ## Next stop
 
 - [[Black-Scholes Equation]]: the most famous application
+- [[Rough Paths]]: how Terry Lyons made the theory work path by path
 - [[Fractional Calculus]]: a different way of stretching the derivative
 - [[SIR Epidemic Model]]: a deterministic model that stochastic versions add noise to
 - [[Diffusion Models]]: SDEs at work in generative AI

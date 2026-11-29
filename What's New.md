@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-11-29
+- **Calculus by multiplication.** New [[Frontiers]] note: [[Quantum Calculus]]. Step from *x* to *qx* instead of *x* + *h*, and the power rule gives [*n*]_q = 1 + *q* + ... + *q*ⁿ⁻¹ in place of *n*. The matching integral, the Jackson integral, is a Riemann sum on a geometric grid. It is named for F. H. Jackson, a Royal Navy chaplain who spent decades on q-analogues, and whose work was little appreciated in his lifetime. This fills the last "still to map" gap among the Strange calculi.
+- **The area a random path sweeps.** New note: [[Rough Paths]]. Itô's calculus works on average but not path by path. Terry Lyons' 1990s fix is to feed equations the path plus its iterated integrals. It led to Hairer's regularity structures (Fields Medal, 2014) and to "signatures," a way to turn data streams into machine-learning features.
+- **Tuning the thermostat formula.** [[PID Controller]] adds the Ziegler-Nichols rules (1942): the first recipe for setting the three dials, from Taylor Instrument Companies research, per Bennett's 1993 history.
+- **Also:** [[Fractional Calculus]] adds where research is heading (a 2021 survey preprint on groundwater, turbulence, and unusual materials). The [[Glossary]] adds *q-analog* and *signature (of a path)*. [[People]] lists Jackson and Lyons. Trail 9 in [[Rabbit Holes]] gets two new stops.
 
 ## 2026-11-28
 - **The formula inside your thermostat.** New [[Applications]] note: [[PID Controller]]. Push back on the error now (P), the error piled up so far (I, an integral), and where it is heading (D, a derivative). Nicolas Minorsky worked it out in 1922 for automatic ship steering and tested it on the battleship USS *New Mexico*. Åström and Hägglund write that more than 95% of process-control loops are PID type. The Applications hub gets an Engineering shelf.

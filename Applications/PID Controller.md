@@ -1,10 +1,10 @@
 ---
 type: application
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 last_checked: 2026-11-28
 tags: [engineering, control, feedback, derivatives, integrals, history]
-sources: [ieeexplore (Bennett 1984, via ntnu.no), Åström & Hägglund 2006 (via ntnu.no), fbswiki.org]
+sources: [ieeexplore (Bennett 1984 and 1993, via ntnu.no), Åström & Hägglund 2006 (via ntnu.no), fbswiki.org]
 ---
 
 # PID Controller
@@ -28,6 +28,7 @@ Tuning the three dials *K*ₚ, *K*ᵢ, *K*_d is the craft. Too much P or I and t
 - **1922.** Nicolas Minorsky published "Directional stability of automatically steered bodies," an analysis of automatic ship steering for the US Navy. According to control historian S. Bennett (*IEEE Control Systems Magazine*, 1984), Minorsky started from how a good helmsman behaves, and turned "properly timed" rudder action into the three-term rule.
 - **1923.** He tested it on the battleship USS *New Mexico* (reported only in 1930). Bennett writes that the first version settled into a ±2° wobble, and Minorsky added acceleration control while at sea.
 - **Commercial loser, theoretical winner.** The Sperry company's system won in the market. A Sperry director called its check-helm method "frankly a dodge." Minorsky's paper stayed little known outside naval engineering for years. Industrial three-term controllers are said to start with the Taylor Instrument Company in 1936 (Bennett reports this as a claim).
+- **1939-1943: tuning by recipe.** By 1939 the Taylor and Foxboro companies both sold pneumatic controllers with all three actions, but there was no established way to set the dials. According to Bennett's 1993 history, Taylor ran an extensive study that produced two papers by J. G. Ziegler and N. B. Nichols (*Trans. ASME*, 1942 and 1943). These gave rules for choosing the settings from simple tests on the plant, one with the loop open and one with it closed. Bennett writes that the **Ziegler-Nichols rules** stayed in use, with alternatives from Cohen and Coon (1950s) preferred for some kinds of plant.
 
 ## How common is it?
 
@@ -36,6 +37,7 @@ Karl Åström and T. Hägglund (*Advanced PID Control*, 2006) write that in proc
 ## Go deeper
 
 - [Feedback Systems](https://fbswiki.org/wiki/index.php/Feedback_Systems:_An_Introduction_for_Scientists_and_Engineers), Karl Åström and Richard Murray (2nd ed., Princeton University Press): free PDF from the authors' site; Chapter 11 is "PID Control." Assumes differential equations.
+- [Development of the PID Controller](https://skoge.folk.ntnu.no/puublications_others/1993_Bennett_Development_of_the_PID_controller.pdf), S. Bennett, *IEEE Control Systems* (1993): the 1939 controllers and the Ziegler-Nichols story; scanned PDF on the same NTNU site.
 - [Nicolas Minorsky and the Automatic Steering of Ships](https://skoge.folk.ntnu.no/puublications_others/1984_Bennett-PID%20history.pdf), S. Bennett, *IEEE Control Systems Magazine* (1984): scanned PDF of the history, hosted on an NTNU course site.
 
 ## Next stop

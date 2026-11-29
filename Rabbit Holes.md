@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Rabbit Holes
@@ -89,8 +89,9 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 2. [[Fractional Calculus]]: a half derivative, and a 1695 letter calling it a paradox
 3. [[Nonstandard Analysis]]: the infinitesimals Berkeley mocked, made rigorous
 4. [[Stochastic Calculus]]: calculus on a path with no slope anywhere
-5. [[Black-Scholes Equation]]: where random-path calculus went to Wall Street
+5. [[Rough Paths]]: random-path calculus rebuilt, by tracking the area a path sweeps
 6. [[Discrete Calculus]]: no infinitely small steps at all, just steps of 1
+7. [[Quantum Calculus]]: steps that multiply, and a power rule where 3 becomes 1 + *q* + *q*²
 
 ## Trail 10: Calculus before calculus
 
@@ -151,5 +152,5 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 ## Trails we want to build
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]]; see also Trail 12)
-- **Strange calculi, part 2:** q-calculus (discrete calculus joined Trail 9)
+- **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
 - **Calculus before calculus, part 2:** Cavalieri, Fermat (Ibn al-Haytham joined Trail 10)

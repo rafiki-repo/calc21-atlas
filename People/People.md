@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-26
+updated: 2026-11-29
 ---
 
 # People
@@ -20,6 +20,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 ## Builders of the toolkit
 - [[Kiyosi Ito|Kiyosi Itô]] (1915–2008): founder of stochastic calculus, first Gauss Prize winner (2006)
 - Abraham Robinson: made infinitesimals rigorous in the 1960s. See [[Nonstandard Analysis]]
+- F. H. Jackson (1870–1960): Navy chaplain and parish priest who built much of q-calculus. See [[Quantum Calculus]]
+- Terry Lyons (Oxford): created rough path theory in the 1990s; now works on signature methods for data. See [[Rough Paths]]
 
 ## Today's voices
 ### Researchers

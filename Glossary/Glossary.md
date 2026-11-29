@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 sources: unverified-seed
 ---
 
@@ -135,6 +135,11 @@ An "infinite polynomial" a₀ + a₁x + a₂x² + ..., such as the series for si
 ### Proof assistant
 Software, such as Lean, that checks proofs step by step against strict logical rules. It confirms the logic, but not whether the statement says what was intended. See [[Proof Assistants and Lean]].
 
+## Q
+
+### q-analog
+A version of a formula with an extra number *q* that turns back into the ordinary formula when *q* = 1. The q-analog of *n* is 1 + *q* + ... + *q*ⁿ⁻¹. See [[Quantum Calculus]].
+
 ## R
 
 ### Riemann sum
@@ -148,8 +153,8 @@ An approximation of an integral made by chopping an interval into thin strips an
 ### Series
 A sum of infinitely many terms. See [[Basel Problem]].
 
-### Stochastic differential equation (SDE)
-A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].
+### Signature (of a path)
+The full list of a path's iterated integrals (its net change, the areas it sweeps, and so on up). It summarizes the path's shape and is used as a set of features for streaming data in machine learning. See [[Rough Paths]].
 
 ### Sinc function
 sinc(*x*) = sin(*x*)/*x*, a wave that shrinks as it moves away from 0 (where its value is 1). Its integral over the whole line is π. Star of the [[Borwein Integrals]].
@@ -159,6 +164,9 @@ A point or moment where a solution stops making sense, usually because some quan
 
 ### Smooth
 Informally: having derivatives of all orders, with no jumps or kinks. See [[Navier-Stokes Smoothness Problem]].
+
+### Stochastic differential equation (SDE)
+A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].
 
 ## V
 

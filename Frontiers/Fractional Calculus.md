@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-17
+updated: 2026-11-29
 last_checked: 2026-11-17
 tags: [strange-calculi, fractional-calculus, derivatives]
 sources: [mathpages.com, chalkdustmagazine.com, blog.wolfram.com]
@@ -44,6 +44,8 @@ That memory is the useful consequence. It is why fractional derivatives are used
 
 Sources: Chalkdust and the Wolfram blog (below).
 
+**Where research is pushing:** a 2021 survey preprint by Suzuki, Gulian, Zayernouri, and D'Elia ([arXiv 2110.11531](https://arxiv.org/abs/2110.11531)) reviews fractional and other *nonlocal* models for three areas where ordinary diffusion fits poorly: groundwater and pollutant transport underground, turbulence, and "anomalous" materials. Its proposed next steps are more physically grounded models and better tools for fitting the fractional order to data.
+
 ## Go deeper
 
 - [Fractional calculus: the calculus of witchcraft and wizardry](https://chalkdustmagazine.com/features/fractional-calculus/), Rafael Prieto Curiel, *Chalkdust* (2016). Readable walk from Cauchy's formula to Caputo vs Riemann–Liouville. Free.
@@ -52,6 +54,7 @@ Sources: Chalkdust and the Wolfram blog (below).
 
 ## Next stop
 
+- [[Quantum Calculus]]: a calculus built from jumps instead of limits
 - [[Stochastic Calculus]]: another calculus built for something ordinary derivatives can't handle
 - [[Newton vs Leibniz]]: Leibniz again, the man who couldn't leave a notation alone
 - [[Glossary#Derivative]]

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Calc21 Atlas
@@ -67,6 +67,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Who found the volume of a sphere by adding up squares, 650 years before Newton?** → [[Ibn al-Haytham]]
 - **What do a 1922 battleship and your thermostat have in common? An integral and a derivative.** → [[PID Controller]]
 - **How does an AI turn static into a picture? It runs a random equation backwards.** → [[Diffusion Models]]
+- **What if the derivative multiplied instead of added? A Navy chaplain worked it out.** → [[Quantum Calculus]]
+- **Why does a random path need its own area to make sense?** → [[Rough Paths]]
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-25
+updated: 2026-11-29
 last_checked: 2026-11-25
 tags: [strange-calculi, discrete-calculus, finite-differences, sums]
 sources: [parabola.unsw.edu.au, cs.purdue.edu]
@@ -51,6 +51,7 @@ which obeys **Δ*x*⁽ⁿ⁾ = *n* *x*⁽ⁿ⁻¹⁾**, exactly like the power r
 ## Next stop
 
 - [[Fundamental Theorem of Calculus]]: the continuous original
+- [[Quantum Calculus]]: the multiplicative cousin, stepping from *x* to *qx*
 - [[Fractional Calculus]]: another way to bend the rules, with derivatives of order ½
 - [[Basel Problem]]: a sum that discrete tricks *can't* close, which needs π
 - [[Frontiers]]
