@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-11-30
+- **Halfway to calculus, in the 1630s.** New [[Stories]] note: [[Cavalieri and Fermat]]. Cavalieri sliced shapes into "indivisible" lines (his principle is still in school geometry) and guessed the area under *x*ⁿ from a pattern. Fermat found maxima by nudging *x* to *x* + *e*, calling the two values "adequal," and then throwing *e* away, which is setting the derivative to zero in all but name. Historians still argue over what he meant by "adequal."
+- **The monster of 1872.** New note: [[Weierstrass Function]], a curve that is continuous everywhere and has a slope nowhere. It broke a belief that Ampère claimed to have proved in 1806. Poincaré and Hermite were appalled, and Banach later showed that such functions are, in a precise sense, typical. The Stories hub gets a new "rigor revolution" shelf.
+- **Newton vs Leibniz, the long tail.** [[Newton vs Leibniz]] adds a peer-reviewed 2026 paper proposing that the split shaped actuarial science in Britain and continental Europe differently.
+- **Also:** the [[Glossary]] adds *Cavalieri's principle* and *differentiable*. [[People]] lists Cavalieri, Fermat, and Weierstrass. Trail 10 in [[Rabbit Holes]] gets two new stops.
 
 ## 2026-11-29
 - **Calculus by multiplication.** New [[Frontiers]] note: [[Quantum Calculus]]. Step from *x* to *qx* instead of *x* + *h*, and the power rule gives [*n*]_q = 1 + *q* + ... + *q*ⁿ⁻¹ in place of *n*. The matching integral, the Jackson integral, is a Riemann sum on a geometric grid. It is named for F. H. Jackson, a Royal Navy chaplain who spent decades on q-analogues, and whose work was little appreciated in his lifetime. This fills the last "still to map" gap among the Strange calculi.

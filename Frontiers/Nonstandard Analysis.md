@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-17
+updated: 2026-11-30
 last_checked: 2026-11-17
 tags: [strange-calculi, infinitesimals, logic, history]
 sources: [plato.stanford.edu, people.math.wisc.edu]
@@ -33,6 +33,7 @@ The derivative of *x*² becomes nearly literal. Compute ((*x* + *dx*)² − *x*�
 ## Next stop
 
 - [[Newton vs Leibniz]]: the infinitesimal's original champions
+- [[Cavalieri and Fermat]]: Fermat's "adequality," which some historians read infinitesimally
 - [[Fundamental Theorem of Calculus]]: what both approaches end up proving
 - [[Proof Assistants and Lean]]: another case of logicians shoring up calculus
 - [[Frontiers]]

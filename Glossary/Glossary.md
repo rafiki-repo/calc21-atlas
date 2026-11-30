@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-11-29
+updated: 2026-11-30
 sources: unverified-seed
 ---
 
@@ -28,6 +28,9 @@ The random, jittery path of a small particle knocked about by molecules, and the
 
 ## C
 
+### Cavalieri's principle
+If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]].
+
 ### Chain rule
 The rule for differentiating a function inside another function: multiply the rates of change of each link in the chain. It is the engine of neural-network training; see [[Backpropagation and the Chain Rule]].
 
@@ -50,6 +53,9 @@ A single specific case that shows a general claim is false. One is enough. See [
 
 ### Derivative
 The instantaneous rate of change of a function; the slope of its graph at a point.
+
+### Differentiable
+A function is differentiable at a point if it has a well-defined slope (derivative) there. Differentiable functions are always continuous, but not the reverse: see [[Weierstrass Function]], continuous everywhere and differentiable nowhere.
 
 ### Differential equation
 An equation involving a function and its derivatives. Solving it means finding the function. Everyday examples: [[SIR Epidemic Model]], [[Weather Forecasting]]. See [[Navier-Stokes Smoothness Problem]] for a famous case, and a contested 2026 claim.

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # People
@@ -13,11 +13,13 @@ Each person note says **what they contributed or are known for**, with sources, 
 ## Forerunners
 - Archimedes (c. 287-212 BCE): found areas and volumes by slicing and balancing. See [[Archimedes Palimpsest]]
 - Madhava of Sangamagrama (c. 1340-1425): infinite series for π, sine, and cosine. See [[Kerala School]]
+- Bonaventura Cavalieri (1598-1647) and Pierre de Fermat (1601-1665): areas by indivisibles; maxima and tangents by adequality. See [[Cavalieri and Fermat]]
 
 ## Founders
 - Isaac Newton and Gottfried Leibniz: see [[Newton vs Leibniz]]
 
 ## Builders of the toolkit
+- Karl Weierstrass (1815-1897): rigorous foundations for analysis, and the 1872 continuous, nowhere-differentiable function. See [[Weierstrass Function]]
 - [[Kiyosi Ito|Kiyosi Itô]] (1915–2008): founder of stochastic calculus, first Gauss Prize winner (2006)
 - Abraham Robinson: made infinitesimals rigorous in the 1960s. See [[Nonstandard Analysis]]
 - F. H. Jackson (1870–1960): Navy chaplain and parish priest who built much of q-calculus. See [[Quantum Calculus]]

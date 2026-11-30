@@ -1,7 +1,7 @@
 ---
 type: story
 status: solid
-updated: 2026-11-18
+updated: 2026-11-30
 last_checked: 2026-11-16
 tags: [history, priority-dispute]
 sources: [mathshistory.st-andrews.ac.uk]
@@ -27,10 +27,11 @@ MacTutor's biographies describe Leibniz's work as an **independent discovery**, 
 
 - **Notation:** Leibniz's *d* and ∫ are what most of the world writes today. MacTutor credits his formalism as vital to later progress.
 - **Culture:** The dispute is a standard example of how priority, publication, and national pride can collide in science.
+- **A long tail:** A peer-reviewed 2026 paper by Angus Macdonald (Heriot-Watt) proposes that the split even shaped actuarial science: a Newtonian-rooted profession in Britain, a Leibnizian university tradition elsewhere in Europe (*European Actuarial Journal*, online Sep 2026; [Heriot-Watt record](https://researchportal.hw.ac.uk/en/publications/newton-leibniz-and-actuarial-science/)).
 
 ## Worth knowing
 
-Both built on earlier work (Barrow, Fermat, Cavalieri, and others). Some of their results had been found long before: Archimedes summed thin slices in the 3rd century BCE (see [[Archimedes Palimpsest]]), and the [[Kerala School]] had series for sine, cosine, and π by about 1400. Neither Newton nor Leibniz knew of the Kerala work, as far as the surviving evidence shows. Neither made calculus rigorous. Leibniz never thought of the derivative as a limit; that came later, and full rigor took until the 19th century.
+Both built on earlier work (Barrow, [[Cavalieri and Fermat|Fermat, Cavalieri]], and others). Some of their results had been found long before: Archimedes summed thin slices in the 3rd century BCE (see [[Archimedes Palimpsest]]), and the [[Kerala School]] had series for sine, cosine, and π by about 1400. Neither Newton nor Leibniz knew of the Kerala work, as far as the surviving evidence shows. Neither made calculus rigorous. Leibniz never thought of the derivative as a limit; that came later, and full rigor took until the 19th century (see [[Weierstrass Function]]).
 
 ## Go deeper
 

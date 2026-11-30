@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Calc21 Atlas
@@ -69,6 +69,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **How does an AI turn static into a picture? It runs a random equation backwards.** → [[Diffusion Models]]
 - **What if the derivative multiplied instead of added? A Navy chaplain worked it out.** → [[Quantum Calculus]]
 - **Why does a random path need its own area to make sense?** → [[Rough Paths]]
+- **How did Fermat find maxima 30 years before Newton? By pretending two unequal things were equal.** → [[Cavalieri and Fermat]]
+- **Can a curve be unbroken everywhere and have a slope nowhere? (The 1872 answer appalled leading French mathematicians.)** → [[Weierstrass Function]]
 
 ---
 

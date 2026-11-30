@@ -98,9 +98,11 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Archimedes Palimpsest]]: slicing shapes on a lever, rescued from under a prayer book
 2. [[Ibn al-Haytham]]: the sphere again, by stacked cylinders and a sum of squares, around 1000
 3. [[Kerala School]]: π, sine, and cosine as infinite series, around 1400
-4. [[Newton vs Leibniz]]: Europe's version, and its credit fight
-5. [[Fundamental Theorem of Calculus]]: the link the forerunners did not state in general
-6. [[Nonstandard Analysis]]: the infinitely small, finally made rigorous
+4. [[Cavalieri and Fermat]]: slices for area, "almost equal" for slopes, in the 1630s
+5. [[Newton vs Leibniz]]: Europe's version, and its credit fight
+6. [[Fundamental Theorem of Calculus]]: the link the forerunners did not state in general
+7. [[Weierstrass Function]]: the 1872 monster that forced calculus to get rigorous
+8. [[Nonstandard Analysis]]: the infinitely small, finally made rigorous
 
 ## Trail 11: Calculus in public
 
@@ -153,4 +155,4 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]]; see also Trail 12)
 - **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
-- **Calculus before calculus, part 2:** Cavalieri, Fermat (Ibn al-Haytham joined Trail 10)
+- **The rigor revolution:** Cauchy, Bolzano, Riemann's integral, and more 19th-century "monsters" (Cavalieri, Fermat, and the Weierstrass function joined Trail 10)

@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-11-27
+updated: 2026-11-30
 last_checked: 2026-11-27
 tags: [history, islamic-world, integration, sums-of-powers]
 sources: [mathshistory.st-andrews.ac.uk (Strick, trans. O'Connor), Hogendijk translation of the sphere treatise (Rashed edition)]
@@ -34,5 +34,6 @@ Not in the Newton-Leibniz sense. Each solid needs its own argument, and there is
 
 - [[Archimedes Palimpsest]]: the slicing method he was building on
 - [[Kerala School]]: the next big step outside Europe, infinite series around 1400
+- [[Cavalieri and Fermat]]: slicing returns in 1630s Italy and France
 - [[Newton vs Leibniz]]: when slicing finally became a general calculus
 - [[Stories]]
