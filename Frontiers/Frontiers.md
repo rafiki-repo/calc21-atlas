@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Frontiers
@@ -13,6 +13,7 @@ Newer and stranger corners: unusual versions of calculus, plus calculus meeting 
 - [[Calculus and AI]]: **start here.** Chatbots, proof checkers, and AI in research, all on one map
 - [[Proof Assistants and Lean]]: software that checks every step of a proof
 - [[AI as Research Collaborator]]: AlphaEvolve, fluid blow-ups, and a contested mass release of proofs
+- [[Proof in the Age of AI]]: checked but not understood? The community's arguments after the 2026 claims
 
 ## Research news
 

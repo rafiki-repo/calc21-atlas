@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Rabbit Holes
@@ -140,6 +140,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Proof Assistants and Lean]]: how 17 million lines of proof get checked
 5. [[AI as Research Collaborator]]: how AI got here, one episode at a time
 6. [[Levent Alpoge]]: the claimant
+7. [[Proof in the Age of AI]]: checked by a computer, not yet understood by people: does it count?
 
 ## Trail 15: Noise, put to work
 
@@ -149,10 +150,18 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Diffusion Models]]: random noise, run backwards into AI-made pictures
 5. [[Backpropagation and the Chain Rule]]: how the network that guides the reversal gets trained
 
+## Trail 16: When does a proof count?
+
+1. [[Nonstandard Analysis]]: Berkeley mocks the founders' "ghosts of departed quantities" (1734)
+2. [[Cauchy and Bolzano]]: the first real definitions of limit and continuity, and a famous slip
+3. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
+4. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
+5. [[Proof in the Age of AI]]: 2026's version of the old argument
+
 ---
 
 ## Trails we want to build
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]]; see also Trail 12)
 - **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
-- **The rigor revolution:** Cauchy, Bolzano, Riemann's integral, and more 19th-century "monsters" (Cavalieri, Fermat, and the Weierstrass function joined Trail 10)
+- **The rigor revolution, part 2:** Riemann's integral, uniform convergence, and more 19th-century "monsters" such as space-filling curves (started as Trail 16)

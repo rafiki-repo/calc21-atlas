@@ -1,21 +1,21 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-21
-last_checked: 2026-11-18
+updated: 2026-12-01
+last_checked: 2026-12-01
 tags: [pde, millennium-prize, ai]
-sources: [claymath.org, quantamagazine.org, sciencenews.org, scientificamerican.com, arxiv.org]
+sources: [claymath.org, quantamagazine.org, sciencenews.org, scientificamerican.com, arxiv.org, terrytao.wordpress.com, github.com]
 ---
 
 # Navier-Stokes Smoothness Problem
 
-**Hook:** The equations for how water and air flow are nearly two centuries old and used every day. In September 2026, an AI-driven team claimed to show that they can break down. The claim is not yet confirmed, and mathematicians are still checking it.
+**Hook:** The equations for how water and air flow are nearly two centuries old and used every day. In September 2026, an AI-driven team claimed to show that they can break down if something pushes on the fluid. In November came a claim that they break down even with no push at all. Neither claim is confirmed yet.
 
 ## The question
 
 The Navier-Stokes equations model fluid motion. In three dimensions, can a smooth starting flow develop a **singularity** (a point where speed or another quantity becomes infinite) in finite time, or do solutions always stay smooth? Proving either answer is one of the Clay Mathematics Institute's seven **Millennium Prize Problems** ($1 million). The official problem allows a proof of breakdown in which a smooth **outside force** pushes on the fluid.
 
-## Status: claimed, under review
+## Status: two claims, both under review
 
 - **The claim (Sep 8, 2026):** OpenAI announced a proof of finite-time blow-up for the 3D equations **with a smooth outside force** (the "forced" version). It came with a 166-page paper and a **Lean** formalization. Quanta reports the work came from about 10,000 AI agents running an unreleased model for 88 hours.
 - **Built on human work:** both Quanta and Science News report that the AI efforts leaned heavily on a strategy by **Diego Córdoba** and **Luis Martínez-Zoroa** (see [[Cordoba and Martinez-Zoroa]]). Charles Fefferman, who wrote the official problem statement, credited them as "the heroes".
@@ -23,7 +23,8 @@ The Navier-Stokes equations model fluid motion. In three dimensions, can a smoot
 - **Checking:** a Lean check confirms only the statement that was formalized. People still have to confirm that it matches the intended theorem. A preprint by Bastounis, Circelli and Hansen ([arXiv 2610.08144](https://arxiv.org/abs/2610.08144), Oct 6, 2026; not peer reviewed) argues that OpenAI's Lean formalization **does not match** its written proof. It also argues, more generally, that Lean checking of AI translations gives little confidence in the original text. As of Science News's report, no one had finished a full human review.
 - **Prize:** OpenAI says it will not claim the prize. On Sep 11, 2026, Clay [posted a short statement](https://www.claymath.org/news/navier-stokes-announcement/) about the announcement that the problem "has apparently been settled". It named no one and said its evaluation process "is deliberately unhurried". Clay requires peer-reviewed publication and still lists the problem as **"active"**, with no solver acknowledged as of last check.
 - **Credit:** there is a public dispute over priority and over whether the work drew on other researchers' AI sessions. OpenAI denies that it did.
-- **Not settled:** whether *unforced* blow-up happens, the version many analysts consider the heart of the matter. *Scientific American* (Sep 21, 2026) reports that the forced result, if it holds, fits Clay's 2000 wording, which allows an outside force. It also quotes Luis Silvestre (University of Chicago): "The most important problem is unsolved." The same article reports a separate proof, posted the week before, that OpenAI's method cannot be extended to the unforced case. Córdoba counters that "all fluids we know of are under some kind of external force."
+- **The unforced claim (Nov 20, 2026):** [[Levent Alpoge|Levent Alpöge]] and [[Tristan Buckmaster]] posted a claimed proof of finite-time blow-up for the 3D equations **with no outside force**: a 79-page paper plus a Lean formalization ([GitHub repository](https://github.com/tristanbuckmaster/navier-stokes), "version of 20 November 2026"). [[Terence Tao]] writes that it was produced with "heavy AI usage." He says the strategy is "broadly clear" (build an approximate self-similar blow-up numerically, then prove an exact one sits nearby), but that "more work needs to be done to create a proper, professionally written proof." The same post covers a companion claim of unforced blow-up for the **Euler** equations by Alpöge, Buckmaster, and Matei Coiculescu. *Quanta* noted that day that Anthropic had made no official announcement. **Status: claimed; not peer reviewed; no Clay ruling.**
+- **Why "unforced" mattered:** before November, this was the version many analysts considered the heart of the matter. *Scientific American* (Sep 21, 2026) reports that the forced result, if it holds, fits Clay's 2000 wording, which allows an outside force. It also quotes Luis Silvestre (University of Chicago): "The most important problem is unsolved." The same article reports a separate proof, posted the week before, that OpenAI's method cannot be extended to the unforced case. Córdoba counters that "all fluids we know of are under some kind of external force."
 
 **Earlier AI work (not a solution):** In Sep 2025, a Google DeepMind-led team including [[Tristan Buckmaster]] and [[Javier Gomez-Serrano|Javier Gómez-Serrano]] found *unstable* blow-up candidates in related fluid equations (arXiv 2509.14185). See [[AI as Research Collaborator]].
 
@@ -33,7 +34,11 @@ The Navier-Stokes equations model fluid motion. In three dimensions, can a smoot
 
 It is a question about **[[Glossary#Partial differential equation (PDE)|PDEs]]** and about what "[[Glossary#Smooth|smooth]]" really guarantees. Physically, little changes: real fluids are made of molecules, so the equations already stop applying at tiny scales.
 
-## Sources (checked 2026-11-15; Clay and arXiv items 2026-11-17; Scientific American 2026-11-18)
+## Sources (checked 2026-11-15; Clay and arXiv items 2026-11-17; Scientific American 2026-11-18; November items 2026-12-01)
+
+- [Unforced Euler singularity, unforced Navier-Stokes singularity, and the generalized Riemann hypothesis](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/), Terence Tao's blog, Nov 20, 2026
+- [Alpöge and Buckmaster's paper and Lean files](https://github.com/tristanbuckmaster/navier-stokes), GitHub, version of Nov 20, 2026
+- [*Quanta*'s running coverage](https://www.quantamagazine.org/updates/transformation/), Nov 20, 2026 entry
 
 - [Clay Institute problem page](https://www.claymath.org/millennium/navier-stokes-equation/) (status "active") and [Clay's Sep 11, 2026 announcement](https://www.claymath.org/news/navier-stokes-announcement/)
 - [Navier-Stokes lost in translation](https://arxiv.org/abs/2610.08144), Bastounis, Circelli, Hansen, arXiv preprint, Oct 6, 2026
@@ -46,5 +51,6 @@ It is a question about **[[Glossary#Partial differential equation (PDE)|PDEs]]**
 - [[Weather Forecasting]]: where cousins of these equations are solved numerically every day
 - [[AI as Research Collaborator]]: how AI got here
 - [[Proof Assistants and Lean]]: what a Lean check does and doesn't prove
+- [[Proof in the Age of AI]]: the wider argument over checked-but-not-understood proofs
 - [[Jacobian Conjecture]]: another 2026 AI-assisted shock, this one a counterexample
 - [[Open Problems]]

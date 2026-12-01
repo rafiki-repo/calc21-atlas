@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-11-26
+updated: 2026-12-01
 last_checked: 2026-11-26
 tags: [researcher, number-theory, ai, counterexample]
 sources: [personal-egh.pages.dev, lens.monash.edu, es.euronews.com, quantamagazine.org, leanprover-community.github.io]
@@ -15,6 +15,7 @@ sources: [personal-egh.pages.dev, lens.monash.edu, es.euronews.com, quantamagazi
 
 - **The Jacobian counterexample (Jul 20, 2026):** an explicit degree-7 map in three dimensions that disproves the [[Jacobian Conjecture]] in every dimension from 3 up. He credited Anthropic's Claude model with work that led to it, and Akhil Mathew with suggesting the problem. The map is short enough that other mathematicians checked it quickly.
 - **Forced Euler blow-up (Sep 2026):** with **[[Tristan Buckmaster]]**, an AI-assisted, Lean-checked claim that the forced Euler fluid equations can blow up. The result is **claimed, not yet peer reviewed**. It built on the strategy of [[Cordoba and Martinez-Zoroa|Córdoba and Martínez-Zoroa]]. See [[Navier-Stokes Smoothness Problem]].
+- **Unforced blow-up (Nov 20, 2026):** with [[Tristan Buckmaster]], a claimed AI-assisted, Lean-formalized proof that 3D Navier-Stokes can blow up with no outside force, plus a companion Euler claim. **Claimed, not yet peer reviewed.** See [[Navier-Stokes Smoothness Problem]].
 - **The Riemann hypothesis (Nov 20, 2026):** a four-page paper and about 17 million lines of Lean, "working with Claude," claiming the [[Riemann Hypothesis]] and its generalization to Dirichlet L-functions. The Lean FRO and Mathlib Initiative certified the Lean proof of the classical hypothesis on Nov 21. The argument is **not yet understood or peer reviewed** by humans. Earlier, in Aug 2026, he and Ralph Furman checked a Claude result on the share of zeta zeros on the critical line.
 - **Before AI:** a number theorist. He wrote papers on counting points on curves and on which integers are sums of two cubes, several of them with Manjul Bhargava and Ari Shnidman.
 

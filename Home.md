@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Calc21 Atlas
@@ -37,7 +37,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **A $1 million problem from 1859 now has a computer-checked proof that no one fully understands yet. Is it solved?** → [[Riemann Hypothesis]]
 - **Who really invented calculus, and why did two countries fight about it?** → [[Newton vs Leibniz]]
 - **Why does the *area* under a curve have anything to do with *slope*?** → [[Fundamental Theorem of Calculus]]
-- **A million-dollar prize for understanding how water flows, and an AI-driven claim in 2026. Is it settled?** → [[Navier-Stokes Smoothness Problem]]
+- **A million-dollar prize for understanding how water flows, and two AI-driven claims in 2026. Is it settled?** → [[Navier-Stokes Smoothness Problem]]
 - **Can a computer check a calculus proof, and can AI write one?** → [[Calculus and AI]]
 - **Can you learn calculus without paying for a textbook?** → [[Free Calculus Textbooks]]
 - **Who posted his MIT lectures online in 2001, then got a standing ovation at 88?** → [[Gilbert Strang]]
@@ -70,6 +70,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **What if the derivative multiplied instead of added? A Navy chaplain worked it out.** → [[Quantum Calculus]]
 - **Why does a random path need its own area to make sense?** → [[Rough Paths]]
 - **How did Fermat find maxima 30 years before Newton? By pretending two unequal things were equal.** → [[Cavalieri and Fermat]]
+- **If a computer has checked a proof but no human understands it, is it a proof?** → [[Proof in the Age of AI]]
+- **Who first pinned down "continuous"? A priest soon barred from publishing, four years before the famous Frenchman.** → [[Cauchy and Bolzano]]
 - **Can a curve be unbroken everywhere and have a slope nowhere? (The 1872 answer appalled leading French mathematicians.)** → [[Weierstrass Function]]
 
 ---

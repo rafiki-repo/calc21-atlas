@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-updated: 2026-11-26
+updated: 2026-12-01
 last_checked: 2026-11-26
 tags: [research, prizes, analysis, pde]
 sources: [simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
@@ -21,6 +21,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Quasi-Riemann hypothesis (all zeta zeros have real part between 1/12 and 11/12) | OpenAI | Claimed (Oct 2026); experts quoted by *Quanta* largely think it is correct; the 1/12 version is not formally verified | [[Riemann Hypothesis]] |
 | At least 67.2% of zeta zeros lie on the critical line (was 41.6%) | Anthropic Claude model | Company research post and Lean formalization (Aug 2026); not peer reviewed | [[Riemann Hypothesis]] |
 | Forced 3D Navier-Stokes blow-up | OpenAI (AI agents), building on [[Cordoba and Martinez-Zoroa\|Córdoba and Martínez-Zoroa]] | Claimed (Sep 2026), Lean-checked, human review ongoing. An Oct 2026 preprint disputes that the Lean and written proofs match. Clay lists the problem as "active" | [[Navier-Stokes Smoothness Problem]] |
+| Unforced 3D Navier-Stokes blow-up (and unforced Euler) | [[Levent Alpoge\|Levent Alpöge]] and [[Tristan Buckmaster]] (Euler also with Matei Coiculescu), with heavy AI use | Claimed (Nov 20, 2026): paper plus Lean files; Tao says a professionally written proof still needs work. Not peer reviewed | [[Navier-Stokes Smoothness Problem]] |
 | Jacobian conjecture false in dimension 3 and up | [[Levent Alpoge\|Levent Alpöge]], with AI | Counterexample (Jul 2026), independently checked and formally verified. 2D still open | [[Jacobian Conjecture]] |
 | ζ(5) is irrational | Aabir Fauzan | Preprint on Zenodo (Sep 2026), formally verified in Lean (assuming the prime number theorem) and Isabelle; already used by follow-up preprints | [[Irrationality of Zeta Values]] |
 | Gerver's sofa is optimal (moving sofa problem) | Jineon Baek | Preprint (Nov 2024), reported under review at *Annals of Mathematics* | [[Moving Sofa Problem]] |

@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-11-26
+updated: 2026-12-01
 last_checked: 2026-11-13
 tags: [ai, lean, formalization, proof-assistants]
 sources: [leanprover-community.github.io, teorth.github.io, math-inc.github.io, techcrunch.com]
@@ -43,6 +43,7 @@ A **proof assistant** is software that checks a proof line by line against stric
 - [[Lean Companion to Analysis I]]: see a real calculus course, machine-checked
 - [[AI as Research Collaborator]]: where AI produces new math, not just checks it
 - [[Riemann Hypothesis]]: the biggest Lean check yet
+- [[Proof in the Age of AI]]: the argument over proofs that are checked but not understood
 - [[Calculus and AI]]: the overview
 - [[Glossary#Proof assistant]]
 

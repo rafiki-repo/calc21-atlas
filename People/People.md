@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # People
@@ -19,6 +19,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - Isaac Newton and Gottfried Leibniz: see [[Newton vs Leibniz]]
 
 ## Builders of the toolkit
+- Bernard Bolzano (1781-1848) and Augustin-Louis Cauchy (1789-1857): first definitions of continuity and limit, 1817-1821. See [[Cauchy and Bolzano]]
 - Karl Weierstrass (1815-1897): rigorous foundations for analysis, and the 1872 continuous, nowhere-differentiable function. See [[Weierstrass Function]]
 - [[Kiyosi Ito|Kiyosi Itô]] (1915–2008): founder of stochastic calculus, first Gauss Prize winner (2006)
 - Abraham Robinson: made infinitesimals rigorous in the 1960s. See [[Nonstandard Analysis]]

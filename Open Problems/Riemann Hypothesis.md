@@ -1,17 +1,17 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-26
-last_checked: 2026-11-26
+updated: 2026-12-01
+last_checked: 2026-12-01
 tags: [complex-analysis, number-theory, zeta-function, ai, lean, millennium-prize]
-sources: [quantamagazine.org, scientificamerican.com, leanprover-community.github.io, anthropic.com, math.uwaterloo.ca, claymath.org]
+sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconversation.com, leanprover-community.github.io, anthropic.com, math.uwaterloo.ca, claymath.org]
 ---
 
 # Riemann Hypothesis
 
 **Hook:** Since 1859, one question about where a single function equals zero has topped mathematics' wish list. In November 2026, a 17-million-line computer proof said "done." Humans are still reading it.
 
-**Status (as of 2026-11-26): claimed proof.** The Lean code has been certified by the people who maintain Lean and its main library, Mathlib. Mathematicians do not yet understand the argument, and there is no peer-reviewed paper.
+**Status (as of 2026-12-01): claimed proof.** The Lean code has been certified by the people who maintain Lean and its main library, Mathlib. Mathematicians do not yet understand the argument, and there is no peer-reviewed paper.
 
 ## The question
 
@@ -37,12 +37,21 @@ sources: [quantamagazine.org, scientificamerican.com, leanprover-community.githu
 - **Work in progress:** a human-readable guide for the zeta case, prepared "at the behest of" Michael Rubinstein (Waterloo) with AI models (working draft, Nov 21), still takes its central inequality from the Lean code rather than proving it on paper.
 - **The prize:** Clay's rules ask for publication in a qualifying outlet, **at least two years** of waiting, and "general acceptance" by mathematicians. So a decision cannot come soon.
 
-**A separate claim:** on the same day, Ravi Vakil posted a 940-page, human-written manuscript by Alessandro Masullo claiming the generalized hypothesis. *Quanta* reports that number theorists are withholding judgment.
+## The first week's reactions
+
+- **Praise:** Ken Ono called it "a mathematical landmark"; Bryna Kra (Northwestern) called it "an historic achievement" and stressed it was not AI alone, since Alpöge worked back and forth with Claude (both per *Science News*, Nov 23).
+- **Caution:** Daniel Litt said the Lean proof is "exceedingly likely to be correct" but "No human understands it yet" (per *The Conversation*, Nov 22). A group calling itself the Association for Human Mathematics said no mathematician can "confirm with full certainty" that it is correct (per *Science News*).
+- **The 250,000 pages:** Alpöge had said his English write-ups ran past 250,000 pages, and some outlets repeated the figure. On Nov 24, *Quanta* reported he now calls that a joke.
+- **The bigger argument** (what a proof is for, and who must check it) has its own note: [[Proof in the Age of AI]].
+
+**A separate claim:** on the same day, Ravi Vakil, president of the AMS, posted a 940-page manuscript by Alessandro Masullo claiming the generalized hypothesis, "all human, with no AI." *The Conversation* reports potential problems were spotted within hours. Brian Conrad (Stanford), who has been advising Masullo, told *Scientific American* the paper is "undergoing major revision."
 
 ## Go deeper
 
 - [*Quanta*'s running coverage](https://www.quantamagazine.org/updates/transformation/) of the November claim, with the timeline and expert reactions
 - ["AI Proved the Quasi-Riemann Hypothesis. What Happens Now?"](https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/), *Quanta*, Oct 19, 2026
+- ["Math's holy grail, the Riemann hypothesis, appears solved with AI's help"](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai), *Science News*, Nov 23, 2026
+- ["Dueling claims of Riemann hypothesis proofs emerge"](https://www.scientificamerican.com/article/dueling-claims-of-riemann-hypothesis-proofs-emerge/), *Scientific American*, Nov 20, 2026 (the Masullo claim)
 - [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), the Lean FRO and Mathlib Initiative statement, Nov 21, 2026
 - ["Anthropic mathematician claims to prove Riemann hypothesis"](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/), *Scientific American*, Nov 20, 2026 (updated Nov 21)
 - [The 67.2% result](https://www.anthropic.com/research/riemann-zeta), Anthropic research post, Aug 10, 2026 (company source)
@@ -55,4 +64,5 @@ sources: [quantamagazine.org, scientificamerican.com, leanprover-community.githu
 - [[Irrationality of Zeta Values]]: a different question about the same function
 - [[Levent Alpoge]]: the claimant, and his 2026 run
 - [[AI as Research Collaborator]]: the year AI started claiming big theorems
+- [[Proof in the Age of AI]]: what mathematicians are arguing about now
 - [[Open Problems]]

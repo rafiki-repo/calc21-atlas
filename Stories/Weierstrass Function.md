@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-11-30
+updated: 2026-12-01
 last_checked: 2026-11-30
 tags: [history, rigor, continuity, differentiability, fractals]
 sources: [mathshistory.st-andrews.ac.uk (Weierstrass), quantamagazine.org (Jan 23, 2025), en.wikipedia.org (Weierstrass function), math.cmu.edu (Tice notes)]
@@ -30,7 +30,7 @@ Here 0 < *a* < 1, *b* is an odd whole number, and *ab* > 1 + 3π/2. Each new cos
 
 ## Why it still matters
 
-- **Rigor.** It showed that intuition about curves cannot be trusted, which pushed calculus toward exact definitions. *Quanta* credits Weierstrass with recasting the vague wording of Cauchy and Bolzano for [[Glossary#Limit|limits]] and continuity as precise formulas, and MacTutor quotes him being called "the father of modern analysis."
+- **Rigor.** It showed that intuition about curves cannot be trusted, which pushed calculus toward exact definitions. *Quanta* credits Weierstrass with recasting the vague wording of [[Cauchy and Bolzano]] for [[Glossary#Limit|limits]] and continuity as precise formulas, and MacTutor quotes him being called "the father of modern analysis."
 - **Monsters are normal.** In 1931 **Stefan Banach** proved that, in a precise sense, a *typical* continuous function is nowhere differentiable. The smooth functions of textbooks are the rare ones.
 - **Fractals before the word.** The graph is roughly self-similar. Its fractal ([[Glossary#Hausdorff dimension|Hausdorff]]) dimension had been conjectured to be 2 + log_*b*(*a*), and Weixiao Shen proved it in 2018.
 - **Randomness.** Paths of [[Glossary#Brownian motion|Brownian motion]], the model behind stock prices and diffusing particles, are also continuous and nowhere differentiable. Handling them needed a new calculus: see [[Stochastic Calculus]] and [[Rough Paths]].
@@ -47,6 +47,7 @@ Weierstrass taught at secondary schools until he was about 40, and later recalle
 
 ## Next stop
 
+- [[Cauchy and Bolzano]]: the first definitions of limit and continuity, 50 years earlier
 - [[Cavalieri and Fermat]]: the loose "infinitely thin" methods that rigor had to clean up
 - [[Stochastic Calculus]]: calculus for paths that look like this one
 - [[Nonstandard Analysis]]: a different, 20th-century answer to the rigor problem

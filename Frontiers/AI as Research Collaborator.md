@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-11-26
-last_checked: 2026-11-26
+updated: 2026-12-01
+last_checked: 2026-12-01
 tags: [ai, research, analysis, pde]
 sources: [arxiv.org, deepmind.google, tech-insider.org]
 ---
@@ -28,6 +28,9 @@ OpenAI published hundreds of manuscripts from an unreleased internal model, clai
 **5. The Navier-Stokes claim (Sep 2026)**
 OpenAI claimed a Lean-checked proof that the forced 3D Navier-Stokes equations can blow up. The work built on a human strategy by [[Cordoba and Martinez-Zoroa|Córdoba and Martínez-Zoroa]] and arrived amid a credit dispute with [[Tristan Buckmaster|Buckmaster]] and Alpöge's forced-Euler result. **Status: claimed, under review.** See [[Navier-Stokes Smoothness Problem]].
 
+**5b. The unforced claims (Nov 20, 2026)**
+Alpöge and Buckmaster claimed AI-assisted, Lean-formalized blow-up for Navier-Stokes **with no outside force**, plus a companion Euler result with Matei Coiculescu. [[Terence Tao]] calls the strategy "broadly clear" but says a professionally written proof still needs work. **Status: claimed.** See [[Navier-Stokes Smoothness Problem]].
+
 **6. The Riemann hypothesis claim (Nov 2026)**
 [[Levent Alpoge|Alpöge]] posted a claimed proof of the [[Riemann Hypothesis]], made "working with Claude," as about 17 million lines of Lean. The Lean FRO and Mathlib Initiative certified the Lean proof a day later. It followed two AI-linked steps on the same problem: an Anthropic model's 67.2% bound for zeros on the critical line (Aug) and OpenAI's quasi-Riemann hypothesis (Oct). **Status: formally verified, not yet understood or peer reviewed by humans.**
 
@@ -41,6 +44,7 @@ AI is strongest at **search**: trying vast numbers of candidate functions, const
 - [[Navier-Stokes Smoothness Problem]]: the prize problem behind the fluid work
 - [[Jacobian Conjecture]]: what's left after the counterexample
 - [[Riemann Hypothesis]]: episode 6 in full
+- [[Proof in the Age of AI]]: the arguments these episodes set off
 - [[Open Problems]]
 - [[Calculus and AI]]: the overview
 - [[Javier Gomez-Serrano]] and [[Tristan Buckmaster]]: the mathematicians in episodes 1-2

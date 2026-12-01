@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-01
+- **Navier-Stokes, unforced.** [[Navier-Stokes Smoothness Problem]] now covers the Nov 20 claim by [[Levent Alpoge|Levent Alpöge]] and [[Tristan Buckmaster]]: blow-up with **no outside force**, the version many analysts called the heart of the matter. It comes as a 79-page paper plus Lean files. [[Terence Tao]] calls the strategy "broadly clear" but says a professionally written proof still needs work. A companion claim covers the Euler equations. Neither is peer reviewed. (Thanks to the calc21.com team for the pointer.)
+- **When does a proof count?** New [[Frontiers]] note: [[Proof in the Age of AI]] maps the community's arguments after the 2026 claims: checked versus understood, what a Lean check proves, who has to do the checking, who is responsible, and whether "all human" is now a label.
+- **The first definitions.** New [[Stories]] note: [[Cauchy and Bolzano]]. Bolzano, a Prague priest soon barred from publishing, proved the intermediate value theorem in 1817 and was barely read. Cauchy's 1821 *Cours d'analyse* defined limits and continuity for a generation of students, and included a "proof" that Abel challenged in 1826.
+- **Riemann, week one.** [[Riemann Hypothesis]] adds the first reactions (praise from Ono and Kra, caution from Litt), Alpöge's 250,000 pages turning out to be a joke, and the rival Masullo manuscript going into "major revision."
+- **Also:** the [[Glossary]] adds *Cauchy sequence* and *intermediate value theorem*. New Trail 16 in [[Rabbit Holes]], "When does a proof count?", and Trail 14 gets a new stop.
 
 ## 2026-11-30
 - **Halfway to calculus, in the 1630s.** New [[Stories]] note: [[Cavalieri and Fermat]]. Cavalieri sliced shapes into "indivisible" lines (his principle is still in school geometry) and guessed the area under *x*ⁿ from a pattern. Fermat found maxima by nudging *x* to *x* + *e*, calling the two values "adequal," and then throwing *e* away, which is setting the derivative to zero in all but name. Historians still argue over what he meant by "adequal."

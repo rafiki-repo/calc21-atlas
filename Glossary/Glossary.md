@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-11-30
+updated: 2026-12-01
 sources: unverified-seed
 ---
 
@@ -27,6 +27,9 @@ Using AI to translate ordinary written math into a formal language that a [[Glos
 The random, jittery path of a small particle knocked about by molecules, and the mathematical model of it. The path is continuous but has no slope anywhere. See [[Stochastic Calculus]].
 
 ## C
+
+### Cauchy sequence
+A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
 
 ### Cavalieri's principle
 If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]].
@@ -108,6 +111,9 @@ A quantity smaller than any positive number but not zero. Central to early calcu
 
 ### Integral
 The accumulated total of a changing quantity; the area under a curve. The *definite* integral gives a number; the *indefinite* integral gives a family of antiderivatives.
+
+### Intermediate value theorem
+If a continuous function takes two values, it takes every value in between. So a continuous curve that starts below the axis and ends above it must cross it. First proved by Bolzano in 1817; see [[Cauchy and Bolzano]].
 
 ### Irrational number
 A number that cannot be written as a fraction of whole numbers, such as √2 or π. Proving that a specific limit is irrational can be very hard. See [[Irrationality of Zeta Values]].
