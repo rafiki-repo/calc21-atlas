@@ -47,5 +47,6 @@ Every flashpoint so far is a question in **analysis**, the rigorous side of calc
 
 - [[Riemann Hypothesis]]: the claim at the center of it
 - [[Proof Assistants and Lean]]: what the checker actually checks
+- [[Sendov Conjecture]]: a 2026 AI proof that a human digested in a week, for contrast
 - [[Cauchy and Bolzano]]: the last time calculus argued about what counts as a proof
 - [[Frontiers]]

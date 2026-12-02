@@ -47,4 +47,5 @@ The Jacobian is the multivariable [[Glossary#Derivative|derivative]]. The invers
 - [[Levent Alpoge]]: who found it
 - [[Proof Assistants and Lean]]: how a machine checks a counterexample
 - [[Navier-Stokes Smoothness Problem]]: the other big 2026 claim
+- [[Sendov Conjecture]]: another polynomial question settled with AI help in 2026
 - [[Open Problems]]

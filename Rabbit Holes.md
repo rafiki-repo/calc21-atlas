@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Rabbit Holes
@@ -157,6 +157,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
 4. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
 5. [[Proof in the Age of AI]]: 2026's version of the old argument
+6. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
 
 ---
 

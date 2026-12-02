@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-01
+updated: 2026-12-02
 sources: unverified-seed
 ---
 
@@ -51,6 +51,9 @@ A way of blending two functions by sliding one across the other and adding up th
 
 ### Counterexample
 A single specific case that shows a general claim is false. One is enough. See [[Jacobian Conjecture]].
+
+### Critical point
+A point where the derivative is zero (or does not exist): a flat spot on the graph, where maxima and minima hide. How far a polynomial's critical points can be from its roots is the [[Sendov Conjecture]].
 
 ## D
 
@@ -179,6 +182,11 @@ Informally: having derivatives of all orders, with no jumps or kinks. See [[Navi
 
 ### Stochastic differential equation (SDE)
 A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].
+
+## U
+
+### Uniform convergence
+A sequence of functions converges *uniformly* if, past some point, every function in the sequence is close to the limit **everywhere at once**, not just at each point separately. *x*ⁿ on [0, 1) tends to 0 at every point, but not uniformly: near *x* = 1 it is always close to 1. Uniform limits of continuous functions are continuous, which repaired the slip Abel caught in Cauchy's 1821 claim (see [[Cauchy and Bolzano]]).
 
 ## V
 

@@ -1,10 +1,10 @@
 ---
 type: map
 status: draft
-updated: 2026-12-01
-last_checked: 2026-11-26
+updated: 2026-12-02
+last_checked: 2026-12-02
 tags: [research, prizes, analysis, pde]
-sources: [simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
+sources: [annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
 ---
 
 # Research Watch
@@ -23,9 +23,12 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Forced 3D Navier-Stokes blow-up | OpenAI (AI agents), building on [[Cordoba and Martinez-Zoroa\|Córdoba and Martínez-Zoroa]] | Claimed (Sep 2026), Lean-checked, human review ongoing. An Oct 2026 preprint disputes that the Lean and written proofs match. Clay lists the problem as "active" | [[Navier-Stokes Smoothness Problem]] |
 | Unforced 3D Navier-Stokes blow-up (and unforced Euler) | [[Levent Alpoge\|Levent Alpöge]] and [[Tristan Buckmaster]] (Euler also with Matei Coiculescu), with heavy AI use | Claimed (Nov 20, 2026): paper plus Lean files; Tao says a professionally written proof still needs work. Not peer reviewed | [[Navier-Stokes Smoothness Problem]] |
 | Jacobian conjecture false in dimension 3 and up | [[Levent Alpoge\|Levent Alpöge]], with AI | Counterexample (Jul 2026), independently checked and formally verified. 2D still open | [[Jacobian Conjecture]] |
+| Sendov's conjecture (and the sharper Phelps-Rodriguez conjecture), all degrees | Lech Mazur, with an AI tool; simplified by [[Terence Tao]] | Claimed (Aug 2026), Lean-checked; Tao's shorter version posted Aug 12. Not peer reviewed | [[Sendov Conjecture]] |
 | ζ(5) is irrational | Aabir Fauzan | Preprint on Zenodo (Sep 2026), formally verified in Lean (assuming the prime number theorem) and Isabelle; already used by follow-up preprints | [[Irrationality of Zeta Values]] |
 | Gerver's sofa is optimal (moving sofa problem) | Jineon Baek | Preprint (Nov 2024), reported under review at *Annals of Mathematics* | [[Moving Sofa Problem]] |
 | Kakeya conjecture in 3D | Hong Wang, Joshua Zahl | Preprint (Feb 2025), named in a 2026 Fields Medal citation | [[Kakeya Conjecture]] |
+| Fractal uncertainty principle in all dimensions (waves cannot be fractal in both position and frequency) | Alex Cohen | Published, *Annals of Mathematics* 202 (2025); posted 2023 as an MIT grad student. Extends Bourgain and Dyatlov's 1D result (2016); used in quantum chaos | (no note yet) |
+| Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | Cristiana De Filippis, Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |
 | Furstenberg set conjecture in the plane | Kevin Ren, Hong Wang | Preprint (Aug 2023, revised Jan 2025); part of a 2026 Clay Research Award | [[Kakeya Conjecture]] |
 | Fluid equations derived from particles via Boltzmann | Yu Deng, Zaher Hani, Xiao Ma | Preprint (Mar 2025), claimed | [[Hilbert Sixth Problem]] |
 | AI-found unstable blow-ups in related fluid equations | Google DeepMind-led team | Preprint (Sep 2025) | [[AI as Research Collaborator]] |
@@ -37,6 +40,11 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
 - **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-11-26.
 - **Abel Prize** (yearly): 2026 went to Gerd Faltings for arithmetic geometry, outside calculus' orbit.
+
+## Further reading
+
+- [Graduate Student Proves a Quantum Uncertainty Principle for Fractals](https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/), *Quanta*, Aug 12, 2026 (Cohen); paper: [Annals of Mathematics](https://annals.math.princeton.edu/2025/202-1/p04), [arXiv 2305.05022](https://arxiv.org/abs/2305.05022)
+- [Long-Sought Proof Tames Some of Math's Unruliest Equations](https://www.quantamagazine.org/long-sought-proof-tames-some-of-maths-unruliest-equations-20260206/), *Quanta*, Feb 6, 2026 (De Filippis and Mingione); papers: [arXiv 2201.07369](https://arxiv.org/abs/2201.07369), [arXiv 2401.07160](https://arxiv.org/abs/2401.07160)
 
 ## Where to watch
 

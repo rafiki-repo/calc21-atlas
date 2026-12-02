@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Calc21 Atlas
@@ -72,6 +72,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **How did Fermat find maxima 30 years before Newton? By pretending two unequal things were equal.** → [[Cavalieri and Fermat]]
 - **If a computer has checked a proof but no human understands it, is it a proof?** → [[Proof in the Age of AI]]
 - **Who first pinned down "continuous"? A priest soon barred from publishing, four years before the famous Frenchman.** → [[Cauchy and Bolzano]]
+- **Is every root of a polynomial within reach of a flat spot? A 1959 guess, finally proved with AI help in 2026.** → [[Sendov Conjecture]]
 - **Can a curve be unbroken everywhere and have a slope nowhere? (The 1872 answer appalled leading French mathematicians.)** → [[Weierstrass Function]]
 
 ---

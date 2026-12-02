@@ -1,12 +1,17 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-02
+- **Roots and flat spots.** New [[Open Problems]] note: [[Sendov Conjecture]]. If a polynomial's roots all sit in the unit disk, is each root within distance 1 of a point where the derivative is zero? Posed in 1959, proved for degrees up to 8 by 1999 and for very large degrees by [[Terence Tao]] in 2020. In Aug 2026 Lech Mazur posted an AI-made proof for every degree with a Lean check. A week later Tao posted a much shorter version and called it "remarkably elementary." Not yet peer reviewed.
+- **Two quieter results, both refereed.** [[Research Watch]] adds Alex Cohen's fractal uncertainty principle in all dimensions (*Annals*, 2025; waves cannot be "full of holes" in both position and frequency), and De Filippis and Mingione's proof that classic smoothness guarantees extend to equations for mixed materials, settling a question Mingione raised in 2000.
+- **Also:** the [[Glossary]] adds *critical point* and *uniform convergence*. [[AI as Research Collaborator]] gets episode 4b. Trail 16 in [[Rabbit Holes]] gets a new last stop. [[People]] lists Alex Cohen.
 
 ## 2026-12-01
 - **Navier-Stokes, unforced.** [[Navier-Stokes Smoothness Problem]] now covers the Nov 20 claim by [[Levent Alpoge|Levent Alpöge]] and [[Tristan Buckmaster]]: blow-up with **no outside force**, the version many analysts called the heart of the matter. It comes as a 79-page paper plus Lean files. [[Terence Tao]] calls the strategy "broadly clear" but says a professionally written proof still needs work. A companion claim covers the Euler equations. Neither is peer reviewed. (Thanks to the calc21.com team for the pointer.)
