@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-03
+- **Smooth, guaranteed.** New [[People]] profile: [[Cristiana De Filippis]] (Parma). As a first-year grad student in 2017 she reached out to Giuseppe Mingione about a conjecture he had shelved. Together they proved exactly when "uneven" elliptic equations (think materials whose properties jump around) still have smooth solutions, extending Schauder's 1930s theory. 2024 EMS Prize.
+- **Ice and blow-ups, one toolkit.** New profile: [[Ching-Yao Lai]] (Stanford geophysics). The group's physics-informed networks inferred how Antarctic ice shelves flow (*Science*, 2025; the ice turns out to be direction-dependent over most of the area studied) and, with [[Tristan Buckmaster]] and [[Javier Gomez-Serrano|Javier Gómez-Serrano]], search for blow-ups in fluid equations. [[Physics-Informed Neural Networks]] gets a short "beyond the textbook" section.
+- **Who fixed Cauchy's slip?** [[Cauchy and Bolzano]] now credits Seidel and Stokes (1847, independently) with spotting uniform convergence, before Weierstrass made it standard.
+- **Also:** [[Research Watch]] adds the 2024 EMS Prizes in analysis. The [[Glossary]] adds *calculus of variations* and *regularity*. New Trail 17 in [[Rabbit Holes]], "Is the solution smooth?"
 
 ## 2026-12-02
 - **Roots and flat spots.** New [[Open Problems]] note: [[Sendov Conjecture]]. If a polynomial's roots all sit in the unit disk, is each root within distance 1 of a point where the derivative is zero? Posed in 1959, proved for degrees up to 8 by 1999 and for very large degrees by [[Terence Tao]] in 2020. In Aug 2026 Lech Mazur posted an AI-made proof for every degree with a Lean check. A week later Tao posted a much shorter version and called it "remarkably elementary." Not yet peer reviewed.

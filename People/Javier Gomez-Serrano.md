@@ -15,7 +15,7 @@ sources: [sites.brown.edu, brown.edu, quantamagazine.org, deepmind.google, arxiv
 
 - **Computer-assisted proofs:** his 2013 Madrid PhD, supervised by [[Cordoba and Martinez-Zoroa|Diego Córdoba]], was titled *Analytical and Computer-assisted proofs in incompressible fluids*. Rigorous computation, where the computer's rounding errors are tracked and bounded, has stayed at the core of his work.
 - **Splash singularities:** with Castro, Córdoba, Fefferman, and Gancedo, he showed that a water wave can curl over and hit itself in finite time (*PNAS*, 2012; *Annals of Mathematics*, 2013).
-- **Neural-network blow-up hunt:** he joined [[Tristan Buckmaster]] and Ching-Yao Lai in 2022. Their Sep 2025 preprint with Google DeepMind reports new *unstable* **[[Glossary#Singularity|singularities]]** in fluid equations related to Navier-Stokes. The team calls the solutions possible starting points for computer-assisted proofs, and none is proved yet. Brown reports the method is being pointed at simpler 1D and 2D models first.
+- **Neural-network blow-up hunt:** he joined [[Tristan Buckmaster]] and [[Ching-Yao Lai]] in 2022. Their Sep 2025 preprint with Google DeepMind reports new *unstable* **[[Glossary#Singularity|singularities]]** in fluid equations related to Navier-Stokes. The team calls the solutions possible starting points for computer-assisted proofs, and none is proved yet. Brown reports the method is being pointed at simpler 1D and 2D models first.
 - **AlphaEvolve at scale:** with Bogdan Georgiev, [[Terence Tao]], and Adam Zsolt Wagner, he tested DeepMind's code-evolving system on 67 problems. Brown reports a *PNAS* paper is forthcoming. See [[AI as Research Collaborator]].
 
 ## Career

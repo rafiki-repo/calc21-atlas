@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-02
+updated: 2026-12-03
 sources: unverified-seed
 ---
 
@@ -27,6 +27,9 @@ Using AI to translate ordinary written math into a formal language that a [[Glos
 The random, jittery path of a small particle knocked about by molecules, and the mathematical model of it. The path is continuous but has no slope anywhere. See [[Stochastic Calculus]].
 
 ## C
+
+### Calculus of variations
+The branch of calculus that looks for the *function* (a curve, a surface, a shape) that makes some total as small or large as possible, such as the shortest path or the lowest-energy shape. Its equations are differential equations. See [[Cristiana De Filippis]].
 
 ### Cauchy sequence
 A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
@@ -156,6 +159,9 @@ Software, such as Lean, that checks proofs step by step against strict logical r
 A version of a formula with an extra number *q* that turns back into the ordinary formula when *q* = 1. The q-analog of *n* is 1 + *q* + ... + *q*ⁿ⁻¹. See [[Quantum Calculus]].
 
 ## R
+
+### Regularity
+How smooth a solution is: whether it is continuous, has derivatives, and how many. *Regularity theory* proves that solutions of certain equations are automatically smoother than first assumed. See [[Cristiana De Filippis]] and [[Glossary#Smooth|smooth]].
 
 ### Riemann sum
 An approximation of an integral made by chopping an interval into thin strips and adding up their areas. As the strips get thinner, the sum approaches the integral. Competition problems sometimes hide one inside a limit; see [[MIT Integration Bee]].

@@ -1,10 +1,10 @@
 ---
 type: map
 status: draft
-updated: 2026-12-02
-last_checked: 2026-12-02
+updated: 2026-12-03
+last_checked: 2026-12-03
 tags: [research, prizes, analysis, pde]
-sources: [annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
+sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
 ---
 
 # Research Watch
@@ -28,7 +28,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Gerver's sofa is optimal (moving sofa problem) | Jineon Baek | Preprint (Nov 2024), reported under review at *Annals of Mathematics* | [[Moving Sofa Problem]] |
 | Kakeya conjecture in 3D | Hong Wang, Joshua Zahl | Preprint (Feb 2025), named in a 2026 Fields Medal citation | [[Kakeya Conjecture]] |
 | Fractal uncertainty principle in all dimensions (waves cannot be fractal in both position and frequency) | Alex Cohen | Published, *Annals of Mathematics* 202 (2025); posted 2023 as an MIT grad student. Extends Bourgain and Dyatlov's 1D result (2016); used in quantum chaos | (no note yet) |
-| Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | Cristiana De Filippis, Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |
+| Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | [[Cristiana De Filippis]], Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |
 | Furstenberg set conjecture in the plane | Kevin Ren, Hong Wang | Preprint (Aug 2023, revised Jan 2025); part of a 2026 Clay Research Award | [[Kakeya Conjecture]] |
 | Fluid equations derived from particles via Boltzmann | Yu Deng, Zaher Hani, Xiao Ma | Preprint (Mar 2025), claimed | [[Hilbert Sixth Problem]] |
 | AI-found unstable blow-ups in related fluid equations | Google DeepMind-led team | Preprint (Sep 2025) | [[AI as Research Collaborator]] |
@@ -38,7 +38,8 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - **Fields Medal** (every 4 years, at the ICM). **2026, Philadelphia:** [[Hong Wang]] (harmonic analysis) and [[Yu Deng]] (PDEs), plus John Pardon (symplectic geometry) and Jacob Tsimerman (number theory and algebraic geometry). The same ceremony gave the **Leelavati Prize** for outreach to Hannah Fry.
 - **Clay Research Awards** (announced Apr 14, 2026): Tuomas Orponen, Pablo Shmerkin, [[Hong Wang]], and Joshua Zahl, for harmonic-analysis work that proved the Furstenberg set conjecture in the plane and the Kakeya conjecture in 3D; and [[Yu Deng]] and Zaher Hani, for deriving the Boltzmann equation from hard spheres. (A third award, in topology, went to Burklund, Hahn, Levy, and Schlank.) Clay's **Mirzakhani New Frontiers Prize** went to Anna Skorobogatova for geometric measure theory.
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
-- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-11-26.
+- **EMS Prizes** (every 4 years, at the European Congress of Mathematics, for young researchers): the 2024 round (Seville) included analysts [[Cristiana De Filippis]] (elliptic regularity), Maria Colombo (fluid dynamics, optimal transport, kinetic theory), and Jacek Jendrej (soliton resolution for wave maps).
+- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-12-03.
 - **Abel Prize** (yearly): 2026 went to Gerd Faltings for arithmetic geometry, outside calculus' orbit.
 
 ## Further reading

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Rabbit Holes
@@ -159,10 +159,18 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Proof in the Age of AI]]: 2026's version of the old argument
 6. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
 
+## Trail 17: Is the solution smooth?
+
+1. [[Weierstrass Function]]: the 1872 curve with no smoothness at all
+2. [[Cristiana De Filippis]]: a 2025 proof of exactly when smoothness is guaranteed
+3. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
+4. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
+5. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
+
 ---
 
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]]; see also Trail 12)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]]; see also Trails 12 and 17)
 - **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
-- **The rigor revolution, part 2:** Riemann's integral, uniform convergence, and more 19th-century "monsters" such as space-filling curves (started as Trail 16)
+- **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" such as space-filling curves (started as Trail 16)

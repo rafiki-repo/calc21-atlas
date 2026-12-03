@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # People
@@ -36,6 +36,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Carlos Kenig]]: Chicago analyst of nonlinear dispersive equations; IMU president 2019-2022; 2026 King Faisal Prize
 - [[Tristan Buckmaster]]: NYU fluids analyst; wild weak solutions, then neural-network blow-up hunting and the 2026 forced-Euler claim
 - [[Javier Gomez-Serrano|Javier Gómez-Serrano]]: Brown analyst of computer-assisted proofs; co-leads the AI singularity search and worked on AlphaEvolve
+- [[Cristiana De Filippis]]: Parma analyst; with Giuseppe Mingione, proved when "uneven" elliptic equations still have smooth solutions (2024 EMS Prize)
+- [[Ching-Yao Lai]]: Stanford geophysicist; physics-informed neural networks for Antarctic ice flow and for fluid blow-up hunts
 - Alex Cohen (NYU): as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025). See [[Research Watch]]
 - Thomas Hou (Caltech): with Guo Luo (2013-14), found a blow-up scenario for the Euler equations in a spinning fluid. With Jiajie Chen he gave a computer-assisted proof in a 2022 preprint ([Caltech news](https://www.pma.caltech.edu/news/pushing-the-boundaries-of-fluid-equations)). The AI hunts in [[AI as Research Collaborator]] started by rediscovering it
 

@@ -1,10 +1,10 @@
 ---
 type: story
 status: draft
-updated: 2026-12-01
+updated: 2026-12-03
 last_checked: 2026-12-01
 tags: [history, rigor, limits, continuity]
-sources: [mathshistory.st-andrews.ac.uk (Bolzano, Cauchy), en.wikipedia.org (Cours d'Analyse, intermediate value theorem, epsilon-delta definition, uniform convergence), scholarship.claremont.edu (Grabiner 1983)]
+sources: [mathshistory.st-andrews.ac.uk (Bolzano, Cauchy), en.wikipedia.org (Cours d'Analyse, intermediate value theorem, epsilon-delta definition, uniform convergence, Philipp Ludwig von Seidel), scholarship.claremont.edu (Grabiner 1983)]
 ---
 
 # Cauchy and Bolzano
@@ -30,7 +30,7 @@ Calculus worked, but its foundations were the "infinitely small" quantities that
 
 ## The famous slip
 
-In 1821 Cauchy also "proved" that a convergent sum of continuous functions is always continuous. In 1826 **Niels Abel** claimed counterexamples among Fourier series. The repair needed a stronger idea, **uniform convergence**, named in the 1830s-40s by Gudermann and his student Weierstrass. Rigor arrived in stages, not all at once.
+In 1821 Cauchy also "proved" that a convergent sum of continuous functions is always continuous. In 1826 **Niels Abel** claimed counterexamples among Fourier series. The repair needed a stronger idea, **[[Glossary#Uniform convergence|uniform convergence]]**. Gudermann used the phrase in 1838 without defining it. In 1847 Philipp von Seidel, examining Cauchy's proof, and George Stokes in England independently found the missing condition (Lakatos credits Seidel). Weierstrass, Gudermann's student, made it standard. Rigor arrived in stages, not all at once.
 
 ## Who was first?
 
