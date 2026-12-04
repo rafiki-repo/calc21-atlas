@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-03
+updated: 2026-12-04
 sources: unverified-seed
 ---
 
@@ -12,6 +12,9 @@ Plain-language definitions. Link to a term from any note with `[[Glossary#Term]]
 *(Keep entries to 1-3 sentences. Add alphabetically. Link to a fuller note in [[Concepts]] where one exists.)*
 
 ## A
+
+### Accumulation function
+A function that gives the running total of a quantity, such as the area under a rate curve from a fixed start up to *x*. The [[Fundamental Theorem of Calculus]] says its derivative is the rate you started with. [[David Bressoud]] argues that accumulation, not limits, is the historical starting point of calculus.
 
 ### Antiderivative
 A function whose derivative is the one you started with. Not unique: adding a constant gives another. See [[Fundamental Theorem of Calculus]].
@@ -138,6 +141,9 @@ The value a function approaches as its input approaches some point. The idea tha
 
 ### Method of exhaustion
 The ancient Greek way to find a curved area or volume without limits: trap it between simpler shapes from inside and outside, and show that any other answer leads to a contradiction. Archimedes used it to prove results he had first found by slicing. See [[Archimedes Palimpsest]].
+
+### Mean value theorem
+If a function is continuous on a closed interval and differentiable inside it, then at some point its instantaneous slope equals its average slope over the whole interval. Drive 120 km in 2 hours, and at some moment the speedometer read exactly 60 km/h. It links what a derivative says at one point to what a function does overall.
 
 ## P
 

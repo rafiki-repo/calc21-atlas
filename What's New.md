@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-04
+- **Calculus, reordered.** New [[People]] profile: [[David Bressoud]] (Macalester, MAA president 2009-2011). He led national studies of how college Calculus I actually goes, and his book *Calculus Reordered* (2019) points out that the big ideas arrived as accumulation, then rates of change, then series, and **limits last**, the reverse of most textbooks.
+- **Calculus with bad drawings.** New profile: [[Ben Orlin]], the cartoonist-teacher whose *Change Is the Only Constant* (2019) tells calculus in 28 short stories. Both books join the general-reader shelf in [[Resources]].
+- **Not unique after all.** [[Navier-Stokes Smoothness Problem]] adds a refereed 2022 result by Albritton, Brué, and Maria Colombo: with a specially built force, the classic "weak" solutions can split in two from the same start. Colombo (EPFL, 2024 EMS Prize) joins the [[People]] list.
+- **Also:** the [[Glossary]] adds *accumulation function* and *mean value theorem*. Trails 11 and 13 in [[Rabbit Holes]] each get a new stop.
 
 ## 2026-12-03
 - **Smooth, guaranteed.** New [[People]] profile: [[Cristiana De Filippis]] (Parma). As a first-year grad student in 2017 she reached out to Giuseppe Mingione about a conjecture he had shelved. Together they proved exactly when "uneven" elliptic equations (think materials whose properties jump around) still have smooth solutions, extending Schauder's 1930s theory. 2024 EMS Prize.

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-24
+updated: 2026-12-04
 ---
 
 # Education
@@ -22,3 +22,4 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 
 - [[Calculus and AI#Where chatbots stumble]]: what studies say about AI as a calculus solver and tutor, and where it goes wrong
 - [[Free Calculus Textbooks]]: open textbooks that many courses use
+- [[David Bressoud]]: led the MAA's national studies of college calculus, and argues for teaching the ideas in historical order

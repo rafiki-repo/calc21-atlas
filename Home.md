@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Calc21 Atlas
@@ -76,6 +76,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Can a curve be unbroken everywhere and have a slope nowhere? (The 1872 answer appalled leading French mathematicians.)** → [[Weierstrass Function]]
 - **A grad student revived a problem its author had given up on. When is a solution guaranteed to be smooth?** → [[Cristiana De Filippis]]
 - **What do Antarctic ice and exploding fluids have in common? The same kind of neural network.** → [[Ching-Yao Lai]]
+- **What if calculus class starts in the wrong place? History put adding-up first and limits last.** → [[David Bressoud]]
+- **Can you teach calculus with stick figures? One math teacher wrote 28 stories to try.** → [[Ben Orlin]]
 
 ---
 

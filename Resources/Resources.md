@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 # Resources
@@ -20,6 +20,8 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 - [[Calculus Made Easy]]: Silvanus Thompson's 1910 antidote to "preliminary terrors" (free, public domain in the US)
 - [[Steven Strogatz]], *Infinite Powers* (2019): calculus told as a story, from ancient Greece to gravitational waves (commercial; [author's page](https://www.stevenstrogatz.com/books/infinite-powers))
+- Ben Orlin, *Change Is the Only Constant* (2019): calculus in 28 short, cartoon-filled stories (commercial). See [[Ben Orlin]].
+- David Bressoud, *Calculus Reordered* (2019): the history of the big ideas, in the order they actually arrived (commercial). See [[David Bressoud]].
 
 ## Courses and lectures
 

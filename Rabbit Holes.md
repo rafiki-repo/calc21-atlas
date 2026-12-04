@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Rabbit Holes
@@ -109,9 +109,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Calculus Made Easy]]: a 1910 book that promised to cure "preliminary terrors"
 2. [[Grant Sanderson]]: the same promise, a century later, in animation
 3. [[Steven Strogatz]]: the same promise again, in bestsellers and a podcast
-4. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
-5. [[Widening Access to Calculus]]: who is trying to get it to more students
-6. [[MIT Integration Bee]]: calculus with a live crowd
+4. [[Ben Orlin]]: and once more, in stick figures
+5. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
+6. [[Widening Access to Calculus]]: who is trying to get it to more students
+7. [[MIT Integration Bee]]: calculus with a live crowd
 
 ## Trail 12: The people behind the 2026 shocks
 
@@ -131,6 +132,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[AI Tutors in Math Class]]: what randomized trials say about chatbot tutors
 5. [[Widening Access to Calculus]]: why fewer California schools offer it, and who is trying to fill the gap
 6. [[Free Calculus Textbooks]]: what a school with no budget can use
+7. [[David Bressoud]]: who ran national studies of college Calculus I, and makes a case for teaching it in historical order
 
 ## Trail 14: From π²/6 to the Riemann hypothesis
 
@@ -171,6 +173,6 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]]; see also Trails 12 and 17)
 - **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
 - **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" such as space-filling curves (started as Trail 16)

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # People
@@ -39,6 +39,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Cristiana De Filippis]]: Parma analyst; with Giuseppe Mingione, proved when "uneven" elliptic equations still have smooth solutions (2024 EMS Prize)
 - [[Ching-Yao Lai]]: Stanford geophysicist; physics-informed neural networks for Antarctic ice flow and for fluid blow-up hunts
 - Alex Cohen (NYU): as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025). See [[Research Watch]]
+- Maria Colombo (EPFL): holds the chair of analysis, calculus of variations, and PDEs. With Dallas Albritton and Elia Brué she showed that Leray's weak solutions of the *forced* Navier-Stokes equations need not be unique (*Annals of Mathematics*, 2022). 2024 EMS Prize ([EPFL news](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize)). See [[Navier-Stokes Smoothness Problem]]
 - Thomas Hou (Caltech): with Guo Luo (2013-14), found a blow-up scenario for the Euler equations in a spinning fluid. With Jiajie Chen he gave a computer-assisted proof in a 2022 preprint ([Caltech news](https://www.pma.caltech.edu/news/pushing-the-boundaries-of-fluid-equations)). The AI hunts in [[AI as Research Collaborator]] started by rediscovering it
 
 ### Educators and communicators
@@ -46,6 +47,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Steven Strogatz]]: Cornell mathematician, author of *Infinite Powers* (2019), and host of *Quanta*'s *The Joy of Why* podcast
 - [[Gilbert Strang]]: MIT's open-lecture pioneer (retired 2023); his full *Calculus* textbook is free on OpenCourseWare
 - [[Trefor Bazett]]: University of Victoria teaching professor; free calculus "video books" and the Dr. Trefor YouTube channel (2024 PIMS Education Prize)
+- [[Ben Orlin]]: the Math with Bad Drawings cartoonist; *Change Is the Only Constant* (2019) tells calculus in 28 short stories
+- [[David Bressoud]]: Macalester mathematician and former MAA president; led national studies of college calculus and wrote *Calculus Reordered* (2019)
 
 ### Explainers from the past
 - Silvanus P. Thompson (1851-1916): physicist and author of the 1910 classic [[Calculus Made Easy]]

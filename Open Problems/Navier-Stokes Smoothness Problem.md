@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-01
+updated: 2026-12-04
 last_checked: 2026-12-01
 tags: [pde, millennium-prize, ai]
 sources: [claymath.org, quantamagazine.org, sciencenews.org, scientificamerican.com, arxiv.org, terrytao.wordpress.com, github.com]
@@ -28,18 +28,21 @@ The Navier-Stokes equations model fluid motion. In three dimensions, can a smoot
 
 **Earlier AI work (not a solution):** In Sep 2025, a Google DeepMind-led team including [[Tristan Buckmaster]] and [[Javier Gomez-Serrano|Javier Gómez-Serrano]] found *unstable* blow-up candidates in related fluid equations (arXiv 2509.14185). See [[AI as Research Collaborator]].
 
+**A related crack (refereed):** Dallas Albritton, Elia Brué, and Maria Colombo showed that with a specially built outside force, two different Leray weak solutions can start from the same (zero) initial state, so that classical class of solutions is not always unique (arXiv 2112.03116; *Annals of Mathematics*, 2022). It says nothing about blow-up of smooth solutions, but it shows limits of the standard "weak" framework. Colombo is listed on the [[People]] hub.
+
 **Related but different:** [[Hilbert Sixth Problem]] asks where these equations *come from* (colliding particles), not whether their solutions stay smooth.
 
 ## Why it connects to calculus
 
 It is a question about **[[Glossary#Partial differential equation (PDE)|PDEs]]** and about what "[[Glossary#Smooth|smooth]]" really guarantees. Physically, little changes: real fluids are made of molecules, so the equations already stop applying at tiny scales.
 
-## Sources (checked 2026-11-15; Clay and arXiv items 2026-11-17; Scientific American 2026-11-18; November items 2026-12-01)
+## Sources (checked 2026-11-15; Clay and arXiv items 2026-11-17; Scientific American 2026-11-18; November items 2026-12-01; non-uniqueness items 2026-12-04)
 
 - [Unforced Euler singularity, unforced Navier-Stokes singularity, and the generalized Riemann hypothesis](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/), Terence Tao's blog, Nov 20, 2026
 - [Alpöge and Buckmaster's paper and Lean files](https://github.com/tristanbuckmaster/navier-stokes), GitHub, version of Nov 20, 2026
 - [*Quanta*'s running coverage](https://www.quantamagazine.org/updates/transformation/), Nov 20, 2026 entry
 
+- [Non-uniqueness of Leray solutions of the forced Navier-Stokes equations](https://arxiv.org/abs/2112.03116), Albritton, Brué, and Colombo, arXiv 2021 (*Annals of Mathematics* 196, 2022); [EPFL news on Colombo's EMS Prize](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize), Jul 2024
 - [Clay Institute problem page](https://www.claymath.org/millennium/navier-stokes-equation/) (status "active") and [Clay's Sep 11, 2026 announcement](https://www.claymath.org/news/navier-stokes-announcement/)
 - [Navier-Stokes lost in translation](https://arxiv.org/abs/2610.08144), Bastounis, Circelli, Hansen, arXiv preprint, Oct 6, 2026
 - [AI Has Solved One of Math's $1 Million Millennium Prize Problems](https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/), Quanta, Sep 8, 2026. The headline says "solved", but the article says the result still has to hold up to scrutiny.
