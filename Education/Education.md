@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Education
@@ -16,7 +16,9 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 - [[AP Calculus]]: the AB and BC exams, what changes in May 2027, and pass rates since 2002, plus the new AP Precalculus
 - [[Active Learning in Calculus]]: a randomized trial of 811 students that compared group work with lectures, and its fine print
 - [[AI Tutors in Math Class]]: five randomized trials of chatbot tutors, why practice gains don't always survive the test, and what's missing for calculus
-- [[Calculus or Statistics Debate]]: is high school calculus the ticket to college? A Texas study, Caltech's 2023 rule change, and what is still unknown; UC's 2025 restatement of its math rules
+- [[Straight Into Calculus]]: California's 2022 law that starts community college STEM majors in calculus with support on the side, and the fight over the data
+- [[Calculus Misconceptions]]: "you never reach the limit," "a tangent touches once," and other well-documented wrong ideas, from 40 years of research
+- [[Calculus or Statistics Debate]]: is high school calculus the ticket to college? A Texas study, Caltech's 2023 rule change, and what is still unknown; UC's 2025 restatement of its math rules; California data on whether statistics is replacing calculus
 
 ## Notes elsewhere in the Atlas
 

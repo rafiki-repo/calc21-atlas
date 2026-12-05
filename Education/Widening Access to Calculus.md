@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-11-23
+updated: 2026-12-05
 last_checked: 2026-11-23
 tags: [access, courseware, tutoring, ai, ap-calculus]
 sources: [learnvia.org, news.mit.edu, blog.khanacademy.org, edpolicyinca.org]
@@ -15,7 +15,7 @@ sources: [learnvia.org, news.mit.edu, blog.khanacademy.org, edpolicyinca.org]
 
 A Policy Analysis for California Education (PACE) brief (Larson, Jackson, Reed, and Kurlaender, Apr 2026) tracked California public high school students:
 
-- **Fewer students reach calculus:** 17.8% of the 2015 cohort took calculus in high school, against 14.2% in 2024. Precalculus fell further, from 45.9% to 33.4%.
+- **Fewer students reach calculus:** 17.8% of graduates took calculus in high school, against 14.2% in 2024. Precalculus fell further, from 45.9% to 33.4%. (The brief labels the starting year 2015; PACE's full report gives the calculus figure for the class of 2017.)
 - **Fewer schools teach it:** among traditional public schools, the share offering calculus fell 9.5 points from 2015 to 2024. Of 1,452 schools studied, 363 had no students in calculus at all; these tended to be small or charter schools.
 - **A partial swap?** Most of the 138 schools that dropped calculus had some math **dual enrollment** (community college courses), but the authors say more research is needed on that link.
 
@@ -35,7 +35,8 @@ A Policy Analysis for California Education (PACE) brief (Larson, Jackson, Reed, 
 ## Next stop
 
 - [[AP Calculus]]: the exam many of these projects prepare students for
-- [[Calculus or Statistics Debate]]: the argument over whether calculus should be the gateway at all
+- [[Calculus or Statistics Debate]]: the argument over whether calculus should be the gateway at all, and whether statistics is taking its place
+- [[Straight Into Calculus]]: California community colleges now start STEM majors in calculus
 - [[Free Calculus Textbooks]]: the zero-cost reading list
 - [[Calculus and AI]]: why an AI tutor can be fluent and still wrong
 - [[Education]]

@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-05
+- **Skip precalculus?** New [[Education]] note: [[Straight Into Calculus]]. Under California's AB 1705, community college STEM majors start in Calculus I with a support class alongside, and a college can keep precalculus for a group only if its data show they are "highly unlikely to succeed" (the state's yardstick: under 15% finishing Calculus I in two years). Supporters and critics cite very different pass rates; no independent trial yet.
+- **The wrong ideas that make sense.** New note: [[Calculus Misconceptions]]. "You can never reach a limit," "a tangent touches the curve once," "if the function is positive, so is its slope": a map of what 40 years of research says students actually believe, built on Tall and Vinner's *concept image*.
+- **Is statistics replacing calculus?** [[Calculus or Statistics Debate]] adds a full California report (PACE, Apr 2026): seniors moved toward statistics, but not nearly enough to explain the drop in precalculus and calculus, and the drop was steepest for low-income students. Plus UC San Diego's remedial math numbers.
+- **AI tutors, from the source.** [[AI Tutors in Math Class]] now cites the Google and Eedi trial report itself: AI tutoring matched human tutors on in-platform measures, but gains on an external test matched ordinary practice.
+- **Also:** the [[Glossary]] adds *secant line* and *tangent line*. Trail 13 in [[Rabbit Holes]] gets two new stops.
 
 ## 2026-12-04
 - **Calculus, reordered.** New [[People]] profile: [[David Bressoud]] (Macalester, MAA president 2009-2011). He led national studies of how college Calculus I actually goes, and his book *Calculus Reordered* (2019) points out that the big ideas arrived as accumulation, then rates of change, then series, and **limits last**, the reverse of most textbooks.

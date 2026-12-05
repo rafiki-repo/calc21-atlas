@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Rabbit Holes
@@ -133,6 +133,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Widening Access to Calculus]]: why fewer California schools offer it, and who is trying to fill the gap
 6. [[Free Calculus Textbooks]]: what a school with no budget can use
 7. [[David Bressoud]]: who ran national studies of college Calculus I, and makes a case for teaching it in historical order
+8. [[Straight Into Calculus]]: California skips precalculus for STEM majors, and argues over the results
+9. [[Calculus Misconceptions]]: what students actually believe about limits and tangents
 
 ## Trail 14: From π²/6 to the Riemann hypothesis
 

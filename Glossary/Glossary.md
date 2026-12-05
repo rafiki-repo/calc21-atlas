@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-04
+updated: 2026-12-05
 sources: unverified-seed
 ---
 
@@ -177,6 +177,9 @@ An approximation of an integral made by chopping an interval into thin strips an
 
 ## S
 
+### Secant line
+A straight line through two points of a curve. Its slope is the curve's average rate of change between them. Slide the two points together and the secant becomes the [[Glossary#Tangent line|tangent line]]; that limit is the [[Glossary#Derivative|derivative]].
+
 ### Series
 A sum of infinitely many terms. See [[Basel Problem]].
 
@@ -194,6 +197,11 @@ Informally: having derivatives of all orders, with no jumps or kinks. See [[Navi
 
 ### Stochastic differential equation (SDE)
 A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].
+
+## T
+
+### Tangent line
+The straight line that best matches a curve at one point; its slope is the derivative there. Unlike a circle's tangent, it can cross the curve elsewhere, and even at the point itself (as at an inflection point). A classic trip-up; see [[Calculus Misconceptions]].
 
 ## U
 
