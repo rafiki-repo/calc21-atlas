@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-updated: 2026-12-03
+updated: 2026-12-06
 last_checked: 2026-12-03
 tags: [research, prizes, analysis, pde]
 sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
@@ -20,6 +20,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | The Riemann hypothesis | [[Levent Alpoge\|Levent Alpöge]], with Claude | Claimed (Nov 20, 2026). A 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on Nov 21; not yet understood or peer reviewed by humans | [[Riemann Hypothesis]] |
 | Quasi-Riemann hypothesis (all zeta zeros have real part between 1/12 and 11/12) | OpenAI | Claimed (Oct 2026); experts quoted by *Quanta* largely think it is correct; the 1/12 version is not formally verified | [[Riemann Hypothesis]] |
 | At least 67.2% of zeta zeros lie on the critical line (was 41.6%) | Anthropic Claude model | Company research post and Lean formalization (Aug 2026); not peer reviewed | [[Riemann Hypothesis]] |
+| Local smoothing conjecture in every dimension (would imply Kakeya and restriction in every dimension) | OpenAI | Claimed (Oct 26, 2026), Lean-checked in an "ε-loss" form; no named outside review; not peer reviewed | [[Local Smoothing Conjecture]] |
 | Forced 3D Navier-Stokes blow-up | OpenAI (AI agents), building on [[Cordoba and Martinez-Zoroa\|Córdoba and Martínez-Zoroa]] | Claimed (Sep 2026), Lean-checked, human review ongoing. An Oct 2026 preprint disputes that the Lean and written proofs match. Clay lists the problem as "active" | [[Navier-Stokes Smoothness Problem]] |
 | Unforced 3D Navier-Stokes blow-up (and unforced Euler) | [[Levent Alpoge\|Levent Alpöge]] and [[Tristan Buckmaster]] (Euler also with Matei Coiculescu), with heavy AI use | Claimed (Nov 20, 2026): paper plus Lean files; Tao says a professionally written proof still needs work. Not peer reviewed | [[Navier-Stokes Smoothness Problem]] |
 | Jacobian conjecture false in dimension 3 and up | [[Levent Alpoge\|Levent Alpöge]], with AI | Counterexample (Jul 2026), independently checked and formally verified. 2D still open | [[Jacobian Conjecture]] |

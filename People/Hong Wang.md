@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-11-14
+updated: 2026-12-06
 last_checked: 2026-11-14
 tags: [researcher, harmonic-analysis, geometric-measure-theory, fields-medal]
 sources: [simonsfoundation.org, plus.maths.org, arxiv.org/abs/2502.17655, math.ubc.ca]
@@ -28,6 +28,7 @@ sources: [simonsfoundation.org, plus.maths.org, arxiv.org/abs/2502.17655, math.u
 ## Next stop
 
 - [[Kakeya Conjecture]]: the problem itself, in plain words
+- [[Local Smoothing Conjecture]]: her 2019 wave result with Guth and Zhang, and the 2026 all-dimensions claim
 - [[Yu Deng]]: the other analysis-flavored 2026 medalist
 - [[Research Watch]]: more recent results and prizes
 - [[People]]

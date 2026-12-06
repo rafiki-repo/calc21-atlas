@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-26
-last_checked: 2026-11-26
+updated: 2026-12-06
+last_checked: 2026-12-06
 tags: [harmonic-analysis, geometric-measure-theory, fourier-analysis]
 sources: [arxiv.org/abs/2502.17655, arxiv.org/abs/2308.08819, plus.maths.org, math.ubc.ca, simonsfoundation.org, claymath.org]
 ---
@@ -23,7 +23,7 @@ sources: [arxiv.org/abs/2502.17655, arxiv.org/abs/2308.08819, plus.maths.org, ma
 |---|---|
 | 2 (the plane) | **Proved** (Davies, 1971) |
 | 3 | **Proof posted (preprint).** Hong Wang and Joshua Zahl, arXiv 2502.17655 (February 2025, 127 pages). The result is named in the citation for Wang's 2026 Fields Medal; no journal reference is listed on arXiv as of last check. |
-| 4 and up | **Open** |
+| 4 and up | **Claimed, not peer reviewed.** OpenAI says (Oct 26, 2026) that its models proved the [[Local Smoothing Conjecture]] in every dimension, which would imply Kakeya in every dimension. A Lean version exists; no expert verdict yet. |
 
 The 3D proof built on a 2022 Wang–Zahl paper on "sticky" Kakeya sets, which followed a program set out by Katz and [[Terence Tao]], and on earlier work by Łaba, Katz, Tao, Shmerkin, Pramanik, Yang, and Zahl.
 
@@ -31,7 +31,7 @@ The 3D proof built on a 2022 Wang–Zahl paper on "sticky" Kakeya sets, which fo
 
 ## Why it connects to calculus
 
-Kakeya sits at the base of a **tower of conjectures in [[Glossary#Fourier analysis|Fourier analysis]]** (restriction, local smoothing for wave equations). Those are questions about how waves add up, which is integration doing the heavy lifting. Wang told *Plus*: "If you disprove the Kakeya conjecture, then you disprove the whole tower of conjectures."
+Kakeya sits at the base of a **tower of conjectures in [[Glossary#Fourier analysis|Fourier analysis]]** (restriction, Bochner-Riesz, and at the top [[Local Smoothing Conjecture|local smoothing]] for wave equations). Those are questions about how waves add up, which is integration doing the heavy lifting. Wang told *Plus*: "If you disprove the Kakeya conjecture, then you disprove the whole tower of conjectures."
 
 ## Go deeper
 
@@ -41,6 +41,7 @@ Kakeya sits at the base of a **tower of conjectures in [[Glossary#Fourier analys
 ## Next stop
 
 - [[Hong Wang]]: who proved the 3D case
+- [[Local Smoothing Conjecture]]: the top of the tower, and the 2026 AI claim
 - [[Jacobian Conjecture]]: another simple-to-state problem, this one disproved in 3D in 2026
 - [[Moving Sofa Problem]]: the furniture version of "how much room do you need to turn?"
 - [[Research Watch]]

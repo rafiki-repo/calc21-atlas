@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-02
-last_checked: 2026-12-02
+updated: 2026-12-06
+last_checked: 2026-12-06
 tags: [ai, research, analysis, pde]
 sources: [arxiv.org, deepmind.google, tech-insider.org]
 ---
@@ -21,6 +21,9 @@ A DeepMind-led team, working with researchers at Brown, NYU, and Stanford (inclu
 
 **3. The mass release (Oct 2026)**
 OpenAI published hundreds of manuscripts from an unreleased internal model, claiming full or partial solutions to open problems, including some in differential equations. According to secondary reporting, about **42%** of top-line results had Lean-checked proofs as of Oct 7, three manuscripts were withdrawn after a sign error, and the totals vary by outlet. Mathematicians quoted in coverage raised concerns about credit, overlap with unpublished human work, and how much the field can realistically review. **Status: claims under community review.**
+
+**3b. Waves, and the whole tower (Oct 26, 2026)**
+In a second release, OpenAI claimed its models proved Sogge's 1991 [[Local Smoothing Conjecture]] for the wave equation in every dimension, with a Lean check made the day after the proof was generated. If it holds, it settles the [[Kakeya Conjecture]] in every dimension as well. OpenAI calls the manuscripts "raw research data"; no outside review group is named for this result, and the Lean version proves a slightly weaker ("ε-loss") form. **Status: claimed, not peer reviewed.**
 
 **4. A conjecture falls (Jul 2026)**
 [[Levent Alpoge|Levent Alpöge]] announced a counterexample to the 87-year-old [[Jacobian Conjecture]] in three dimensions, found with an Anthropic Claude model. It is a short polynomial map that anyone can check, and several mathematicians and an Isabelle formal proof did. The two-dimensional case remains open.
@@ -47,6 +50,7 @@ AI is strongest at **search**: trying vast numbers of candidate functions, const
 - [[Navier-Stokes Smoothness Problem]]: the prize problem behind the fluid work
 - [[Jacobian Conjecture]]: what's left after the counterexample
 - [[Sendov Conjecture]]: episode 4b, an AI proof that people could read
+- [[Local Smoothing Conjecture]]: episode 3b in full
 - [[Riemann Hypothesis]]: episode 6 in full
 - [[Proof in the Age of AI]]: the arguments these episodes set off
 - [[Open Problems]]
@@ -60,5 +64,6 @@ AI is strongest at **search**: trying vast numbers of candidate functions, const
 - [OpenAI math repository formalizes about 42% in Lean](https://tech-insider.org/openai-math-papers-lean-verification-42-percent-2026/), tech-insider.org, Oct 2026 (secondary reporting; OpenAI's own page could not be fetched)
 - [Using AI, Mathematicians Find Hidden Glitches in Fluid Equations](https://www.quantamagazine.org/using-ai-mathematicians-find-hidden-glitches-in-fluid-equations-20260109/), Quanta, Jan 9, 2026 (checked 2026-11-21)
 - Episodes 4-5 (checked 2026-11-15): see the sources listed in [[Jacobian Conjecture]] and [[Navier-Stokes Smoothness Problem]]
+- Episode 3b (checked 2026-12-06): see the sources listed in [[Local Smoothing Conjecture]]
 - Episode 4b (checked 2026-12-02): see the sources listed in [[Sendov Conjecture]]
 - Episode 6 (checked 2026-11-26): see the sources listed in [[Riemann Hypothesis]]

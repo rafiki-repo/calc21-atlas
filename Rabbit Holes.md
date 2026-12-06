@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Rabbit Holes
@@ -60,9 +60,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Research Watch]] — what got proved lately, and which prizes noticed
 2. [[Kakeya Conjecture]] — spin a needle in almost no space
 3. [[Hong Wang]] — who cracked the 3D case
-4. [[Hilbert Sixth Problem]] — from billiard balls to Boltzmann to fluids
-5. [[Yu Deng]] — the PDE side of the 2026 medals
-6. [[Navier-Stokes Smoothness Problem]] — the fluid question with a contested 2026 claim
+4. [[Local Smoothing Conjecture]] — the top of Kakeya's tower, which an AI company says it climbed in Oct 2026
+5. [[Hilbert Sixth Problem]] — from billiard balls to Boltzmann to fluids
+6. [[Yu Deng]] — the PDE side of the 2026 medals
+7. [[Navier-Stokes Smoothness Problem]] — the fluid question with a contested 2026 claim
 
 ## Trail 7: Integrals for sport
 

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-02
+updated: 2026-12-06
 ---
 
 # Open Problems
@@ -17,7 +17,8 @@ Every entry states its **status** and **last_checked** date. Claimed proofs are 
 | [[Riemann Hypothesis]] | Complex analysis / number theory | Where are the zeros of the zeta function? (proof claimed with AI, Nov 2026; Lean-certified, not yet understood by humans) |
 | [[Navier-Stokes Smoothness Problem]] | Differential equations | Do smooth fluid flows stay smooth forever? (forced and unforced blow-up claimed with AI, 2026; under review) |
 | [[Jacobian Conjecture]] | Multivariable calculus / algebra | When is a polynomial map reversible? (false in 3D+ since 2026; 2D open) |
-| [[Kakeya Conjecture]] | Harmonic analysis | How thin can a needle-turning set be? (3D case: proof posted 2025) |
+| [[Kakeya Conjecture]] | Harmonic analysis | How thin can a needle-turning set be? (3D case: proof posted 2025; all dimensions claimed by OpenAI, Oct 2026) |
+| [[Local Smoothing Conjecture]] | Wave equations / harmonic analysis | How much does averaging over time smooth a wave? (2D proved 2019; all dimensions claimed by OpenAI with a Lean check, Oct 2026; not peer reviewed) |
 | [[Hilbert Sixth Problem]] | PDEs / mathematical physics | Can fluid equations be derived from colliding particles? (claimed progress, 2025) |
 | [[Moving Sofa Problem]] | Optimization / geometry | What is the biggest sofa that fits around a corner? (proof posted 2024; in peer review) |
 | [[Sendov Conjecture]] | Polynomials / complex analysis | Is every root of a polynomial close to a flat spot? (AI-assisted proof posted Aug 2026, simplified by Tao, Lean-checked; not yet peer reviewed) |

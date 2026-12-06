@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-11-24
+updated: 2026-12-06
 last_checked: 2026-11-24
 tags: [ai, proof-assistants, lean, education]
 sources: [theregister.com, arxiv.org, teorth.github.io, math-inc.github.io, deepmind.google, techcrunch.com]
@@ -30,7 +30,7 @@ The evidence is still thin and mostly from preprints or vendors, but some consis
 - **Hard integrals are still hard.** **IntegralBench** (arXiv preprint, Jul 2025) set nine models 317 graduate-level definite integrals from a textbook and integral competitions. The best, Qwen3-235B, got about **50%** numerically right (56% in exact form), with three tries per problem. Models have moved on since, so this is a baseline, not a verdict.
 - **As a tutor, not a solver.** Randomized trials of AI tutors exist for school math and physics, but not yet for college calculus. Results are mixed: big practice gains, small or no test gains. See [[AI Tutors in Math Class]].
 
-**A useful distinction:** a fluent explanation is not the same as a checked one. That gap is why proof assistants (next row) attract so much interest.
+**A useful distinction:** a fluent explanation is not the same as a checked one. That gap is why proof assistants (next row) attract so much interest. A first small step for everyday calculus: an Oct 2026 preprint describes a Lean tool that returns a derivative together with a machine-checked proof that it is right (see [[Proof Assistants and Lean]]).
 
 ## Next stop
 

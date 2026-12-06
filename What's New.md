@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-06
+- **A wave, a tower, a claim.** New [[Open Problems]] note: [[Local Smoothing Conjecture]]. Average a wave over a short time and it gets a little smoother; Sogge guessed in 1991 exactly how much. It sits atop a tower of conjectures with [[Kakeya Conjecture|Kakeya]] at the bottom. Guth, Wang, and Zhang proved the 2D case in 2019. On Oct 26, 2026 OpenAI claimed a proof in every dimension, with a Lean check of a slightly weaker form. No outside review is named, and it is not peer reviewed. [[Kakeya Conjecture]], [[AI as Research Collaborator]] (episode 3b), and [[Research Watch]] are updated to match.
+- **Whose name goes on the paper?** [[Proof in the Age of AI]] adds the Leiden Declaration (June 2026; AI is "a tool rather than an author," backed by the International Mathematical Union) and how the AI labs now sign their papers three different ways.
+- **Checked by machine, two ways.** [[Proof Assistants and Lean]] adds the Lean formalization of Carleson's 1966 theorem on Fourier series, and an Oct 2026 preprint whose tool differentiates a formula *and* proves the answer right.
+- **No noise required.** [[Diffusion Models]] adds flow matching and rectified flow: newer image generators that follow a plain ODE, even a straight line, from static to picture.
+- **Also:** the [[Glossary]] adds *Fourier series* and *wave equation*. Trail 6 in [[Rabbit Holes]] gets a new stop.
 
 ## 2026-12-05
 - **Skip precalculus?** New [[Education]] note: [[Straight Into Calculus]]. Under California's AB 1705, community college STEM majors start in Calculus I with a support class alongside, and a college can keep precalculus for a group only if its data show they are "highly unlikely to succeed" (the state's yardstick: under 15% finishing Calculus I in two years). Supporters and critics cite very different pass rates; no independent trial yet.

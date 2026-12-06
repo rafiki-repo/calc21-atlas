@@ -1,10 +1,10 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-01
-last_checked: 2026-12-01
+updated: 2026-12-06
+last_checked: 2026-12-06
 tags: [ai, proof, lean, community, culture]
-sources: [theconversation.com, sciencenews.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
+sources: [theconversation.com, sciencenews.org, universiteitleiden.nl, quantamagazine.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
 ---
 
 # Proof in the Age of AI
@@ -13,7 +13,7 @@ sources: [theconversation.com, sciencenews.org, scientificamerican.com, terrytao
 
 ## Why now
 
-Within a few weeks, AI-assisted claims landed on three problems of analysis: the [[Riemann Hypothesis]] (Nov 20), unforced blow-up for the [[Navier-Stokes Smoothness Problem|Navier-Stokes]] and Euler equations (Nov 20), and, earlier, forced Navier-Stokes (Sep). Each came with a machine-checked **[[Glossary#Formal proof|formal proof]]** in Lean. That left the community arguing about five questions.
+Within a few weeks, AI-assisted claims landed on four problems of analysis: the [[Riemann Hypothesis]] (Nov 20), unforced blow-up for the [[Navier-Stokes Smoothness Problem|Navier-Stokes]] and Euler equations (Nov 20), the [[Local Smoothing Conjecture]] for waves (Oct 26), and, earlier, forced Navier-Stokes (Sep). Each came with a machine-checked **[[Glossary#Formal proof|formal proof]]** in Lean. That left the community arguing about five questions.
 
 ## The five arguments
 
@@ -29,17 +29,21 @@ Lee reports frustration at AI companies releasing unvetted manuscripts, which ha
 **4. Who is responsible?**
 A group calling itself the Association for Human Mathematics said no human can claim responsibility for the Riemann proof (per *Science News*, which gave no details on the group). Bryna Kra (Northwestern) took the opposite view of this case: it was not AI alone, since Alpöge, an experienced mathematician, worked back and forth with Claude.
 
+**Who goes on the byline?** The **Leiden Declaration** (June 2026), written by 16 mathematicians and philosophers convened by Jim Portegies, treats AI as "a tool rather than an author": humans stay fully responsible and disclose which tools they used. The International Mathematical Union backs it. The AI labs split three ways, per *Quanta* (Nov 24): OpenAI's recent papers list "OpenAI" as author, Anthropic lists Claude, and Google DeepMind keeps human author lists. *Quanta* also reports that about half of new math papers now disclose AI use, which one researcher it quotes thinks is an undercount.
+
 **5. Does "human-made" become a label?**
 The same day, AMS president Ravi Vakil posted a 940-page manuscript by Alessandro Masullo, claiming the generalized Riemann hypothesis, as "all human, with no AI." It is under "major revision," per Brian Conrad (*Scientific American*). Meanwhile, the [[Putnam Competition]] split its exam into four sessions, which university pages relay as a response to AI's "challenges" to competition security.
 
 ## Where calculus comes in
 
-Every flashpoint so far is a question in **analysis**, the rigorous side of calculus: where a complex function vanishes, whether a fluid's velocity can become infinite. The 19th-century push to define limits exactly ([[Cauchy and Bolzano]], [[Weierstrass Function]]) was also an argument about when a proof counts. This is the latest round.
+Every flashpoint so far is a question in **analysis**, the rigorous side of calculus: where a complex function vanishes, whether a fluid's velocity can become infinite, how much a wave smooths out over time. The 19th-century push to define limits exactly ([[Cauchy and Bolzano]], [[Weierstrass Function]]) was also an argument about when a proof counts. This is the latest round.
 
 ## Go deeper
 
 - ["'The sacred object in mathematics': the Riemann hypothesis, AI and a proof no human can read"](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276), Melissa Lee, *The Conversation*, Nov 22, 2026. Free.
 - ["Math's holy grail, the Riemann hypothesis, appears solved with AI's help"](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai), *Science News*, Nov 23, 2026. A range of reactions.
+- [Leiden Declaration warns AI is challenging the core values of mathematics](https://www.universiteitleiden.nl/en/news/2026/06/leiden-declaration-warns-ai-is-challenging-the-core-values-of-mathematics), Leiden University, Jun 2, 2026: the five threats and the recommendations, in brief
+- [Transformation](https://www.quantamagazine.org/updates/transformation/), *Quanta*'s weekly AI-and-math column (authorship item, Nov 24, 2026)
 - [Tao's Nov 20 post](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/) on the unforced fluid claims and the generalized Riemann hypothesis
 - ["Will AI kill us all---or just make mathematicians obsolete?"](https://arxiv.org/abs/2610.29713), Sergiu Klainerman, arXiv essay (math.HO), Oct 2026
 

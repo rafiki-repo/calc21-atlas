@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-05
+updated: 2026-12-06
 sources: unverified-seed
 ---
 
@@ -96,6 +96,9 @@ A proof written in a precise language in which software can check every step. Se
 
 ### Fourier analysis
 Breaking a complicated signal or function into a sum of simple waves (sines and cosines), then studying it piece by piece. The wider field is called *harmonic analysis*. See [[Kakeya Conjecture]].
+
+### Fourier series
+Writing a periodic function as an infinite sum of sines and cosines. Whether that sum actually adds back up to the function, point by point, was a 150-year puzzle that Carleson settled in 1966 ("almost everywhere"). See [[Proof Assistants and Lean]].
 
 ### Fractional derivative
 A derivative of non-whole order, such as a half derivative: do it twice and you get the ordinary derivative. Unlike the ordinary kind, it depends on the function's whole history back to a starting point. See [[Fractional Calculus]].
@@ -214,6 +217,9 @@ A sequence of functions converges *uniformly* if, past some point, every functio
 A rule that attaches an arrow (a vector) to every point in space, like wind speed and direction on a weather map. See [[CalcPlot3D]].
 
 ## W
+
+### Wave equation
+The [[Glossary#Partial differential equation (PDE)|PDE]] for things that ripple: sound, light, a plucked string. Its second derivative in time matches its spread in space, so disturbances travel at a fixed speed. See [[Local Smoothing Conjecture]].
 
 ### Weak solution
 A looser kind of solution to a differential equation. It only has to satisfy the equation "on average" (after integrating against test functions), so it may have kinks or jumps where derivatives do not exist. Weak solutions of fluid equations can be strangely non-unique; see [[Tristan Buckmaster]].
