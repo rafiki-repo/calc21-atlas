@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-07
+- **The 2 a.m. calculus site.** New [[Resources]] note: [[Pauls Online Notes|Paul's Online Notes]]. Paul Dawkins put his Lamar University class notes online (the copyright line starts in 2003) because of rising textbook prices; they now cover Calculus I-III and differential equations, with worked practice problems. Free and still maintained, but copyrighted rather than openly licensed, which the note spells out.
+- **Differential equations on day one.** [[Free Calculus Textbooks]] adds *Calculus in Context*, a 1995 reform text from four Massachusetts colleges that opens with an epidemic model. A "definitive" final edition came out in 2026 under CC BY-SA.
+- **AI courseware goes to 12 campuses.** [[Widening Access to Calculus]] adds Courseware Lighthouse: free Learnvia courseware, with a built-in AI tutor, in Calculus I at 12 public institutions from fall 2026. No results yet.
+- **More ways in.** [[Open Problems]] now points to Wikipedia's list of unsolved problems in all of math (thanks to reader Gregory). [[Fractional Calculus]] adds a technical survey on the fractional Laplacian. [[Resources]] lists Robert Ghrist's free Penn calculus course.
+- **Also:** the [[Glossary]] adds *local linearity* and *open educational resource (OER)*. Trail 5 in [[Rabbit Holes]] gets a new stop.
 
 ## 2026-12-06
 - **A wave, a tower, a claim.** New [[Open Problems]] note: [[Local Smoothing Conjecture]]. Average a wave over a short time and it gets a little smoother; Sogge guessed in 1991 exactly how much. It sits atop a tower of conjectures with [[Kakeya Conjecture|Kakeya]] at the bottom. Guth, Wang, and Zhang proved the 2D case in 2019. On Oct 26, 2026 OpenAI claimed a proof in every dimension, with a Lean check of a slightly weaker form. No outside review is named, and it is not peer reviewed. [[Kakeya Conjecture]], [[AI as Research Collaborator]] (episode 3b), and [[Research Watch]] are updated to match.

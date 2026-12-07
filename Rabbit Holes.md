@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Rabbit Holes
@@ -48,12 +48,13 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 ## Trail 5: Calculus on a zero budget
 
 1. [[Free Calculus Textbooks]] — open textbooks, side by side
-2. [[MIT OCW Single Variable Calculus]] — an MIT semester, no tuition
-3. [[Gilbert Strang]] — a second MIT calculus, as a free book and 17 short videos
-4. [[Trefor Bazett]] — free "video books" that pair lessons with exercises
-5. [[CalcPlot3D]] — for when calculus goes 3D
-6. [[Graphing and Computer Algebra Tools]] — free graphing and algebra in a browser tab
-7. [[Widening Access to Calculus]] — who is trying to get calculus to more students
+2. [[Pauls Online Notes|Paul's Online Notes]] — free step-by-step notes and worked problems, one topic per page
+3. [[MIT OCW Single Variable Calculus]] — an MIT semester, no tuition
+4. [[Gilbert Strang]] — a second MIT calculus, as a free book and 17 short videos
+5. [[Trefor Bazett]] — free "video books" that pair lessons with exercises
+6. [[CalcPlot3D]] — for when calculus goes 3D
+7. [[Graphing and Computer Algebra Tools]] — free graphing and algebra in a browser tab
+8. [[Widening Access to Calculus]] — who is trying to get calculus to more students
 
 ## Trail 6: Medal-winning analysis
 

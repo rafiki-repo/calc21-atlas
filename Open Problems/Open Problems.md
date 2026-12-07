@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Open Problems
@@ -26,6 +26,7 @@ Every entry states its **status** and **last_checked** date. Claimed proofs are 
 
 For recent results and prizes in analysis, see [[Research Watch]].
 
-## Ideas to add
+## Beyond this list
 
-Open questions in classical analysis, in PDEs, and in the foundations of integration and differentiation. Add only well-documented problems with a stable source.
+- **Wikipedia's [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)** covers every field, from algebra to topology. Its *Analysis* section holds the ones nearest calculus (the Brennan conjecture, Smale's mean value problem, regularity of the Euler equations), and it tracks problems solved since 2015. Thanks to reader Gregory for the suggestion. (checked 2026-12-07)
+- **Know a well-sourced open problem we've missed?** Suggest it through calc21.com or as an issue on the Atlas repository.

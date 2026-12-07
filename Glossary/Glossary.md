@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-06
+updated: 2026-12-07
 sources: unverified-seed
 ---
 
@@ -140,6 +140,9 @@ For a map with several inputs and outputs, the Jacobian is the grid (matrix) of 
 ### Limit
 The value a function approaches as its input approaches some point. The idea that makes "instantaneous" meaningful.
 
+### Local linearity
+Zoom in far enough on a differentiable function's graph and it looks like a straight line: its [[#Tangent line|tangent line]]. The derivative is the slope of that line. Some courses, such as the free *Calculus in Context*, introduce the derivative this way. See [[Free Calculus Textbooks]].
+
 ## M
 
 ### Method of exhaustion
@@ -147,6 +150,11 @@ The ancient Greek way to find a curved area or volume without limits: trap it be
 
 ### Mean value theorem
 If a function is continuous on a closed interval and differentiable inside it, then at some point its instantaneous slope equals its average slope over the whole interval. Drive 120 km in 2 hours, and at some moment the speedometer read exactly 60 km/h. It links what a derivative says at one point to what a function does overall.
+
+## O
+
+### Open educational resource (OER)
+Teaching material, such as a textbook, released under a license that lets anyone use, copy, and adapt it, often a Creative Commons license. "Free to read" is not the same thing: [[Pauls Online Notes|Paul's Online Notes]] is free but copyrighted. See [[Free Calculus Textbooks]].
 
 ## P
 

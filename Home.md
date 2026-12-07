@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Calc21 Atlas
@@ -40,6 +40,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **A million-dollar prize for understanding how water flows, and two AI-driven claims in 2026. Is it settled?** → [[Navier-Stokes Smoothness Problem]]
 - **Can a computer check a calculus proof, and can AI write one?** → [[Calculus and AI]]
 - **Can you learn calculus without paying for a textbook?** → [[Free Calculus Textbooks]]
+- **Where do so many late-night calculus searches end up?** → [[Pauls Online Notes|Paul's Online Notes]]
 - **Who posted his MIT lectures online in 2001, then got a standing ovation at 88?** → [[Gilbert Strang]]
 - **An 87-year-old conjecture, toppled by a counterexample an AI helped find (but only in 3D)** → [[Jacobian Conjecture]]
 - **Can integration be a spectator sport?** → [[MIT Integration Bee]]

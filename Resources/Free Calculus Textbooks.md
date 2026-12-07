@@ -1,11 +1,11 @@
 ---
 type: resource
 status: draft
-updated: 2026-11-25
+updated: 2026-12-07
 last_checked: 2026-11-13
 cost: free online; optional paid print
 tags: [textbooks, oer, open-source]
-sources: [openstax.org, activecalculus.org, personal.math.ubc.ca]
+sources: [openstax.org, activecalculus.org, personal.math.ubc.ca, scholarworks.smith.edu]
 ---
 
 # Free Calculus Textbooks
@@ -26,11 +26,15 @@ sources: [openstax.org, activecalculus.org, personal.math.ubc.ca]
 
 - **Active Calculus**, 2026: a print edition of the single-variable 2nd edition (January), print workbooks and a version with revised previews and exercises (August), and an HTML and Runestone release of the multivariable 2nd edition (August), according to the project's news posts.
 - **OpenStax**: no new edition found as of this check.
+- **Calculus in Context**, 2026: a "definitive" and final edition of the 1995 book (below), corrected and updated, with separate screen and print PDFs.
 
 ## Also free
 
 - **[CLP Calculus](https://personal.math.ubc.ca/~CLP/)** (UBC): four volumes (differential, integral, multivariable, vector) plus problem books, by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager. Written around 2015-2018 because textbook prices kept rising. Free PDF and web versions; CC BY-NC-SA 4.0 source files (checked 2026-11-25).
+- **[Calculus in Context: The Five College Calculus Project](https://scholarworks.smith.edu/textbooks/11)** by James Callahan, Kenneth Hoffman, David Cox, Donal O'Shea, Harriet Pollatsek, and Lester Senechal (Smith, Hampshire, Amherst, and Mount Holyoke). A reform text from 1995 that puts **differential equations first**: chapter 1 models the spread of a disease and solves it numerically, and the derivative arrives later by zooming in on graphs until they look straight. Free PDFs, instructor handbook, solution manual, and LaTeX source under CC BY-SA 4.0 (checked 2026-12-07). Its 1990s computer programs are in QBasic.
 - **Strang's own *Calculus*** (3rd ed., first printed 1991): one volume, single variable through vector calculus, as a PDF on MIT OpenCourseWare. See [[Gilbert Strang]] (checked 2026-11-22).
+
+Not a textbook, but often used like one: [[Pauls Online Notes|Paul's Online Notes]], free and detailed, though copyrighted rather than openly licensed.
 
 ## Good for / not good for
 
@@ -47,4 +51,5 @@ sources: [openstax.org, activecalculus.org, personal.math.ubc.ca]
 - [[MIT OCW Single Variable Calculus]]: lectures to pair with a free text
 - [[CalcPlot3D]]: for when Volume 3 goes three-dimensional
 - [[Widening Access to Calculus]]: other efforts to lower the barriers
+- [[SIR Epidemic Model]]: the model *Calculus in Context* opens with
 - [[Resources]]

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # Resources
@@ -12,7 +12,8 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 ## Textbooks
 
-- [[Free Calculus Textbooks]]: OpenStax and Active Calculus compared, plus UBC's four-volume CLP Calculus (free, open-licensed)
+- [[Free Calculus Textbooks]]: OpenStax and Active Calculus compared, plus UBC's CLP Calculus and the differential-equations-first *Calculus in Context* (free, open-licensed)
+- [[Pauls Online Notes|Paul's Online Notes]]: one Lamar University instructor's step-by-step notes for Calculus I-III and differential equations, with worked practice problems (free; copyrighted, not open-licensed)
 - [[Gilbert Strang]]'s *Calculus* (3rd ed.): a complete single- and multivariable text, free as PDF on MIT OpenCourseWare
 - Keisler's *Elementary Calculus: An Infinitesimal Approach*: first-year calculus done with infinitesimals instead of limits (free online). See [[Nonstandard Analysis]].
 
@@ -26,6 +27,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 ## Courses and lectures
 
 - [[MIT OCW Single Variable Calculus]]: a full MIT semester built for self-study (free)
+- Robert Ghrist's *Single Variable Calculus* (Penn, on Coursera since 2013): hand-drawn graphics and animations; about 60,000 learners in its first year and a half, per [Penn Today](https://penntoday.upenn.edu/news/penn-professor-s-open-calculus-course-engages-students-locally-and-globally) (free to take as of 2014; current terms not checked)
 - Strang's *Highlights of Calculus*: 17 short videos on the big ideas and on derivatives (free). See [[Gilbert Strang]].
 - MIT 18.642 stochastic calculus lectures: Itô's formula through Black-Scholes (free, advanced). See [[Stochastic Calculus]].
 
@@ -53,5 +55,5 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 ## Elsewhere in the Atlas
 
-- [[Widening Access to Calculus]]: free courseware, tutoring programs, and AI tutors
+- [[Widening Access to Calculus]]: free courseware (including the 12-campus Courseware Lighthouse rollout), tutoring programs, and AI tutors
 - [[Discrete Calculus]]: free tutorials on finite calculus, the shortcut for sums

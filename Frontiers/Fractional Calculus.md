@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-29
+updated: 2026-12-07
 last_checked: 2026-11-17
 tags: [strange-calculi, fractional-calculus, derivatives]
 sources: [mathpages.com, chalkdustmagazine.com, blog.wolfram.com]
@@ -50,6 +50,7 @@ Sources: Chalkdust and the Wolfram blog (below).
 
 - [Fractional calculus: the calculus of witchcraft and wizardry](https://chalkdustmagazine.com/features/fractional-calculus/), Rafael Prieto Curiel, *Chalkdust* (2016). Readable walk from Cauchy's formula to Caputo vs Riemann–Liouville. Free.
 - [Fractional Calculus](https://www.mathpages.com/home/kmath616/kmath616.htm), Mathpages. Sets out the 1695 question and several ways to answer it. Free.
+- [What is the fractional Laplacian?](https://arxiv.org/abs/1801.09767), Lischke, Karniadakis, and nine co-authors (*Journal of Computational Physics*; arXiv preprint 2018, revised 2019). The fractional version of the operator behind heat flow has several definitions that agree on all of space but split apart inside a box, because each treats the boundary differently. A comparison of those definitions and how to compute them. Technical; free on arXiv.
 - [Fractional Calculus in Wolfram Language 13.1](https://blog.wolfram.com/2022/08/12/fractional-calculus-in-wolfram-language-13-1/), Wolfram blog (2022). Worked examples with plots, from a commercial software vendor. Free to read.
 
 ## Next stop
