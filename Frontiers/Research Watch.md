@@ -1,10 +1,10 @@
 ---
 type: map
 status: draft
-updated: 2026-12-06
-last_checked: 2026-12-03
+updated: 2026-12-08
+last_checked: 2026-12-08
 tags: [research, prizes, analysis, pde]
-sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io]
+sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
 
 # Research Watch
@@ -30,6 +30,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Kakeya conjecture in 3D | Hong Wang, Joshua Zahl | Preprint (Feb 2025), named in a 2026 Fields Medal citation | [[Kakeya Conjecture]] |
 | Fractal uncertainty principle in all dimensions (waves cannot be fractal in both position and frequency) | Alex Cohen | Published, *Annals of Mathematics* 202 (2025); posted 2023 as an MIT grad student. Extends Bourgain and Dyatlov's 1D result (2016); used in quantum chaos | (no note yet) |
 | Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | [[Cristiana De Filippis]], Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |
+| Inside a spinning black hole, spacetime stays continuous up to the inner ("Cauchy") horizon, so the strongest form of Penrose's strong cosmic censorship fails | Mihalis Dafermos, Jonathan Luk | Published, *Annals of Mathematics* 202 (2025), about 320 pages; posted 2017 (arXiv 1710.01722). The full conclusion assumes the outside of the black hole is stable, as widely expected. A weaker form of the conjecture may survive. Cited for the 2026 Bôcher Prize | (no note yet) |
 | Furstenberg set conjecture in the plane | Kevin Ren, Hong Wang | Preprint (Aug 2023, revised Jan 2025); part of a 2026 Clay Research Award | [[Kakeya Conjecture]] |
 | Fluid equations derived from particles via Boltzmann | Yu Deng, Zaher Hani, Xiao Ma | Preprint (Mar 2025), claimed | [[Hilbert Sixth Problem]] |
 | AI-found unstable blow-ups in related fluid equations | Google DeepMind-led team | Preprint (Sep 2025) | [[AI as Research Collaborator]] |
@@ -37,16 +38,21 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 ## Prizes to watch
 
 - **Fields Medal** (every 4 years, at the ICM). **2026, Philadelphia:** [[Hong Wang]] (harmonic analysis) and [[Yu Deng]] (PDEs), plus John Pardon (symplectic geometry) and Jacob Tsimerman (number theory and algebraic geometry). The same ceremony gave the **Leelavati Prize** for outreach to Hannah Fry.
-- **Clay Research Awards** (announced Apr 14, 2026): Tuomas Orponen, Pablo Shmerkin, [[Hong Wang]], and Joshua Zahl, for harmonic-analysis work that proved the Furstenberg set conjecture in the plane and the Kakeya conjecture in 3D; and [[Yu Deng]] and Zaher Hani, for deriving the Boltzmann equation from hard spheres. (A third award, in topology, went to Burklund, Hahn, Levy, and Schlank.) Clay's **Mirzakhani New Frontiers Prize** went to Anna Skorobogatova for geometric measure theory.
+- **Breakthrough Prize in Mathematics** (announced Apr 18, 2026): [[Frank Merle]], "for breakthroughs in nonlinear evolution equations, with regards to their stability, singularity formation, or resolution into solitons." Among the **New Horizons** prizes for early-career mathematicians, [[Hong Wang]] was cited for harmonic analysis, including the local smoothing, Furstenberg, and Kakeya conjectures. A **Maryam Mirzakhani New Frontiers Prize** went to Anna Skorobogatova (a Clay Research Fellow) for geometric measure theory.
+- **Bôcher Memorial Prize** (AMS, every 3 years, for analysis papers from the past six years). **2026:** Mihalis Dafermos (Princeton) and Jonathan Luk (Stanford), for the black-hole result above, and Semyon Dyatlov (MIT), for linking how geodesics (straightest paths) behave on a curved surface to how waves behave there. His cited papers include Dyatlov and Zahl's 2016 fractal uncertainty principle, which Alex Cohen's result above extends. The 2023 round went to blow-up results, among them [[Frank Merle]]'s.
+- **Clay Research Awards** (announced Apr 14, 2026): Tuomas Orponen, Pablo Shmerkin, [[Hong Wang]], and Joshua Zahl, for harmonic-analysis work that proved the Furstenberg set conjecture in the plane and the Kakeya conjecture in 3D; and [[Yu Deng]] and Zaher Hani, for deriving the Boltzmann equation from hard spheres. (A third award, in topology, went to Burklund, Hahn, Levy, and Schlank.)
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
 - **EMS Prizes** (every 4 years, at the European Congress of Mathematics, for young researchers): the 2024 round (Seville) included analysts [[Cristiana De Filippis]] (elliptic regularity), Maria Colombo (fluid dynamics, optimal transport, kinetic theory), and Jacek Jendrej (soliton resolution for wave maps).
-- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-12-03.
+- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-12-08.
 - **Abel Prize** (yearly): 2026 went to Gerd Faltings for arithmetic geometry, outside calculus' orbit.
 
 ## Further reading
 
 - [Graduate Student Proves a Quantum Uncertainty Principle for Fractals](https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/), *Quanta*, Aug 12, 2026 (Cohen); paper: [Annals of Mathematics](https://annals.math.princeton.edu/2025/202-1/p04), [arXiv 2305.05022](https://arxiv.org/abs/2305.05022)
 - [Long-Sought Proof Tames Some of Math's Unruliest Equations](https://www.quantamagazine.org/long-sought-proof-tames-some-of-maths-unruliest-equations-20260206/), *Quanta*, Feb 6, 2026 (De Filippis and Mingione); papers: [arXiv 2201.07369](https://arxiv.org/abs/2201.07369), [arXiv 2401.07160](https://arxiv.org/abs/2401.07160)
+
+- [Dafermos and Luk receive 2026 AMS Bôcher Memorial Prize](https://www.math.princeton.edu/news/dafermos-and-luk-receive-2026-ams-bocher-memorial-prize), Princeton Mathematics; paper: [arXiv 1710.01722](https://arxiv.org/abs/1710.01722); background: [Wikipedia: cosmic censorship hypothesis](https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis)
+- [Breakthrough Prize announces 2026 laureates](https://breakthroughprize.org/News/98) (Apr 18, 2026)
 
 ## Where to watch
 
@@ -59,4 +65,5 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - [[Calculus and AI]]: the other big research story
 - [[Riemann Hypothesis]]: 2026's biggest claim
 - [[Terence Tao]]
+- [[Frank Merle]]: 2026 Breakthrough Prize, for blow-ups and solitons
 - [[Frontiers]]

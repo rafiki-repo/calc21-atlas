@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-07
+updated: 2026-12-08
 sources: unverified-seed
 ---
 
@@ -105,6 +105,9 @@ A derivative of non-whole order, such as a half derivative: do it twice and you 
 
 ## G
 
+### Geodesic
+The straightest possible path on a curved surface or space, like a great circle on a globe. How geodesics spread apart or bunch together shapes how waves behave on that surface. See [[Research Watch]] (Dyatlov's 2026 Bôcher Prize).
+
 ### Gradient
 For a function of several variables, the vector of its partial derivatives. It points in the direction of steepest increase. See [[CalcPlot3D]] to see one.
 
@@ -205,6 +208,9 @@ A point or moment where a solution stops making sense, usually because some quan
 
 ### Smooth
 Informally: having derivatives of all orders, with no jumps or kinks. See [[Navier-Stokes Smoothness Problem]].
+
+### Soliton
+A solitary wave that keeps its shape as it travels, because the wave's tendency to spread out is exactly balanced by a nonlinear effect that pulls it together. Made famous by John Scott Russell, who chased one along a Scottish canal in 1834 (Giorgio Bidone had described one in Turin in 1826). The *soliton resolution* conjecture predicts that, for many wave equations, every solution eventually breaks up into solitons plus ripples that fade away. See [[Frank Merle]] and [[Glossary#Dispersive equation|dispersive equation]].
 
 ### Stochastic differential equation (SDE)
 A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].

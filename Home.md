@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Calc21 Atlas
@@ -81,6 +81,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **What do Antarctic ice and exploding fluids have in common? The same kind of neural network.** → [[Ching-Yao Lai]]
 - **What if calculus class starts in the wrong place? History put adding-up first and limits last.** → [[David Bressoud]]
 - **Can you teach calculus with stick figures? One math teacher wrote 28 stories to try.** → [[Ben Orlin]]
+- **Some equations look calm, then a solution shoots to infinity. Who maps how it happens? (2026's $3 million answer.)** → [[Frank Merle]]
 - **Does a wave get smoother if you watch it for a while? A 1991 guess, and an AI company's 2026 claim to have proved it in every dimension.** → [[Local Smoothing Conjecture]]
 
 ---

@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-08
+- **The blow-up cartographer.** New [[People]] profile: [[Frank Merle]] (IHES and CY Cergy Paris), winner of the 2026 **Breakthrough Prize in Mathematics** "for breakthroughs in nonlinear evolution equations." He works out when and how wave and fluid equations blow up, and with three colleagues built imploding solutions of the *compressible* fluid equations (*Annals*, 2022). Two Bôcher Prizes too.
+- **Prizes we had missed.** [[Research Watch]] adds the 2026 **Bôcher Memorial Prize**, the AMS's top prize for analysis papers: Mihalis Dafermos and Jonathan Luk showed that spacetime inside a spinning black hole stays continuous up to its inner horizon (a 320-page *Annals* paper, 2025), and Semyon Dyatlov was cited for linking geodesics and waves. Also the 2026 Breakthrough and New Horizons prizes, including one for [[Hong Wang]].
+- **A correction.** [[Research Watch]] had credited the Mirzakhani New Frontiers Prize to Clay. It is awarded by the Breakthrough Prize Foundation; Anna Skorobogatova is a Clay Research Fellow. Fixed.
+- **"Unnatural maths."** [[Proof in the Age of AI]] adds Oxford's Ben Green, writing in the *LRB* blog (Dec 1): the Riemann proof may be the kind people will struggle to motivate, and machine proofs are piling up faster than anyone can understand them.
+- **Also:** [[Resources]] adds MIT Mathlets, free applets for derivatives, Taylor polynomials, and differential equations. [[People]] lists Giuseppe Mingione, plus Dafermos and Luk. The [[Glossary]] adds *geodesic* and *soliton*. Trail 17 in [[Rabbit Holes]] gets a new stop.
 
 ## 2026-12-07
 - **The 2 a.m. calculus site.** New [[Resources]] note: [[Pauls Online Notes|Paul's Online Notes]]. Paul Dawkins put his Lamar University class notes online (the copyright line starts in 2003) because of rising textbook prices; they now cover Calculus I-III and differential equations, with worked practice problems. Free and still maintained, but copyrighted rather than openly licensed, which the note spells out.

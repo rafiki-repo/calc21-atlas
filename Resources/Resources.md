@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Resources
@@ -34,6 +34,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 ## Visualizations and interactive tools
 
 - [[CalcPlot3D]]: spin surfaces and vector fields in the browser (free)
+- [MIT Mathlets](https://mathlets.org/mathlets/): small browser applets built at MIT (credited to H. Miller) for derivatives, Riemann sums, Taylor polynomials, and above all differential equations: phase lines, Euler's method, damped springs, the heat and wave equations. Older but JavaScript, so they still run (free; CC BY-NC-SA)
 
 ## Software: graphing and computer algebra
 

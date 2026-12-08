@@ -1,10 +1,10 @@
 ---
 type: person
 status: draft
-updated: 2026-12-06
+updated: 2026-12-08
 last_checked: 2026-11-14
 tags: [researcher, harmonic-analysis, geometric-measure-theory, fields-medal]
-sources: [simonsfoundation.org, plus.maths.org, arxiv.org/abs/2502.17655, math.ubc.ca]
+sources: [breakthroughprize.org, simonsfoundation.org, plus.maths.org, arxiv.org/abs/2502.17655, math.ubc.ca]
 ---
 
 # Hong Wang
@@ -15,6 +15,7 @@ sources: [simonsfoundation.org, plus.maths.org, arxiv.org/abs/2502.17655, math.u
 
 - **2026 Fields Medal**, announced July 23, 2026 at the International Congress of Mathematicians in Philadelphia. The citation covers **harmonic analysis** and **geometric measure theory**: Fourier restriction, local smoothing for the wave equation, Falconer distance sets, Furstenberg sets in the plane, and the Kakeya problem in three dimensions.
 - **The 3D [[Kakeya Conjecture]]**, proved with **Joshua Zahl** (UBC) in a 127-page arXiv preprint posted February 2025. The medal went to Wang alone; the proof is joint work.
+- **2026 New Horizons in Mathematics Prize** (Breakthrough Prize Foundation, Apr 2026), for harmonic analysis, PDEs, and geometric measure theory, "including the local smoothing conjecture, Furstenberg set conjecture, and the Kakeya conjecture" ([announcement](https://breakthroughprize.org/News/98)).
 - Affiliations: **NYU Courant Institute** and **IHES** (France). PhD advisor: Larry Guth.
 
 > "I got interested in the Kakeya problem from Fourier analysis." (interview with *Plus*, July 2026)

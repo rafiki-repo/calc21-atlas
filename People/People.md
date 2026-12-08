@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-04
+updated: 2026-12-08
 ---
 
 # People
@@ -37,6 +37,9 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Tristan Buckmaster]]: NYU fluids analyst; wild weak solutions, then neural-network blow-up hunting and the 2026 forced-Euler claim
 - [[Javier Gomez-Serrano|Javier Gómez-Serrano]]: Brown analyst of computer-assisted proofs; co-leads the AI singularity search and worked on AlphaEvolve
 - [[Cristiana De Filippis]]: Parma analyst; with Giuseppe Mingione, proved when "uneven" elliptic equations still have smooth solutions (2024 EMS Prize)
+- [[Frank Merle]]: French analyst of blow-up and solitons in wave equations; 2026 Breakthrough Prize, two Bôcher Prizes
+- Giuseppe Mingione (Parma): regularity theory for PDEs and the calculus of variations; with [[Cristiana De Filippis]] proved Schauder theory for nonuniformly elliptic equations. Caccioppoli Prize 2010 ([Parma faculty page](https://personale.unipr.it/en/ugovdocenti/person/16723))
+- Mihalis Dafermos (Princeton) and Jonathan Luk (Stanford): showed that spacetime inside a spinning black hole stays continuous up to its inner horizon, against the strongest form of strong cosmic censorship (*Annals*, 2025; 2026 Bôcher Prize). See [[Research Watch]]
 - [[Ching-Yao Lai]]: Stanford geophysicist; physics-informed neural networks for Antarctic ice flow and for fluid blow-up hunts
 - Alex Cohen (NYU): as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025). See [[Research Watch]]
 - Maria Colombo (EPFL): holds the chair of analysis, calculus of variations, and PDEs. With Dallas Albritton and Elia Brué she showed that Leray's weak solutions of the *forced* Navier-Stokes equations need not be unique (*Annals of Mathematics*, 2022). 2024 EMS Prize ([EPFL news](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize)). See [[Navier-Stokes Smoothness Problem]]

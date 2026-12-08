@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-06
+updated: 2026-12-08
 last_checked: 2026-12-06
 tags: [ai, proof, lean, community, culture]
 sources: [theconversation.com, sciencenews.org, universiteitleiden.nl, quantamagazine.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
@@ -44,6 +44,7 @@ Every flashpoint so far is a question in **analysis**, the rigorous side of calc
 - ["Math's holy grail, the Riemann hypothesis, appears solved with AI's help"](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai), *Science News*, Nov 23, 2026. A range of reactions.
 - [Leiden Declaration warns AI is challenging the core values of mathematics](https://www.universiteitleiden.nl/en/news/2026/06/leiden-declaration-warns-ai-is-challenging-the-core-values-of-mathematics), Leiden University, Jun 2, 2026: the five threats and the recommendations, in brief
 - [Transformation](https://www.quantamagazine.org/updates/transformation/), *Quanta*'s weekly AI-and-math column (authorship item, Nov 24, 2026)
+- ["Unnatural maths"](https://www.lrb.co.uk/blog/2026/december/unnatural-maths), Ben Green (Oxford), *London Review of Books* blog, Dec 1, 2026. Suspects the Riemann proof is an "unnatural" one people will struggle to motivate, and worries that machine proofs are piling up faster than humans can understand them
 - [Tao's Nov 20 post](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/) on the unforced fluid claims and the generalized Riemann hypothesis
 - ["Will AI kill us all---or just make mathematicians obsolete?"](https://arxiv.org/abs/2610.29713), Sergiu Klainerman, arXiv essay (math.HO), Oct 2026
 
