@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-09
+- **Fill it, but don't paint it.** New [[Puzzles]] note: [[Gabriels Horn|Gabriel's Horn]]. Spin *y* = 1/*x* around the axis: the volume is exactly π, the surface area is infinite. Torricelli had it by 1641, and Hobbes, Wallis, and Barrow argued about it for decades.
+- **Lean on me.** New note: [[Block Stacking Problem]]. One book per level, the overhang grows like half the harmonic series, so with enough books it has no limit (31 books gets you past two lengths). Then in 2007 Paterson and Zwick showed counterweights do exponentially better, and a five-author follow-up proved the cube root of *n* is the true limit. 2011 Robbins Prize.
+- **The 2026 Putnam is out.** [[Putnam Competition]] adds the 87th exam (Dec 5), the first in four 90-minute sessions. The problems and unofficial solutions are posted; try **D1**, a stack of squares under a hyperbola whose series telescopes to 1. Winners not yet announced.
+- **Who are the "human mathematicians"?** [[Proof in the Age of AI]] now describes the Association for Human Mathematics from its own site: founded Sep 2026, over 1,200 members by its count, with a pledge not to work with AI companies.
+- **Also:** the [[Glossary]] adds *harmonic series* and *improper integral*. Trail 2 in [[Rabbit Holes]] gets two new stops.
 
 ## 2026-12-08
 - **The blow-up cartographer.** New [[People]] profile: [[Frank Merle]] (IHES and CY Cergy Paris), winner of the 2026 **Breakthrough Prize in Mathematics** "for breakthroughs in nonlinear evolution equations." He works out when and how wave and fluid equations blow up, and with three colleagues built imploding solutions of the *compressible* fluid equations (*Annals*, 2022). Two Bôcher Prizes too.

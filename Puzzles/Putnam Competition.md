@@ -1,8 +1,8 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-11-27
-last_checked: 2026-11-27
+updated: 2026-12-09
+last_checked: 2026-12-09
 tags: [competition, proofs, ai]
 sources: [kskedlaya.org, news.mit.edu, matharena.ai, math.gatech.edu, math.toronto.edu]
 ---
@@ -17,7 +17,9 @@ The **William Lowell Putnam Mathematical Competition** is run by the Mathematica
 
 ## New in 2026: four short sessions
 
-The **87th Putnam is on Saturday, Dec 5, 2026**, and the format changes. University pages at Georgia Tech and Toronto (checked 2026-11-27) say there are now **four 90-minute sessions of three problems each**, replacing the two 3-hour sessions. Georgia Tech reports that the MAA says the changes were made "in anticipation of challenges posed by AI to competition security." The MAA's own page could not be fetched (403), so the wording comes from those university pages.
+The **87th Putnam was held on Saturday, Dec 5, 2026**, in a new format: **four 90-minute sessions of three problems each**, labeled A to D, replacing the two 3-hour sessions. The posted problem set has exactly that shape. Georgia Tech reports that the MAA says the changes were made "in anticipation of challenges posed by AI to competition security." The MAA's own page could not be fetched (403), so that wording comes from university pages (Georgia Tech, Toronto).
+
+**The problems are out.** Kiran Kedlaya's archive posted the 2026 problems and unofficial solutions (by Manjul Bhargava, Kedlaya, and Lenny Ng) within days. Winners and scores are not announced yet. Calculus shows up in at least two: **A3** bounds an integral of *f*(*x*)*e*^(−*x*), and **D1** (below) hides a telescoping series in a picture.
 
 ## The 86th Putnam (Dec 6, 2025)
 
@@ -28,7 +30,18 @@ The **87th Putnam is on Saturday, Dec 5, 2026**, and the format changes. Univers
 
 **MathArena** (an AI evaluation group) submitted anonymized solutions from six AI systems, and the official Putnam graders scored them with the usual rubrics. According to MathArena, the best system, a DeepSeek-based agent, scored **103/120**. That would place it in the top 3 of 4,329 human participants and above the Fellow cutoff. The caveats, also from MathArena: graders found many AI solutions verbose, the evaluation was partly funded by a Google DeepMind grant, and graders knew which solutions came from AI. See [[Calculus and AI]].
 
-## Try one: 2025, problem A2
+## Try one: 2026, problem D1
+
+> Squares *Q*₁, *Q*₂, *Q*₃, ... sit in a row along the *x*-axis, each touching the next. The first touches the *y*-axis, and each square's top right corner lies on the hyperbola *xy* = 1. With *sᵢ* the side of square *Qᵢ*, show that the series *s*₁*s*₂² + *s*₂*s*₃² + *s*₃*s*₄² + ... converges, and find its sum.
+
+(Paraphrased; the official version has a picture. The sum is Σ *sᵢ sᵢ₊₁*².)
+
+<details><summary>Answer</summary>
+
+The sum is **1**. Let *tₙ* be the total width of the first *n* squares. The corner of square *n* is at (*tₙ*, *sₙ*), so *tₙ* = 1/*sₙ*. Each term then becomes 1/*tᵢ* − 1/*tᵢ₊₁*, the series telescopes to 1 − 1/*tₙ₊₁*, and *tₙ* grows without bound. Full solutions: [2026 solutions PDF](https://kskedlaya.org/putnam-archive/2026s.pdf) (unofficial).
+</details>
+
+## Try another: 2025, problem A2
 
 > Find the largest *a* and the smallest *b* such that *a*·*x*(π − *x*) ≤ sin *x* ≤ *b*·*x*(π − *x*) for every *x* between 0 and π.
 
@@ -41,11 +54,13 @@ In plain words: squeeze the sine arch between two upside-down parabolas. It is a
 
 ## Play along
 
-- [Kiran Kedlaya's Putnam archive](https://kskedlaya.org/putnam-archive/): problems from 1985 to 2025, with solutions for most years (unofficial, free)
+- [Kiran Kedlaya's Putnam archive](https://kskedlaya.org/putnam-archive/): problems from 1985 to 2026, with solutions for most years (unofficial, free)
+- [2026 problems PDF](https://kskedlaya.org/putnam-archive/2026.pdf): all twelve, in the new four-session layout
 
 ## Next stop
 
 - [[MIT Integration Bee]]: the faster, flashier cousin
 - [[Calculus and AI]]: what "AI aced an exam" does and doesn't mean
 - [[Basel Problem]]: a 17th-century Putnam-style puzzle
+- [[Block Stacking Problem]]: another series hiding in a picture
 - [[Puzzles]]

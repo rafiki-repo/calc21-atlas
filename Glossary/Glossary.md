@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 sources: unverified-seed
 ---
 
@@ -116,10 +116,16 @@ A way to minimize a function by repeatedly taking a small step in the direction 
 
 ## H
 
+### Harmonic series
+The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]] and the infinite surface of [[Gabriels Horn|Gabriel's Horn]].
+
 ### Hausdorff dimension
 A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. See [[Kakeya Conjecture]].
 
 ## I
+
+### Improper integral
+An integral over an infinite interval, or of a function that blows up somewhere in the range. It is defined as a limit, and the limit may be finite or not: ∫₁^∞ 1/*x*² d*x* = 1, while ∫₁^∞ 1/*x* d*x* is infinite. See [[Gabriels Horn|Gabriel's Horn]] and [[Gaussian Integral]].
 
 ### Infinitesimal
 A quantity smaller than any positive number but not zero. Central to early calculus (see [[Newton vs Leibniz]]); modern treatments mostly replace it with limits, though [[Nonstandard Analysis]] revives it rigorously.

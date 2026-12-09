@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Rabbit Holes
@@ -23,8 +23,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Basel Problem]] — adding up 1/n² and landing on π²/6
 2. [[Irrationality of Zeta Values]] — swap squares for fifth powers, and a 2026 preprint finally says "not a fraction"
 3. [[Sophomores Dream|Sophomore's Dream]] — an integral equals 1 + 1/2² + 1/3³ + ..., and the joke name says it shouldn't
-4. [[Glossary]] — "series" and "convergence" in plain words
-5. [[Puzzles]] — more mathematical mischief of this kind
+4. [[Block Stacking Problem]] — the harmonic series diverges, so a pile of books can lean out forever
+5. [[Gabriels Horn|Gabriel's Horn]] — 1/x² converges, 1/x doesn't, and a horn ends up with finite volume and infinite skin
+6. [[Glossary]] — "series" and "convergence" in plain words
+7. [[Puzzles]] — more mathematical mischief of this kind
 
 ## Trail 3: The edge of what's known
 

@@ -40,7 +40,7 @@ sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconver
 ## The first week's reactions
 
 - **Praise:** Ken Ono called it "a mathematical landmark"; Bryna Kra (Northwestern) called it "an historic achievement" and stressed it was not AI alone, since Alpöge worked back and forth with Claude (both per *Science News*, Nov 23).
-- **Caution:** Daniel Litt said the Lean proof is "exceedingly likely to be correct" but "No human understands it yet" (per *The Conversation*, Nov 22). A group calling itself the Association for Human Mathematics said no mathematician can "confirm with full certainty" that it is correct (per *Science News*).
+- **Caution:** Daniel Litt said the Lean proof is "exceedingly likely to be correct" but "No human understands it yet" (per *The Conversation*, Nov 22). The [[Proof in the Age of AI|Association for Human Mathematics]] said no mathematician can "confirm with full certainty" that it is correct (per *Science News*).
 - **The 250,000 pages:** Alpöge had said his English write-ups ran past 250,000 pages, and some outlets repeated the figure. On Nov 24, *Quanta* reported he now calls that a joke.
 - **The bigger argument** (what a proof is for, and who must check it) has its own note: [[Proof in the Age of AI]].
 
