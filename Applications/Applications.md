@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-11-28
+updated: 2026-12-10
 ---
 
 # Applications
@@ -19,6 +19,7 @@ Calculus out in the world: physics, engineering, biology, economics, and machine
 ## Biology and medicine
 
 - [[SIR Epidemic Model]]: three differential equations, a threshold, and herd immunity
+- [[Pharmacokinetics]]: drug levels as exponential decay, and repeated doses as a geometric series
 
 ## Economics and finance
 
@@ -31,8 +32,9 @@ Calculus out in the world: physics, engineering, biology, economics, and machine
 ## Engineering
 
 - [[PID Controller]]: past, present, and future error, as integral, value, and derivative; born steering a battleship in 1922
+- [[Euler Buckling]]: when a pushed column suddenly bows, from a 1744 eigenvalue problem
 
 ## Still to map
 
 - **Economics:** marginal analysis and optimization
-- **Engineering:** signals and structures
+- **Engineering:** signals

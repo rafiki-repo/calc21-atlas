@@ -1,0 +1,47 @@
+---
+type: application
+status: draft
+updated: 2026-12-10
+last_checked: 2026-12-10
+tags: [engineering, structures, differential-equations, eigenvalues, history]
+sources: [en.wikipedia.org (Euler's critical load), web.mst.edu (Euler history page, after Gere and Timoshenko)]
+---
+
+# Euler Buckling
+
+**Hook:** Squeeze a plastic ruler from both ends. Nothing happens, nothing happens, then it suddenly bows sideways. In 1744 Euler worked out exactly when, and the answer is a differential equation that only has a curved solution at special loads.
+
+## The setup
+
+Take a long, thin column, pinned at both ends, and push down on it with a force *P*. If it bends sideways by *w*(*x*), the push creates a bending moment *Pw*, and beam theory says that moment equals −*EI w*″. Put them together:
+
+$$EI\,w'' + P\,w = 0$$
+
+*E* measures the material's stiffness and *I* (the second moment of area) measures how the cross-section resists bending.
+
+## What the calculus tells you
+
+- **Straight is always a solution.** *w* = 0 works for any load. The question is when a *bent* solution also exists.
+- **Sines, and a catch.** The general solution is *w* = *A* cos(λ*x*) + *B* sin(λ*x*) with λ² = *P*/(*EI*). Both ends pinned forces *A* = 0 and sin(λ*L*) = 0, so λ*L* must be a multiple of π. Only special loads allow a bend: an [[Glossary#Eigenvalue|eigenvalue]] problem.
+- **The first one is the danger.** The smallest is **Euler's critical load**, *P*cr = π²*EI* / *L*². The buckled shape is half a sine wave.
+- **Length hurts, squared.** Double the length and the column buckles at a quarter of the load. Other end conditions (a fixed end, a free end) swap *L* for an "effective length" *KL*; the form of the formula stays the same.
+
+## The fine print
+
+The formula assumes a perfectly straight, uniform, slender column loaded exactly down its axis, which stays below its yield stress. Short, stubby columns crush before they buckle; for those, engineers use other rules, such as J. B. Johnson's 1893 parabolic formula. Real columns are never perfect, so design codes add safety factors.
+
+## A little history
+
+Euler derived the critical load in 1744, in *Methodus inveniendi lineas curvas*, his book on the [[Glossary#Calculus of variations|calculus of variations]]. A class page at Missouri S&T, drawing on Gere and Timoshenko's *Mechanics of Materials*, credits him as the first to derive it and the first to solve the related "elastica" problem of a bent elastic rod.
+
+## Go deeper
+
+- [Euler's critical load](https://en.wikipedia.org/wiki/Euler%27s_critical_load), Wikipedia. The derivation, the assumptions, and the general fourth-order version for other end conditions. Free.
+- [Leonhard Euler](https://web.mst.edu/jthomas/classes/2211/lessons/history/euler/index.html), Missouri S&T mechanics course history page. Short. Free.
+
+## Next stop
+
+- [[PID Controller]]: the other engineering classic on the shelf
+- [[Basel Problem]]: Euler again, and π² again, this time from an infinite sum
+- [[Glossary#Fourier series]]: the same sine waves, used to build any periodic signal
+- [[Applications]]

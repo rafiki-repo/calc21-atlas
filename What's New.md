@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-10
+- **Why the pills level off.** New [[Applications]] note: [[Pharmacokinetics]]. In the simplest model a drug decays exponentially, so its half-life is ln 2 / *k* whatever the dose. Take it on a schedule and the leftovers form a geometric series, which levels off at *C*₀ / (1 − *f*). That limit is the "steady state." (For the calculus, not for medical advice.)
+- **Holds, holds, bows.** New [[Applications]] note: [[Euler Buckling]]. A pushed column stays straight until the load reaches π²*EI*/*L*², the smallest load at which a bent solution exists. Euler had it in 1744. Double the length and it buckles at a quarter of the load.
+- **A line that fills a square.** New [[Stories]] note: [[Space-Filling Curves]]. Cantor's "I see it, but I don't believe it," Peano's 1890 curve (no picture), Hilbert's 1891 version (with one), and how these monsters later helped plan Meals on Wheels routes in Atlanta.
+- **Also:** the [[Glossary]] adds *eigenvalue* and *exponential decay*. Trail 8 in [[Rabbit Holes]] gets two new stops and Trail 10 one.
 
 ## 2026-12-09
 - **Fill it, but don't paint it.** New [[Puzzles]] note: [[Gabriels Horn|Gabriel's Horn]]. Spin *y* = 1/*x* around the axis: the volume is exactly π, the surface area is infinite. Torricelli had it by 1641, and Hobbes, Wallis, and Barrow argued about it for decades.

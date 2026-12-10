@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-01
+updated: 2026-12-10
 ---
 
 # Stories
@@ -22,5 +22,6 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 ## The rigor revolution
 - [[Cauchy and Bolzano]] — the first real definitions of limit and continuity (1817-1821), one widely read and one ignored
 - [[Weierstrass Function]] — continuous everywhere, a slope nowhere: the 1872 "monster" that broke an old belief
+- [[Space-Filling Curves]] — Peano's 1890 line that covers a whole square, and its later life routing delivery vans
 
-*(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters," such as space-filling curves.)*
+*(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters.")*

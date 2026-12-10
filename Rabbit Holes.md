@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Rabbit Holes
@@ -83,9 +83,11 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 2. [[Weather Forecasting]]: 64,000 imaginary human computers, then real ones
 3. [[PID Controller]]: an integral and a derivative inside every thermostat, first aboard a battleship
 4. [[SIR Epidemic Model]]: why outbreaks stop before everyone is infected
-5. [[Backpropagation and the Chain Rule]]: the chain rule, run millions of times inside AI
-6. [[Physics-Informed Neural Networks]]: networks that must obey the equations
-7. [[Grant Sanderson]]: the animator who makes these ideas visible
+5. [[Pharmacokinetics]]: the same kind of equation, tracking a drug instead of a disease
+6. [[Euler Buckling]]: why a column holds, holds, then suddenly bows
+7. [[Backpropagation and the Chain Rule]]: the chain rule, run millions of times inside AI
+8. [[Physics-Informed Neural Networks]]: networks that must obey the equations
+9. [[Grant Sanderson]]: the animator who makes these ideas visible
 
 ## Trail 9: Strange calculi
 
@@ -106,7 +108,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Newton vs Leibniz]]: Europe's version, and its credit fight
 6. [[Fundamental Theorem of Calculus]]: the link the forerunners did not state in general
 7. [[Weierstrass Function]]: the 1872 monster that forced calculus to get rigorous
-8. [[Nonstandard Analysis]]: the infinitely small, finally made rigorous
+8. [[Space-Filling Curves]]: the 1890 monster, a line that fills a square
+9. [[Nonstandard Analysis]]: the infinitely small, finally made rigorous
 
 ## Trail 11: Calculus in public
 
@@ -182,4 +185,4 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]]; see also Trails 12 and 17)
 - **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
-- **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" such as space-filling curves (started as Trail 16)
+- **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

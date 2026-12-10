@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Calc21 Atlas
@@ -85,6 +85,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Can you teach calculus with stick figures? One math teacher wrote 28 stories to try.** → [[Ben Orlin]]
 - **Some equations look calm, then a solution shoots to infinity. Who maps how it happens? (2026's $3 million answer.)** → [[Frank Merle]]
 - **Does a wave get smoother if you watch it for a while? A 1991 guess, and an AI company's 2026 claim to have proved it in every dimension.** → [[Local Smoothing Conjecture]]
+- **Why does "one pill every 8 hours" level off instead of piling up forever? A geometric series.** → [[Pharmacokinetics]]
+- **Push on a ruler and it suddenly bows. How hard is too hard? Euler had the formula in 1744.** → [[Euler Buckling]]
+- **Can a single unbroken line pass through every point of a square?** → [[Space-Filling Curves]]
 
 ---
 

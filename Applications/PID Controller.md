@@ -44,5 +44,6 @@ Karl Åström and T. Hägglund (*Advanced PID Control*, 2006) write that in proc
 
 - [[Fundamental Theorem of Calculus]]: why "add up the past" and "rate of change now" are two sides of one coin
 - [[Weather Forecasting]]: the other big way engineers use derivatives to look ahead
+- [[Euler Buckling]]: the structural engineer's classic, an eigenvalue problem from 1744
 - [[Glossary#Feedback|Feedback]] and [[Glossary#Derivative|Derivative]]
 - [[Applications]]

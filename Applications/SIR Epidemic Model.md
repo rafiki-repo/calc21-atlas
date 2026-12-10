@@ -43,4 +43,5 @@ Real epidemics break the model's assumptions: people mix unevenly, immunity can 
 
 - [[Glossary#Differential equation]]
 - [[Weather Forecasting]]: another case of calculus predicting the future, step by step
+- [[Pharmacokinetics]]: rate equations for a drug instead of a disease
 - [[Applications]]

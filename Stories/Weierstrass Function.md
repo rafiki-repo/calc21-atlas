@@ -50,5 +50,6 @@ Weierstrass taught at secondary schools until he was about 40, and later recalle
 - [[Cauchy and Bolzano]]: the first definitions of limit and continuity, 50 years earlier
 - [[Cavalieri and Fermat]]: the loose "infinitely thin" methods that rigor had to clean up
 - [[Stochastic Calculus]]: calculus for paths that look like this one
+- [[Space-Filling Curves]]: the next monster, 18 years later: a curve that fills a square
 - [[Nonstandard Analysis]]: a different, 20th-century answer to the rigor problem
 - [[Stories]]

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-09
+updated: 2026-12-10
 sources: unverified-seed
 ---
 
@@ -77,8 +77,14 @@ A wave equation in which waves of different frequencies travel at different spee
 
 ## E
 
+### Eigenvalue
+A special value of a parameter at which an equation has a nonzero solution that it otherwise lacks. In [[Euler Buckling]], the loads at which a pushed column can bend are eigenvalues; the smallest one is the critical load.
+
 ### Euler's constant
 The number γ ≈ 0.5772, the limit of (1 + 1/2 + ... + 1/n) − ln n. Nobody knows whether it is irrational. See [[Irrationality of Zeta Values]].
+
+### Exponential decay
+Shrinking by the same *fraction* in each equal time step, as in *y* = *y*₀*e*^(−*kt*), the solution of *dy*/*dt* = −*ky*. The time to halve, ln 2 / *k*, never changes. See [[Pharmacokinetics]].
 
 ### Extreme value theorem
 If a function is [[Glossary#Continuity|continuous]] on a closed interval [a, b], it reaches a largest and a smallest value somewhere on that interval. Drop "closed" or "continuous" and it can fail. See [[AP Calculus]], whose syllabus reworded it for Fall 2026.
