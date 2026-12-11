@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Rabbit Holes
@@ -98,6 +98,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Rough Paths]]: random-path calculus rebuilt, by tracking the area a path sweeps
 6. [[Discrete Calculus]]: no infinitely small steps at all, just steps of 1
 7. [[Quantum Calculus]]: steps that multiply, and a power rule where 3 becomes 1 + *q* + *q*²
+8. [[Time Scales Calculus]]: all of the above step sizes, gaps included, in one theory
+9. [[Multiplicative Calculus]]: a derivative that divides, where 2ˣ has slope 2
 
 ## Trail 10: Calculus before calculus
 
@@ -184,5 +186,5 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 ## Trails we want to build
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]]; see also Trails 12 and 17)
-- **Strange calculi, part 2:** Malliavin calculus, time scales (q-calculus and rough paths joined Trail 9)
+- **Strange calculi, part 2:** p-adic calculus, calculus on fractals (time scales and multiplicative calculus joined Trail 9; Malliavin is a section of [[Stochastic Calculus]])
 - **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Frontiers
@@ -24,10 +24,12 @@ Newer and stranger corners: unusual versions of calculus, plus calculus meeting 
 Versions of calculus built for jobs the ordinary kind can't do.
 
 - [[Fractional Calculus]]: half derivatives, and derivatives with memory
-- [[Stochastic Calculus]]: Itô's calculus for random, jittery paths
+- [[Stochastic Calculus]]: Itô's calculus for random, jittery paths (plus Malliavin's calculus of variations on them)
 - [[Rough Paths]]: Lyons' sturdier rebuild of it, now also a machine-learning tool
 - [[Nonstandard Analysis]]: infinitely small numbers, made rigorous in the 1960s
 - [[Discrete Calculus]]: step size 1, sums instead of integrals, and a power rule for falling powers
 - [[Quantum Calculus]]: multiply by *q* instead of adding *h*; no limits needed
+- [[Time Scales Calculus]]: one calculus for the whole line, the integers, and anything with gaps in between
+- [[Multiplicative Calculus]]: "by what factor?" instead of "by how much?"; exponentials become the straight lines
 
-*Still to map:* Malliavin calculus, calculus on time scales.
+*Still to map:* p-adic calculus, calculus on fractals.

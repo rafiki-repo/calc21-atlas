@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-29
+updated: 2026-12-11
 last_checked: 2026-11-29
 tags: [strange-calculi, q-calculus, q-series, derivatives, integrals]
 sources: [arXiv math/9403216 (Koornwinder), mathshistory.st-andrews.ac.uk, en.wikipedia.org]
@@ -60,6 +60,7 @@ Koornwinder's tutorial calls it "an infinite Riemann sum" with uneven widths. Th
 ## Next stop
 
 - [[Discrete Calculus]]: the h = 1 cousin, with falling powers in place of q-brackets
+- [[Time Scales Calculus]]: where the *qx* grid is just one choice of time scale
 - [[Fractional Calculus]]: another way to bend the derivative
 - [[Glossary#q-analog|q-analog]]
 - [[Frontiers]]

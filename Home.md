@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Calc21 Atlas
@@ -88,6 +88,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Why does "one pill every 8 hours" level off instead of piling up forever? A geometric series.** → [[Pharmacokinetics]]
 - **Push on a ruler and it suddenly bows. How hard is too hard? Euler had the formula in 1744.** → [[Euler Buckling]]
 - **Can a single unbroken line pass through every point of a square?** → [[Space-Filling Curves]]
+- **On the integers, the function that is its own derivative is 2ˣ, not eˣ. Why?** → [[Time Scales Calculus]]
+- **What if a derivative asked "by what factor?" instead of "by how much?"** → [[Multiplicative Calculus]]
 
 ---
 

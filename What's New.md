@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-11
+- **One calculus, any clock.** New [[Frontiers]] note: [[Time Scales Calculus]]. Stefan Hilger's 1988 thesis built a single calculus for the real line, the integers, and any closed set in between, gaps included. The derivative of *t*² comes out 2*t*, 2*t* + 1, or (1 + *q*)*t* depending on where you live, and on the integers the function that is its own derivative is 2ᵗ. Used for insects that breed in season and die off in winter, and in a 2023 preprint on multi-dose drug models.
+- **By what factor?** New note: [[Multiplicative Calculus]]. Divide instead of subtract and the derivative of 2ˣ is the constant 2, the product rule loses its cross terms, and the Fundamental Theorem gives *f*(*b*)/*f*(*a*). From Volterra's 1887 product integral to Grossman and Katz's 1972 *Non-Newtonian Calculus*, with the catch spelled out: for ordinary functions it is the log-derivative in a new coat.
+- **Calculus of variations on a random path.** [[Stochastic Calculus]] adds a short section on Malliavin calculus, from David Nualart's course notes, with the one-line bell-curve version that produces Hermite polynomials.
+- **When the body can't keep up.** [[Pharmacokinetics]] adds zero-order elimination: Michaelis-Menten saturation, where clearance hits a ceiling.
+- **Also:** the [[Glossary]] adds *product integral* and *time scale*. Trail 9 in [[Rabbit Holes]] gets two new stops.
 
 ## 2026-12-10
 - **Why the pills level off.** New [[Applications]] note: [[Pharmacokinetics]]. In the simplest model a drug decays exponentially, so its half-life is ln 2 / *k* whatever the dose. Take it on a schedule and the leftovers form a geometric series, which levels off at *C*₀ / (1 − *f*). That limit is the "steady state." (For the calculus, not for medical advice.)

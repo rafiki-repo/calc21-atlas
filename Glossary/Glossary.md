@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-10
+updated: 2026-12-11
 sources: unverified-seed
 ---
 
@@ -182,6 +182,9 @@ A [[Glossary#Differential equation|differential equation]] whose unknown functio
 ### Power series
 An "infinite polynomial" a₀ + a₁x + a₂x² + ..., such as the series for sine or cosine. Found for trigonometric functions in Kerala around 1400 and in Europe in the 17th century. See [[Kerala School]] and [[Glossary#Series|Series]].
 
+### Product integral
+The multiplying version of an integral: instead of adding up infinitely many tiny pieces, multiply infinitely many factors close to 1. For a positive function it equals exp(∫ ln *f*). Introduced by Volterra in 1887. See [[Multiplicative Calculus]].
+
 ### Proof assistant
 Software, such as Lean, that checks proofs step by step against strict logical rules. It confirms the logic, but not whether the statement says what was intended. See [[Proof Assistants and Lean]].
 
@@ -228,6 +231,9 @@ A solitary wave that keeps its shape as it travels, because the wave's tendency 
 A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].
 
 ## T
+
+### Time scale
+Any closed set of real numbers used as the "times" a function is defined on: the whole line, the integers, or a mix with gaps. Calculus on a time scale covers derivatives and differences in one theory. See [[Time Scales Calculus]].
 
 ### Tangent line
 The straight line that best matches a curve at one point; its slope is the derivative there. Unlike a circle's tangent, it can cross the curve elsewhere, and even at the point itself (as at an inflection point). A classic trip-up; see [[Calculus Misconceptions]].

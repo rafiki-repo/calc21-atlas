@@ -1,8 +1,8 @@
 ---
 type: application
 status: draft
-updated: 2026-12-10
-last_checked: 2026-12-10
+updated: 2026-12-11
+last_checked: 2026-12-11
 tags: [biology, medicine, exponential-decay, differential-equations, series]
 sources: [med.libretexts.org (Rosow, Standaert, Strichartz, Principles of Pharmacology, from MIT OCW HST.151)]
 ---
@@ -28,15 +28,17 @@ Here *C* is the concentration in the blood and *k* is the elimination rate const
 
 ## The fine print
 
-Real bodies are not one tank. Many drugs need two or more compartments (blood, then tissues), and some, at high doses, are cleared at a fixed *amount* per hour rather than a fixed fraction, so the exponential model fails. Dosing decisions involve far more than this sketch; it is here for the calculus, not for medical advice.
+Real bodies are not one tank. Many drugs need two or more compartments (blood, then tissues), and some, at high doses, are cleared at a fixed *amount* per hour rather than a fixed fraction, so the exponential model fails. That happens when the body's clearing machinery is saturated: in the **Michaelis-Menten** model the removal rate is proportional to the level when it is low (first-order) but levels off at a ceiling when it is high (**zero-order**). Wikipedia lists blood-alcohol clearance among the model's uses. Dosing decisions involve far more than this sketch; it is here for the calculus, not for medical advice.
 
 ## Go deeper
 
 - [Pharmacokinetics I](https://med.libretexts.org/Bookshelves/Pharmacology/Principles_of_Pharmacology_(Rosow_Standaert_and_Strichartz)/01%3A_Chapters/1.03%3A_Pharmacokinetics_I), Carl Rosow, David Standaert, and Gary Strichartz, *Principles of Pharmacology* (from MIT OpenCourseWare HST.151, 2005), on Medicine LibreTexts. Half-life, clearance, infusions, and multiple dosing, with the formulas. Free, CC BY-NC-SA.
+- [Michaelis-Menten kinetics](https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics), Wikipedia. The saturation curve behind zero-order elimination; lists blood-alcohol clearance among its uses.
 
 ## Next stop
 
 - [[SIR Epidemic Model]]: another small system of rate equations from medicine
+- [[Time Scales Calculus]]: one framework for continuous decay punctuated by doses
 - [[Basel Problem]]: more infinite series that add up to something finite
 - [[Glossary#Exponential decay]]
 - [[Applications]]
