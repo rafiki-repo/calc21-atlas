@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-11
+updated: 2026-12-12
 last_checked: 2026-12-11
 tags: [strange-calculi, time-scales, difference-equations, differential-equations]
 sources: [ku.de (Hilger), web.mst.edu (Agarwal, Bohner, O'Regan, Peterson 2002 survey PDF), en.wikipedia.org, arXiv 2310.19984]
@@ -51,6 +51,7 @@ The rules shift slightly to cope with gaps. The product rule becomes (*fg*)^Δ =
 - [Calculus on Measure Chains](https://www.ku.de/fileadmin/150109/Hilger/TimeScale.pdf), Stefan Hilger (KU Eichstätt-Ingolstadt; free PDF). The founder's own short pitch, with a table of time scales and what each one gives you.
 - [Dynamic equations on time scales: a survey](https://web.mst.edu/bohner/papers/deotsas.pdf), Agarwal, Bohner, O'Regan, and Peterson, *J. Comput. Appl. Math.* 141 (2002) (free PDF from Bohner's page). Section 2 sets up the delta derivative in two pages; the insect example is in Section 4.
 - [Time-scale calculus](https://en.wikipedia.org/wiki/Time-scale_calculus), Wikipedia. Definitions and a reading list.
+- ["Unified" calculus press release](https://sciencedaily.com/releases/2003/01/030129081451.htm), ScienceDaily (Jan 29, 2003), from the University of Missouri-Rolla. The early popular pitch: Bohner calls it part of "a fairly new and exciting effort to unify continuous and discrete calculus," with the insect example. A university press release, so it speaks for its authors. (checked 2026-12-12)
 
 ## Next stop
 

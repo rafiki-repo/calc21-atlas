@@ -34,4 +34,5 @@ sources: [calculusmadeeasy.org, en.wikipedia.org]
 - [[Free Calculus Textbooks]]: the modern, open-licensed alternatives
 - [[Nonstandard Analysis]]: Thompson's "little bits", made rigorous 50 years later
 - [[Grant Sanderson]]: a 21st-century take on the same promise
+- [[Maria Gaetana Agnesi]]: a readable calculus textbook from 1748
 - [[Resources]]

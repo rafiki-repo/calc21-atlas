@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 # Stories
@@ -16,6 +16,8 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 
 ## The founders and after
 - [[Newton vs Leibniz]] — the priority dispute, and the committee report Newton wrote himself
+- [[Berkeley and The Analyst]] — a bishop's 1734 charge that calculus gets right answers from two cancelling mistakes, and Bayes's reply
+- [[Maria Gaetana Agnesi]] — the 1748 Italian textbook that gathered the new calculus into one course, and the "witch" that was a mistranslation
 - [[Nonstandard Analysis]] — infinitesimals: used by the founders, mocked by Berkeley in 1734, made rigorous by Robinson in the 1960s
 - [[Weather Forecasting]] — includes Richardson's 1922 "forecast factory" of 64,000 human computers
 
@@ -24,4 +26,4 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 - [[Weierstrass Function]] — continuous everywhere, a slope nowhere: the 1872 "monster" that broke an old belief
 - [[Space-Filling Curves]] — Peano's 1890 line that covers a whole square, and its later life routing delivery vans
 
-*(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters.")*
+*(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters"; Émilie du Châtelet and other 18th-century expositors.)*

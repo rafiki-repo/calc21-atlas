@@ -17,6 +17,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 
 ## Founders
 - Isaac Newton and Gottfried Leibniz: see [[Newton vs Leibniz]]
+- George Berkeley (1685-1753): the bishop who attacked the founders' logic in 1734; Thomas Bayes and Colin Maclaurin answered. See [[Berkeley and The Analyst]]
+- Maria Gaetana Agnesi (1718-1799): wrote *Instituzioni analitiche* (1748-49), an Italian-language calculus textbook praised by the Paris Academy. See [[Maria Gaetana Agnesi]]
 
 ## Builders of the toolkit
 - Bernard Bolzano (1781-1848) and Augustin-Louis Cauchy (1789-1857): first definitions of continuity and limit, 1817-1821. See [[Cauchy and Bolzano]]

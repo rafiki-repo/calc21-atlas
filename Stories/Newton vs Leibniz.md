@@ -40,6 +40,7 @@ Both built on earlier work (Barrow, [[Cavalieri and Fermat|Fermat, Cavalieri]], 
 
 ## Next stop
 
+- [[Berkeley and The Analyst]]: the 1734 attack on both men's infinitesimals
 - [[Fundamental Theorem of Calculus]]: the connection both of them used
 - [[Feynman Integration Trick]]: a Leibniz technique that Feynman made famous
 - [[Kerala School]]: π as an infinite series, centuries earlier

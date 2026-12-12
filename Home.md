@@ -90,6 +90,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Can a single unbroken line pass through every point of a square?** → [[Space-Filling Curves]]
 - **On the integers, the function that is its own derivative is 2ˣ, not eˣ. Why?** → [[Time Scales Calculus]]
 - **What if a derivative asked "by what factor?" instead of "by how much?"** → [[Multiplicative Calculus]]
+- **A bishop said calculus gets right answers from two mistakes that cancel. Was he right? (About the logic, yes.)** → [[Berkeley and The Analyst]]
+- **Why is a harmless bell-shaped curve called "the Witch"? Blame an 18th-century translator.** → [[Maria Gaetana Agnesi]]
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-11
+updated: 2026-12-12
 sources: unverified-seed
 ---
 
@@ -80,6 +80,9 @@ A wave equation in which waves of different frequencies travel at different spee
 ### Eigenvalue
 A special value of a parameter at which an equation has a nonzero solution that it otherwise lacks. In [[Euler Buckling]], the loads at which a pushed column can bend are eigenvalues; the smallest one is the critical load.
 
+### Elastica
+The curve a thin, springy rod takes when it is bent: Latin for a thin elastic strip. Jacob Bernoulli posed the problem in 1691, and Euler classified all nine shapes in 1744, getting the column-buckling load along the way. See [[Euler Buckling]].
+
 ### Euler's constant
 The number γ ≈ 0.5772, the limit of (1 + 1/2 + ... + 1/n) − ln n. Nobody knows whether it is irrational. See [[Irrationality of Zeta Values]].
 
@@ -96,6 +99,9 @@ Using a system's own output to adjust its input: measure the error, then correct
 
 ### Finite difference
 The change in a function over a fixed step instead of an infinitely small one: *f*(*x* + 1) − *f*(*x*). It is the discrete cousin of the derivative. See [[Discrete Calculus]].
+
+### Fluxion
+Newton's word for a derivative: the rate ("speed") at which a flowing quantity, a *fluent*, changes. Written with a dot over the letter, still used in physics for time derivatives. Berkeley mocked fluxions in 1734; see [[Berkeley and The Analyst]].
 
 ### Formal proof
 A proof written in a precise language in which software can check every step. See [[Proof Assistants and Lean]].

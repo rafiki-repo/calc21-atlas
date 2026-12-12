@@ -14,7 +14,7 @@ sources: [plato.stanford.edu, people.math.wisc.edu]
 ## The story in three steps
 
 1. **The founders' shortcut.** Early calculus used **[[Glossary#Infinitesimal|infinitesimals]]**: quantities that are not zero but are smaller than any positive number. They worked, but nobody could say exactly what they were.
-2. **The objection.** In *The Analyst* (1734), George Berkeley pointed out the inconsistency. A tiny increment is treated as nonzero so you can divide by it, then set to zero so it disappears. He asked whether these were "the ghosts of departed quantities." The 19th century settled things with **limits**, which is how calculus is usually taught today.
+2. **The objection.** In *The Analyst* (1734; see [[Berkeley and The Analyst]]), George Berkeley pointed out the inconsistency. A tiny increment is treated as nonzero so you can divide by it, then set to zero so it disappears. He asked whether these were "the ghosts of departed quantities." The 19th century settled things with **limits**, which is how calculus is usually taught today.
 3. **The comeback.** In the **1960s, Abraham Robinson** used mathematical logic to build an extended number system. It has genuine infinitesimals and infinitely large numbers, and the usual rules of arithmetic still hold. This is **nonstandard analysis**. It proves the same theorems as standard calculus, and it gives Leibniz's intuition a sound footing.
 
 ## What it looks like

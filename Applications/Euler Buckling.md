@@ -1,10 +1,10 @@
 ---
 type: application
 status: draft
-updated: 2026-12-10
-last_checked: 2026-12-10
+updated: 2026-12-12
+last_checked: 2026-12-12
 tags: [engineering, structures, differential-equations, eigenvalues, history]
-sources: [en.wikipedia.org (Euler's critical load), web.mst.edu (Euler history page, after Gere and Timoshenko)]
+sources: [en.wikipedia.org (Euler's critical load), web.mst.edu (Euler history page, after Gere and Timoshenko), arXiv 2303.18126 (Bistafa)]
 ---
 
 # Euler Buckling
@@ -34,10 +34,18 @@ The formula assumes a perfectly straight, uniform, slender column loaded exactly
 
 Euler derived the critical load in 1744, in *Methodus inveniendi lineas curvas*, his book on the [[Glossary#Calculus of variations|calculus of variations]]. A class page at Missouri S&T, drawing on Gere and Timoshenko's *Mechanics of Materials*, credits him as the first to derive it and the first to solve the related "elastica" problem of a bent elastic rod.
 
+**The buckling formula was a by-product.** Sylvio Bistafa's history (an arXiv preprint, 2023) traces the chain:
+
+- **1690-91:** Jacob Bernoulli challenges mathematicians to find the shape of a hanging cord, then poses the **[[Glossary#Elastica|elastica]]**: the shape of a bent elastic strip.
+- **October 1742:** Daniel Bernoulli writes to Euler suggesting the elastica is the shape that **minimizes the bending energy**, roughly the integral of 1/*R*² along the strip, where *R* is the radius of curvature. He reached a fourth-order equation he could not solve.
+- **1744:** Euler solves it in an appendix, *De curvis elasticis*, sorting the bent shapes into **nine classes**. The column formula drops out of the simplest case, a nearly straight strip on the edge of bending. The full shapes need elliptic integrals.
+
 ## Go deeper
 
 - [Euler's critical load](https://en.wikipedia.org/wiki/Euler%27s_critical_load), Wikipedia. The derivation, the assumptions, and the general fourth-order version for other end conditions. Free.
 - [Leonhard Euler](https://web.mst.edu/jthomas/classes/2211/lessons/history/euler/index.html), Missouri S&T mechanics course history page. Short. Free.
+- [Euler's variational approach to the elastica](https://arxiv.org/abs/2303.18126), Sylvio R. Bistafa (arXiv preprint, 2023, no journal listed). The 1690-1744 story, with Euler's figures. Free. (checked 2026-12-12)
+- The classic English translation of Euler's appendix is Oldfather, Ellis, and Brown, "Leonhard Euler's Elastic Curves," *Isis* 20 (1933), pp. 72-160 (on JSTOR, subscription).
 
 ## Next stop
 

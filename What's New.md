@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-12
+- **Two mistakes make a right.** New [[Stories]] note: [[Berkeley and The Analyst]]. In 1734 Bishop George Berkeley charged that calculus divides by a tiny increment, then pretends it was zero all along, and asked whether Newton's fluxions were "the ghosts of departed quantities." Thomas Bayes (yes, that Bayes) wrote an anonymous defence in 1736. The logic was not fully repaired until limits arrived in the 1820s.
+- **The witch that wasn't.** New note: [[Maria Gaetana Agnesi]]. Her 1748-49 *Instituzioni analitiche* gathered the new calculus into one Italian-language course, praised by the Paris Academy for its "order, clarity and precision." The curve *y* = 1/(1 + *x*²) she wrote about became the "Witch of Agnesi" through a translator's misreading. Its total area is exactly π.
+- **Where Euler's buckling formula came from.** [[Euler Buckling]] adds the backstory: Jacob Bernoulli's 1691 elastica problem, Daniel Bernoulli's 1742 letter guessing the shape minimizes bending energy, and Euler's nine classes of bent strips in 1744, with the column load as a by-product.
+- **Also:** [[Time Scales Calculus]] adds the 2003 press release that first pitched the "unified" calculus to the public. The [[Glossary]] adds *elastica* and *fluxion*. Trail 16 in [[Rabbit Holes]] now starts with Berkeley, and Trail 11 with Agnesi.
 
 ## 2026-12-11
 - **One calculus, any clock.** New [[Frontiers]] note: [[Time Scales Calculus]]. Stefan Hilger's 1988 thesis built a single calculus for the real line, the integers, and any closed set in between, gaps included. The derivative of *t*² comes out 2*t*, 2*t* + 1, or (1 + *q*)*t* depending on where you live, and on the integers the function that is its own derivative is 2ᵗ. Used for insects that breed in season and die off in winter, and in a 2023 preprint on multi-dose drug models.

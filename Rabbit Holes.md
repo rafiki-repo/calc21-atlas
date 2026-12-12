@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Rabbit Holes
@@ -115,13 +115,14 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 ## Trail 11: Calculus in public
 
-1. [[Calculus Made Easy]]: a 1910 book that promised to cure "preliminary terrors"
-2. [[Grant Sanderson]]: the same promise, a century later, in animation
-3. [[Steven Strogatz]]: the same promise again, in bestsellers and a podcast
-4. [[Ben Orlin]]: and once more, in stick figures
-5. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
-6. [[Widening Access to Calculus]]: who is trying to get it to more students
-7. [[MIT Integration Bee]]: calculus with a live crowd
+1. [[Maria Gaetana Agnesi]]: a 1748 textbook in Italian, not Latin, written to be read
+2. [[Calculus Made Easy]]: a 1910 book that promised to cure "preliminary terrors"
+3. [[Grant Sanderson]]: the same promise, a century later, in animation
+4. [[Steven Strogatz]]: the same promise again, in bestsellers and a podcast
+5. [[Ben Orlin]]: and once more, in stick figures
+6. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
+7. [[Widening Access to Calculus]]: who is trying to get it to more students
+8. [[MIT Integration Bee]]: calculus with a live crowd
 
 ## Trail 12: The people behind the 2026 shocks
 
@@ -165,12 +166,13 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 ## Trail 16: When does a proof count?
 
-1. [[Nonstandard Analysis]]: Berkeley mocks the founders' "ghosts of departed quantities" (1734)
-2. [[Cauchy and Bolzano]]: the first real definitions of limit and continuity, and a famous slip
-3. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
-4. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
-5. [[Proof in the Age of AI]]: 2026's version of the old argument
-6. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
+1. [[Berkeley and The Analyst]]: a bishop mocks the founders' "ghosts of departed quantities" (1734)
+2. [[Nonstandard Analysis]]: one eventual answer, infinitesimals made rigorous in the 1960s
+3. [[Cauchy and Bolzano]]: the first real definitions of limit and continuity, and a famous slip
+4. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
+5. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
+6. [[Proof in the Age of AI]]: 2026's version of the old argument
+7. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
 
 ## Trail 17: Is the solution smooth?
 
