@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-11
+updated: 2026-12-13
 ---
 
 # Calc21 Atlas
@@ -92,6 +92,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **What if a derivative asked "by what factor?" instead of "by how much?"** → [[Multiplicative Calculus]]
 - **A bishop said calculus gets right answers from two mistakes that cancel. Was he right? (About the logic, yes.)** → [[Berkeley and The Analyst]]
 - **Why is a harmless bell-shaped curve called "the Witch"? Blame an 18th-century translator.** → [[Maria Gaetana Agnesi]]
+- **Newton wrote the *Principia* in geometry. Who rewrote its hard parts in calculus, and finished the year she died?** → [[Emilie du Chatelet|Émilie du Châtelet]]
+- **What happens when a YouTuber asks his viewers to make the lessons, and grade each other?** → [[Summer of Math Exposition]]
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-12
+updated: 2026-12-13
 sources: unverified-seed
 ---
 
@@ -246,10 +246,16 @@ The straight line that best matches a curve at one point; its slope is the deriv
 
 ## U
 
+### Ultimate ratio
+Newton's phrase for the value a ratio of two vanishing quantities approaches as they shrink to nothing: in modern terms, the limit of a difference quotient, which is the derivative. Defending it against Berkeley sparked an 18th-century argument about what a limit is; see [[Berkeley and The Analyst]].
+
 ### Uniform convergence
 A sequence of functions converges *uniformly* if, past some point, every function in the sequence is close to the limit **everywhere at once**, not just at each point separately. *x*ⁿ on [0, 1) tends to 0 at every point, but not uniformly: near *x* = 1 it is always close to 1. Uniform limits of continuous functions are continuous, which repaired the slip Abel caught in Cauchy's 1821 claim (see [[Cauchy and Bolzano]]).
 
 ## V
+
+### Vis viva
+Latin for "living force": Leibniz's name for *mv*², a moving body's mass times the square of its speed. Half of it is today's kinetic energy. Whether *mv* or *mv*² was the true measure of force was argued for decades; see [[Emilie du Chatelet]].
 
 ### Vector field
 A rule that attaches an arrow (a vector) to every point in space, like wind speed and direction on a weather map. See [[CalcPlot3D]].

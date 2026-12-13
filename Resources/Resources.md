@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 # Resources
@@ -15,7 +15,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 - [[Free Calculus Textbooks]]: OpenStax and Active Calculus compared, plus UBC's CLP Calculus and the differential-equations-first *Calculus in Context* (free, open-licensed)
 - [[Pauls Online Notes|Paul's Online Notes]]: one Lamar University instructor's step-by-step notes for Calculus I-III and differential equations, with worked practice problems (free; copyrighted, not open-licensed)
 - [[Gilbert Strang]]'s *Calculus* (3rd ed.): a complete single- and multivariable text, free as PDF on MIT OpenCourseWare
-- Keisler's *Elementary Calculus: An Infinitesimal Approach*: first-year calculus done with infinitesimals instead of limits (free online). See [[Nonstandard Analysis]].
+- Keisler's *Elementary Calculus: An Infinitesimal Approach*: first-year calculus done with infinitesimals instead of limits (free online). See [[Nonstandard Analysis]], which also lists Bryan Dawson's newer infinitesimal textbooks (commercial).
 
 ## Books for general readers
 
@@ -44,6 +44,10 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 - 3Blue1Brown: visual explainers, including *Essence of Calculus* (free). See [[Grant Sanderson]].
 - Dr. Trefor: course videos from a University of Victoria teaching professor, also gathered into open "video books" for Calculus 1 and vector calculus (free). See [[Trefor Bazett]].
+
+## Community and events
+
+- [[Summer of Math Exposition]]: 3Blue1Brown's annual peer-judged contest for new math explainers, with a free archive of entries since 2021, calculus included
 
 ## Rigorous and formal
 

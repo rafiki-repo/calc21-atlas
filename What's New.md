@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-13
+- **Newton, in Leibniz's language.** New [[Stories]] note: [[Emilie du Chatelet|Émilie du Châtelet]]. Her French translation of the *Principia*, finished in 1749 just before she died and published in full in 1759, is still the standard one. Its "analytic solution" redid Newton's geometric arguments with the integral and differential calculus of Leibniz. Plus her side in the *vis viva* fight over *mv* versus *mv*².
+- **Make a lesson, grade your rivals.** New [[Resources]] note: [[Summer of Math Exposition]]. 3Blue1Brown's annual contest for new math explainers (since 2021) is judged first by the entrants themselves, through pairwise votes. The free archive includes calculus entries on soap films, coffee-cup caustics, and the Basel sum. Its rules now cap how much an AI may write.
+- **The limit, argued for 700 pages.** [[Berkeley and The Analyst]] adds Benjamin Robins's 1735 limit-based defence of Newton, with no infinitesimals, and his two-year quarrel with James Jurin over what Newton meant.
+- **Also:** [[Nonstandard Analysis]] lists Bryan Dawson's infinitesimal-first textbooks, including a 2026 multivariable volume. The [[Glossary]] adds *ultimate ratio* and *vis viva*. New Trail 18 in [[Rabbit Holes]], "The 18th century argues about calculus," and a new stop on Trail 11.
 
 ## 2026-12-12
 - **Two mistakes make a right.** New [[Stories]] note: [[Berkeley and The Analyst]]. In 1734 Bishop George Berkeley charged that calculus divides by a tiny increment, then pretends it was zero all along, and asked whether Newton's fluxions were "the ghosts of departed quantities." Thomas Bayes (yes, that Bayes) wrote an anonymous defence in 1736. The logic was not fully repaired until limits arrived in the 1820s.

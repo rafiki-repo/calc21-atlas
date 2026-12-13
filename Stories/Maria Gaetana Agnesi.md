@@ -38,6 +38,6 @@ After her father's death in 1752 she turned away from mathematics to charity, ca
 ## Next stop
 
 - [[Calculus Made Easy]]: another textbook written to make calculus readable, 160 years later
-- [[Newton vs Leibniz]]: the calculus she was organizing, and who got credit for it
+- [[Emilie du Chatelet]]: finishing her Newton translation in 1749, the year Agnesi's second volume appeared
 - [[Berkeley and The Analyst]]: the attack on the founders' logic, published 14 years before her book
 - [[Stories]]

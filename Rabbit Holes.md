@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Rabbit Holes
@@ -118,10 +118,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Maria Gaetana Agnesi]]: a 1748 textbook in Italian, not Latin, written to be read
 2. [[Calculus Made Easy]]: a 1910 book that promised to cure "preliminary terrors"
 3. [[Grant Sanderson]]: the same promise, a century later, in animation
-4. [[Steven Strogatz]]: the same promise again, in bestsellers and a podcast
-5. [[Ben Orlin]]: and once more, in stick figures
-6. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
-7. [[Widening Access to Calculus]]: who is trying to get it to more students
+4. [[Summer of Math Exposition]]: then he asked everyone else to try it too, and to grade each other
+5. [[Steven Strogatz]]: the same promise again, in bestsellers and a podcast
+6. [[Ben Orlin]]: and once more, in stick figures
+7. [[Calculus or Statistics Debate]]: should calculus be the ticket to college?
 8. [[MIT Integration Bee]]: calculus with a live crowd
 
 ## Trail 12: The people behind the 2026 shocks
@@ -182,6 +182,14 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
 5. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
 6. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
+
+## Trail 18: The 18th century argues about calculus
+
+1. [[Newton vs Leibniz]]: two inventors, two notations, one bitter credit fight
+2. [[Berkeley and The Analyst]]: a bishop calls the founders' infinitesimals "ghosts of departed quantities" (1734)
+3. [[Emilie du Chatelet]]: translates Newton's geometry into Leibniz's calculus (finished 1749)
+4. [[Maria Gaetana Agnesi]]: gathers the whole subject into one readable course (1748-49)
+5. [[Cauchy and Bolzano]]: the 19th-century fix for the bishop's objection
 
 ---
 
