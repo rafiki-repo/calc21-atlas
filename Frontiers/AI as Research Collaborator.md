@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-06
-last_checked: 2026-12-06
+updated: 2026-12-14
+last_checked: 2026-12-14
 tags: [ai, research, analysis, pde]
 sources: [arxiv.org, deepmind.google, tech-insider.org]
 ---
@@ -31,6 +31,9 @@ In a second release, OpenAI claimed its models proved Sogge's 1991 [[Local Smoot
 **4b. A proof humans could shrink (Aug 2026)**
 Lech Mazur used an AI tool to prove [[Sendov Conjecture|Sendov's conjecture]], a 1959 question about the roots of a polynomial and of its derivative, for every degree, with a Lean check. A week later [[Terence Tao]] posted a shorter, readable version that also settles a sharper variant, and called the argument "remarkably elementary." **Status: Lean-checked, not yet peer reviewed.**
 
+**4c. Smale's guess, and Smale's bound (Sep-Dec 2026)**
+In an Epoch AI test run, a pre-release OpenAI model found, with no human steering, a Lean-checked counterexample to the guess in Smale's 1981 [[Smale Mean Value Problem|mean value problem]]. Human-written preprints followed within weeks: an explanation, an explicit degree-29,984 example, and a claim (made with heavy AI help) that Smale's original constant 4 is exactly right. **Status: counterexample machine-checked; the rest are preprints, not peer reviewed.**
+
 **5. The Navier-Stokes claim (Sep 2026)**
 OpenAI claimed a Lean-checked proof that the forced 3D Navier-Stokes equations can blow up. The work built on a human strategy by [[Cordoba and Martinez-Zoroa|Córdoba and Martínez-Zoroa]] and arrived amid a credit dispute with [[Tristan Buckmaster|Buckmaster]] and Alpöge's forced-Euler result. **Status: claimed, under review.** See [[Navier-Stokes Smoothness Problem]].
 
@@ -50,6 +53,7 @@ AI is strongest at **search**: trying vast numbers of candidate functions, const
 - [[Navier-Stokes Smoothness Problem]]: the prize problem behind the fluid work
 - [[Jacobian Conjecture]]: what's left after the counterexample
 - [[Sendov Conjecture]]: episode 4b, an AI proof that people could read
+- [[Smale Mean Value Problem]]: episode 4c in full
 - [[Local Smoothing Conjecture]]: episode 3b in full
 - [[Riemann Hypothesis]]: episode 6 in full
 - [[Proof in the Age of AI]]: the arguments these episodes set off
@@ -66,4 +70,5 @@ AI is strongest at **search**: trying vast numbers of candidate functions, const
 - Episodes 4-5 (checked 2026-11-15): see the sources listed in [[Jacobian Conjecture]] and [[Navier-Stokes Smoothness Problem]]
 - Episode 3b (checked 2026-12-06): see the sources listed in [[Local Smoothing Conjecture]]
 - Episode 4b (checked 2026-12-02): see the sources listed in [[Sendov Conjecture]]
+- Episode 4c (checked 2026-12-14): see the sources listed in [[Smale Mean Value Problem]]
 - Episode 6 (checked 2026-11-26): see the sources listed in [[Riemann Hypothesis]]

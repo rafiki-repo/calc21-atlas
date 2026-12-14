@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-13
+updated: 2026-12-14
 sources: unverified-seed
 ---
 
@@ -37,6 +37,9 @@ The branch of calculus that looks for the *function* (a curve, a surface, a shap
 ### Cauchy sequence
 A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
 
+### Cauchy horizon
+In general relativity, a boundary inside some black holes past which Einstein's equations no longer fix a single future from the starting data. Whether real black holes keep one is the question of [[Strong Cosmic Censorship]].
+
 ### Cavalieri's principle
 If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]].
 
@@ -71,6 +74,9 @@ A function is differentiable at a point if it has a well-defined slope (derivati
 
 ### Differential equation
 An equation involving a function and its derivatives. Solving it means finding the function. Everyday examples: [[SIR Epidemic Model]], [[Weather Forecasting]]. See [[Navier-Stokes Smoothness Problem]] for a famous case, and a contested 2026 claim.
+
+### Divided difference
+The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / (*b* − *a*). The derivative is its limit as the points merge, and the [[Glossary#Mean value theorem|mean value theorem]] says some tangent matches it. Bounding it by nearby slopes is the [[Smale Mean Value Problem]].
 
 ### Dispersive equation
 A wave equation in which waves of different frequencies travel at different speeds, so a bump spreads out over time. In *nonlinear* dispersive equations the spreading competes with effects that pull waves together, which can produce solitary waves that keep their shape. See [[Carlos Kenig]].

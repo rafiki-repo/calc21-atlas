@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-14
+- **Smale's guess, Smale's bound.** New [[Open Problems]] note: [[Smale Mean Value Problem]]. In 1981 Stephen Smale proved a mean-value-style bound for polynomials with the constant 4 and guessed 1 would do. In September 2026 a pre-release OpenAI model, running alone in an Epoch AI test, found a Lean-checked counterexample. Within weeks came a human-readable explanation, an explicit polynomial of degree 29,984, and a preprint claiming 4 was exactly right all along. All preprints so far; none peer reviewed.
+- **Can a black hole break predictability?** New note: [[Strong Cosmic Censorship]]. Penrose's 1979 conjecture says no. Dafermos and Luk (*Annals*, 2025; 2026 Bôcher Prize) showed spacetime stays *continuous* through a spinning black hole's inner horizon, so his original form fails, but too rough for Einstein's equations to go on, so the spirit may survive.
+- **Navier-Stokes, rewritten by hand.** [[Navier-Stokes Smoothness Problem]] adds Lei and Ren's 125-page "simplified" human proof of the forced blow-up (Nov 30 preprint), and notes that the unforced claim's numerical certificate was not released with it.
+- **Local smoothing goes to colloquium.** [[Local Smoothing Conjecture]] notes Alex Cohen's Dec 9 Yale talk explaining OpenAI's claimed proof. An explanation, not a verdict.
+- **Also:** [[Research Watch]] and [[AI as Research Collaborator]] (episode 4c) updated. The [[Glossary]] adds *Cauchy horizon* and *divided difference*. New Trail 19 in [[Rabbit Holes]], "Roots, flat spots, and the machines," and a new stop on Trail 17.
 
 ## 2026-12-13
 - **Newton, in Leibniz's language.** New [[Stories]] note: [[Emilie du Chatelet|Émilie du Châtelet]]. Her French translation of the *Principia*, finished in 1749 just before she died and published in full in 1759, is still the standard one. Its "analytic solution" redid Newton's geometric arguments with the integral and differential calculus of Leibniz. Plus her side in the *vis viva* fight over *mv* versus *mv*².

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Calc21 Atlas
@@ -93,6 +93,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **A bishop said calculus gets right answers from two mistakes that cancel. Was he right? (About the logic, yes.)** → [[Berkeley and The Analyst]]
 - **Why is a harmless bell-shaped curve called "the Witch"? Blame an 18th-century translator.** → [[Maria Gaetana Agnesi]]
 - **Newton wrote the *Principia* in geometry. Who rewrote its hard parts in calculus, and finished the year she died?** → [[Emilie du Chatelet|Émilie du Châtelet]]
+- **Smale proved a bound of 4 in 1981 and guessed the truth was 1. An AI found he guessed wrong. Was his first answer right all along?** → [[Smale Mean Value Problem]]
+- **Can a black hole make physics unpredictable? Penrose said nature forbids it. The answer: partly.** → [[Strong Cosmic Censorship]]
 - **What happens when a YouTuber asks his viewers to make the lessons, and grade each other?** → [[Summer of Math Exposition]]
 
 ---

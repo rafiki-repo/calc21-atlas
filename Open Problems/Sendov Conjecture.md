@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-02
+updated: 2026-12-14
 last_checked: 2026-12-02
 tags: [polynomials, critical-points, complex-analysis, ai, lean]
 sources: [terrytao.wordpress.com, arxiv.org, github.com/teorth/sendov, en.wikipedia.org]
@@ -53,6 +53,7 @@ This is one of the clearest 2026 cases of an AI-made proof that **humans could r
 
 ## Next stop
 
+- [[Smale Mean Value Problem]]: its sibling about chords and flat spots, where an AI found a counterexample in 2026
 - [[Jacobian Conjecture]]: another polynomial question that fell to AI-assisted work in 2026
 - [[Proof Assistants and Lean]]: how the proof was checked
 - [[AI as Research Collaborator]]: where this episode fits

@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-06
-last_checked: 2026-12-06
+updated: 2026-12-14
+last_checked: 2026-12-14
 tags: [harmonic-analysis, wave-equation, fourier-analysis, ai]
 sources: [arxiv.org/abs/1909.10693, openai.com, quantamagazine.org, mathcommunity.github.io, en.wikipedia.org]
 ---
@@ -41,7 +41,8 @@ So a proof at the top would settle the [[Kakeya Conjecture]] in every dimension 
 - OpenAI calls its manuscripts "raw research data." Unlike its physics and complexity claims, no external review group is named for this one (OpenAI's page, Oct 26).
 - A community site that tracks OpenAI's manuscripts notes that the **Lean version allows an arbitrarily small "ε-loss"**, so it does not cover the sharpest endpoint form, and that nobody has yet checked whether the Lean statements match the paper's claims (checked Dec 6).
 - A Nov 2026 arXiv note by Xiangyu Wang explains the proof for harmonic analysts. It is exposition, not a verdict.
-- No public assessment from Sogge, Guth, Wang, or Zhang turned up as of this check. See [[Proof in the Age of AI]] for why "Lean-checked" and "accepted" are different things.
+- **Harmonic analysts are studying it in public.** On Dec 9, 2026, Alex Cohen (NYU) gave Yale's math colloquium on "OpenAI's proof of the local smoothing conjecture." His abstract says the proof uses a PDE method "from far outside" the field, where analysts had relied on induction on scales and combinatorics; the key idea extends an estimate for sums of tubes to a superharmonic function in four dimensions. A talk explaining a proof is not a verdict on it.
+- No public assessment from Sogge, Guth, Wang, or Zhang turned up as of Dec 14. See [[Proof in the Age of AI]] for why "Lean-checked" and "accepted" are different things.
 
 ## Next stop
 
@@ -51,11 +52,12 @@ So a proof at the top would settle the [[Kakeya Conjecture]] in every dimension 
 - [[Proof Assistants and Lean]]: what a Lean check does and doesn't certify
 - [[Open Problems]]
 
-## Sources (checked 2026-12-06)
+## Sources (checked 2026-12-06; Yale item 2026-12-14)
 
 - [A sharp square function estimate for the cone in R³](https://arxiv.org/abs/1909.10693), Guth, Wang, Zhang, arXiv 2019 (local smoothing in 2+1 dimensions)
 - [Working with academic communities to build scientific understanding](https://openai.com/index/building-scientific-understanding-with-academic-communities/), OpenAI, Oct 26, 2026 (the company's own claim)
 - [Transformation](https://www.quantamagazine.org/updates/transformation/), *Quanta*'s AI-and-math column, item of Oct 29, 2026
 - [Local smoothing for the Euclidean wave equation](https://mathcommunity.github.io/oai-math-revised/papers/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/), community notes on the OpenAI manuscript (unreviewed)
 - [OpenAI's proof of the local smoothing conjecture: a harmonic analytic perspective](https://arxiv.org/abs/2611.30274), Xiangyu Wang, arXiv, Nov 2026
+- [OpenAI's proof of the local smoothing conjecture](https://calendar.math.yale.edu/event/openais-proof-local-smoothing-conjecture), Yale Mathematics colloquium listing, Alex Cohen, Dec 9, 2026
 - [Restriction conjecture](https://en.wikipedia.org/wiki/Restriction_conjecture), Wikipedia (background; notes the claim is not peer reviewed)

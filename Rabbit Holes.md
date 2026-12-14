@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Rabbit Holes
@@ -180,8 +180,9 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 2. [[Cristiana De Filippis]]: a 2025 proof of exactly when smoothness is guaranteed
 3. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
 4. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
-5. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
-6. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
+5. [[Strong Cosmic Censorship]]: inside a black hole, continuous but too rough for Einstein's equations
+6. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
+7. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
 
 ## Trail 18: The 18th century argues about calculus
 
@@ -190,6 +191,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Emilie du Chatelet]]: translates Newton's geometry into Leibniz's calculus (finished 1749)
 4. [[Maria Gaetana Agnesi]]: gathers the whole subject into one readable course (1748-49)
 5. [[Cauchy and Bolzano]]: the 19th-century fix for the bishop's objection
+
+## Trail 19: Roots, flat spots, and the machines
+
+1. [[Glossary#Mean value theorem|Mean value theorem]]: the first-year fact that some tangent matches every chord
+2. [[Glossary#Critical point|Critical point]]: the flat spots where the derivative is zero
+3. [[Sendov Conjecture]]: is every root of a polynomial near a flat spot? Yes, with AI help (Aug 2026)
+4. [[Smale Mean Value Problem]]: is a chord to a flat spot never steeper than the tangent? Smale's guess said yes; an AI said no (Sep 2026)
+5. [[Jacobian Conjecture]]: a third polynomial question, and a third AI-era answer
+6. [[AI as Research Collaborator]]: how these episodes fit together
 
 ---
 

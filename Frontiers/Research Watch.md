@@ -1,8 +1,8 @@
 ---
 type: map
 status: draft
-updated: 2026-12-08
-last_checked: 2026-12-08
+updated: 2026-12-14
+last_checked: 2026-12-14
 tags: [research, prizes, analysis, pde]
 sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
@@ -25,12 +25,13 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Unforced 3D Navier-Stokes blow-up (and unforced Euler) | [[Levent Alpoge\|Levent Alpöge]] and [[Tristan Buckmaster]] (Euler also with Matei Coiculescu), with heavy AI use | Claimed (Nov 20, 2026): paper plus Lean files; Tao says a professionally written proof still needs work. Not peer reviewed | [[Navier-Stokes Smoothness Problem]] |
 | Jacobian conjecture false in dimension 3 and up | [[Levent Alpoge\|Levent Alpöge]], with AI | Counterexample (Jul 2026), independently checked and formally verified. 2D still open | [[Jacobian Conjecture]] |
 | Sendov's conjecture (and the sharper Phelps-Rodriguez conjecture), all degrees | Lech Mazur, with an AI tool; simplified by [[Terence Tao]] | Claimed (Aug 2026), Lean-checked; Tao's shorter version posted Aug 12. Not peer reviewed | [[Sendov Conjecture]] |
+| Smale's mean value conjecture (*K* = 1) is false; the sharp constant is Smale's own 4 | GPT-6 Astra (OpenAI pre-release model, autonomous run in an Epoch AI test); Jatar and Ng; Adamczewski and Colbrook; Dave Goel, with AI models | Counterexample Lean-checked (Sep 2026); explicit degree-29,984 example and the "equals 4" claim are preprints (Oct-Dec 2026). Not peer reviewed | [[Smale Mean Value Problem]] |
 | ζ(5) is irrational | Aabir Fauzan | Preprint on Zenodo (Sep 2026), formally verified in Lean (assuming the prime number theorem) and Isabelle; already used by follow-up preprints | [[Irrationality of Zeta Values]] |
 | Gerver's sofa is optimal (moving sofa problem) | Jineon Baek | Preprint (Nov 2024), reported under review at *Annals of Mathematics* | [[Moving Sofa Problem]] |
 | Kakeya conjecture in 3D | Hong Wang, Joshua Zahl | Preprint (Feb 2025), named in a 2026 Fields Medal citation | [[Kakeya Conjecture]] |
 | Fractal uncertainty principle in all dimensions (waves cannot be fractal in both position and frequency) | Alex Cohen | Published, *Annals of Mathematics* 202 (2025); posted 2023 as an MIT grad student. Extends Bourgain and Dyatlov's 1D result (2016); used in quantum chaos | (no note yet) |
 | Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | [[Cristiana De Filippis]], Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |
-| Inside a spinning black hole, spacetime stays continuous up to the inner ("Cauchy") horizon, so the strongest form of Penrose's strong cosmic censorship fails | Mihalis Dafermos, Jonathan Luk | Published, *Annals of Mathematics* 202 (2025), about 320 pages; posted 2017 (arXiv 1710.01722). The full conclusion assumes the outside of the black hole is stable, as widely expected. A weaker form of the conjecture may survive. Cited for the 2026 Bôcher Prize | (no note yet) |
+| Inside a spinning black hole, spacetime stays continuous up to the inner ("Cauchy") horizon, so the strongest form of Penrose's strong cosmic censorship fails | Mihalis Dafermos, Jonathan Luk | Published, *Annals of Mathematics* 202 (2025), about 320 pages; posted 2017 (arXiv 1710.01722). The full conclusion assumes the outside of the black hole is stable, as widely expected. A weaker form of the conjecture may survive. Cited for the 2026 Bôcher Prize | [[Strong Cosmic Censorship]] |
 | Furstenberg set conjecture in the plane | Kevin Ren, Hong Wang | Preprint (Aug 2023, revised Jan 2025); part of a 2026 Clay Research Award | [[Kakeya Conjecture]] |
 | Fluid equations derived from particles via Boltzmann | Yu Deng, Zaher Hani, Xiao Ma | Preprint (Mar 2025), claimed | [[Hilbert Sixth Problem]] |
 | AI-found unstable blow-ups in related fluid equations | Google DeepMind-led team | Preprint (Sep 2025) | [[AI as Research Collaborator]] |
