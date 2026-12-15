@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Calc21 Atlas
@@ -96,6 +96,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Smale proved a bound of 4 in 1981 and guessed the truth was 1. An AI found he guessed wrong. Was his first answer right all along?** → [[Smale Mean Value Problem]]
 - **Can a black hole make physics unpredictable? Penrose said nature forbids it. The answer: partly.** → [[Strong Cosmic Censorship]]
 - **What happens when a YouTuber asks his viewers to make the lessons, and grade each other?** → [[Summer of Math Exposition]]
+- **A pinball can bounce forever between bumpers. Why can't a wave?** → [[Semyon Dyatlov]]
+- **Experts said it couldn't be done in higher dimensions. A grad student, using a late master's notes, did it.** → [[Alex Cohen]]
 
 ---
 

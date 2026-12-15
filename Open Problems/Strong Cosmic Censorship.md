@@ -33,6 +33,7 @@ It is a question about **[[Glossary#Regularity|regularity]]**: a function can be
 - [[Navier-Stokes Smoothness Problem]]: the fluid version of "does the solution stay smooth?"
 - [[Weierstrass Function]]: continuous everywhere, smooth nowhere
 - [[Research Watch]]: the 2026 Bôcher Prize
+- [[Semyon Dyatlov]]: who shared that prize, for waves on chaotic surfaces
 - [[Open Problems]]
 
 ## Sources (checked 2026-12-14)

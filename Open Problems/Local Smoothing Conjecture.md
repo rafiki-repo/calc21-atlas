@@ -41,13 +41,14 @@ So a proof at the top would settle the [[Kakeya Conjecture]] in every dimension 
 - OpenAI calls its manuscripts "raw research data." Unlike its physics and complexity claims, no external review group is named for this one (OpenAI's page, Oct 26).
 - A community site that tracks OpenAI's manuscripts notes that the **Lean version allows an arbitrarily small "ε-loss"**, so it does not cover the sharpest endpoint form, and that nobody has yet checked whether the Lean statements match the paper's claims (checked Dec 6).
 - A Nov 2026 arXiv note by Xiangyu Wang explains the proof for harmonic analysts. It is exposition, not a verdict.
-- **Harmonic analysts are studying it in public.** On Dec 9, 2026, Alex Cohen (NYU) gave Yale's math colloquium on "OpenAI's proof of the local smoothing conjecture." His abstract says the proof uses a PDE method "from far outside" the field, where analysts had relied on induction on scales and combinatorics; the key idea extends an estimate for sums of tubes to a superharmonic function in four dimensions. A talk explaining a proof is not a verdict on it.
+- **Harmonic analysts are studying it in public.** On Dec 9, 2026, [[Alex Cohen]] (NYU) gave Yale's math colloquium on "OpenAI's proof of the local smoothing conjecture." His abstract says the proof uses a PDE method "from far outside" the field, where analysts had relied on induction on scales and combinatorics; the key idea extends an estimate for sums of tubes to a superharmonic function in four dimensions. A talk explaining a proof is not a verdict on it.
 - No public assessment from Sogge, Guth, Wang, or Zhang turned up as of Dec 14. See [[Proof in the Age of AI]] for why "Lean-checked" and "accepted" are different things.
 
 ## Next stop
 
 - [[Kakeya Conjecture]]: the bottom of the tower
 - [[Hong Wang]]: part of the 2019 proof, and the 3D Kakeya proof
+- [[Alex Cohen]]: the harmonic analyst who explained the OpenAI claim at Yale
 - [[AI as Research Collaborator]]: the other AI-made claims of 2026
 - [[Proof Assistants and Lean]]: what a Lean check does and doesn't certify
 - [[Open Problems]]

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # People
@@ -44,7 +44,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 - Giuseppe Mingione (Parma): regularity theory for PDEs and the calculus of variations; with [[Cristiana De Filippis]] proved Schauder theory for nonuniformly elliptic equations. Caccioppoli Prize 2010 ([Parma faculty page](https://personale.unipr.it/en/ugovdocenti/person/16723))
 - Mihalis Dafermos (Princeton) and Jonathan Luk (Stanford): showed that spacetime inside a spinning black hole stays continuous up to its inner horizon, against the strongest form of strong cosmic censorship (*Annals*, 2025; 2026 Bôcher Prize). See [[Research Watch]]
 - [[Ching-Yao Lai]]: Stanford geophysicist; physics-informed neural networks for Antarctic ice flow and for fluid blow-up hunts
-- Alex Cohen (NYU): as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025). See [[Research Watch]]
+- [[Alex Cohen]]: NYU harmonic analyst; as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025)
+- [[Semyon Dyatlov]]: MIT analyst linking chaotic paths and waves; the fractal uncertainty principle (2016); 2026 Bôcher and Doob Prizes
 - Maria Colombo (EPFL): holds the chair of analysis, calculus of variations, and PDEs. With Dallas Albritton and Elia Brué she showed that Leray's weak solutions of the *forced* Navier-Stokes equations need not be unique (*Annals of Mathematics*, 2022). 2024 EMS Prize ([EPFL news](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize)). See [[Navier-Stokes Smoothness Problem]]
 - Thomas Hou (Caltech): with Guo Luo (2013-14), found a blow-up scenario for the Euler equations in a spinning fluid. With Jiajie Chen he gave a computer-assisted proof in a 2022 preprint ([Caltech news](https://www.pma.caltech.edu/news/pushing-the-boundaries-of-fluid-equations)). The AI hunts in [[AI as Research Collaborator]] started by rediscovering it
 

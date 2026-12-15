@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-14
+updated: 2026-12-15
 sources: unverified-seed
 ---
 
@@ -45,6 +45,9 @@ If two solids have the same height and every matching horizontal slice has the s
 
 ### Chain rule
 The rule for differentiating a function inside another function: multiply the rates of change of each link in the chain. It is the engine of neural-network training; see [[Backpropagation and the Chain Rule]].
+
+### Complex analysis
+Calculus with complex numbers (numbers like 3 + 2*i*, where *i*² = −1). Being differentiable there is a much stronger demand than on the real line, so such functions are rigid and well behaved, which makes them powerful tools elsewhere. See [[Alex Cohen]].
 
 ### Computer algebra system (CAS)
 Software that manipulates symbols, returning exact derivatives, integrals, and limits rather than decimals. Examples include SageMath, SymPy, and the engine behind Wolfram|Alpha. See [[Graphing and Computer Algebra Tools]].
@@ -218,6 +221,9 @@ An approximation of an integral made by chopping an interval into thin strips an
 
 ## S
 
+### Scattering resonance
+The leaky cousin of a natural frequency. When a system can lose energy to infinity (sound escaping a room, a wave passing a black hole), it rings at a rate and fades at a rate, and the two together form a resonance. See [[Semyon Dyatlov]].
+
 ### Secant line
 A straight line through two points of a curve. Its slope is the curve's average rate of change between them. Slide the two points together and the secant becomes the [[Glossary#Tangent line|tangent line]]; that limit is the [[Glossary#Derivative|derivative]].
 
@@ -254,6 +260,9 @@ The straight line that best matches a curve at one point; its slope is the deriv
 
 ### Ultimate ratio
 Newton's phrase for the value a ratio of two vanishing quantities approaches as they shrink to nothing: in modern terms, the limit of a difference quotient, which is the derivative. Defending it against Berkeley sparked an 18th-century argument about what a limit is; see [[Berkeley and The Analyst]].
+
+### Uncertainty principle
+A function can't be tightly concentrated in both position and frequency: squeeze one and the other spreads out. In quantum physics it limits how precisely position and momentum can both be known. The *fractal* version, for hole-riddled sets, is recent. See [[Semyon Dyatlov]].
 
 ### Uniform convergence
 A sequence of functions converges *uniformly* if, past some point, every function in the sequence is close to the limit **everywhere at once**, not just at each point separately. *x*ⁿ on [0, 1) tends to 0 at every point, but not uniformly: near *x* = 1 it is always close to 1. Uniform limits of continuous functions are continuous, which repaired the slip Abel caught in Cauchy's 1821 claim (see [[Cauchy and Bolzano]]).

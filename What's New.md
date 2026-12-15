@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-15
+- **Why waves can't hide.** New [[People]] profile: [[Semyon Dyatlov]] (MIT). His 2016 *fractal uncertainty principle* (with Joshua Zahl, then Jean Bourgain) says a function can't crowd onto a hole-riddled fractal in both position and frequency, so a wave can't stay trapped on a chaotic path the way a pinball can. Two 2026 AMS prizes: the Bôcher, and the Doob with Maciej Zworski for a research book that is free online.
+- **"Nobody really believed that it could be done."** New profile: [[Alex Cohen]] (NYU, Clay Research Fellow). As an MIT grad student, Cohen took the principle to every dimension (*Annals*, 2025), helped by Bourgain's unpublished notes. Also on Dec 9 explained OpenAI's local smoothing claim at Yale, and has posted a counterexample to one proposed route toward the restriction conjecture (not refereed).
+- **Prize desk.** [[Research Watch]] adds the 2026 Doob Prize and links both new profiles. The Salem Prize is still unannounced.
+- **Also:** the [[Glossary]] adds *complex analysis*, *scattering resonance*, and *uncertainty principle*. New Trail 20 in [[Rabbit Holes]], "Where waves go."
 
 ## 2026-12-14
 - **Smale's guess, Smale's bound.** New [[Open Problems]] note: [[Smale Mean Value Problem]]. In 1981 Stephen Smale proved a mean-value-style bound for polynomials with the constant 4 and guessed 1 would do. In September 2026 a pre-release OpenAI model, running alone in an Epoch AI test, found a Lean-checked counterexample. Within weeks came a human-readable explanation, an explicit polynomial of degree 29,984, and a preprint claiming 4 was exactly right all along. All preprints so far; none peer reviewed.

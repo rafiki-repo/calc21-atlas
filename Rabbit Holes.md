@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Rabbit Holes
@@ -201,10 +201,19 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Jacobian Conjecture]]: a third polynomial question, and a third AI-era answer
 6. [[AI as Research Collaborator]]: how these episodes fit together
 
+## Trail 20: Where waves go
+
+1. [[Glossary#Fourier analysis|Fourier analysis]]: every signal is a sum of simple waves
+2. [[Glossary#Uncertainty principle|Uncertainty principle]]: squeeze a wave in space and its frequencies spread out
+3. [[Semyon Dyatlov]]: the fractal version, and why a wave can't stay trapped where a pinball can
+4. [[Alex Cohen]]: the same principle in every dimension, from a PhD thesis
+5. [[Local Smoothing Conjecture]]: how much smoother a wave gets over time, and an AI's claim to know
+6. [[Kakeya Conjecture]]: the needle-turning question at the bottom of the tower
+
 ---
 
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]]; see also Trails 12 and 17)
 - **Strange calculi, part 2:** p-adic calculus, calculus on fractals (time scales and multiplicative calculus joined Trail 9; Malliavin is a section of [[Stochastic Calculus]])
 - **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)
