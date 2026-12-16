@@ -1,10 +1,10 @@
 ---
 type: person
 status: draft
-updated: 2026-12-04
-last_checked: 2026-12-04
+updated: 2026-12-16
+last_checked: 2026-12-16
 tags: [educator, author, education-research, history, maa]
-sources: [davidbressoud.org, press.princeton.edu, en.wikipedia.org]
+sources: [savvas.com, davidbressoud.org, press.princeton.edu, en.wikipedia.org]
 ---
 
 # David Bressoud
@@ -29,6 +29,7 @@ sources: [davidbressoud.org, press.princeton.edu, en.wikipedia.org]
 
 - PhD, Temple University (1977). Penn State (1977-1994), then Macalester College from 1994, where he is now DeWitt Wallace Professor Emeritus.
 - **MAA President** 2009-2011, and later Director of the Conference Board of the Mathematical Sciences (from 2017; his site now lists the role as former).
+- **AP textbook co-author:** the publisher Savvas lists him, with Franklin Demana, Bert Waits, Daniel Kennedy, and Michael Boardman, on *Calculus: Graphical, Numerical, Algebraic* (AP Edition, 6th ed., 2020), a book whose title is the reform movement's "Rule of Three" (see [[Deborah Hughes Hallett]]).
 - Earlier books include *Second Year Calculus* (1991) and *A Radical Approach to Real Analysis* (2nd ed., 2007), which teaches analysis through the historical puzzles that forced it into being. His *Proofs and Confirmations* won the MAA's Beckenbach Book Prize (1999).
 
 ## Where to find their work
@@ -36,6 +37,7 @@ sources: [davidbressoud.org, press.princeton.edu, en.wikipedia.org]
 - [Personal site](https://www.davidbressoud.org/) (projects, talks, Launchings)
 - [*Calculus Reordered*](https://press.princeton.edu/books/hardcover/9780691181318/calculus-reordered) (publisher's page; commercial)
 - [Wikipedia](https://en.wikipedia.org/wiki/David_Bressoud) (career and book list)
+- [Savvas: *Calculus: Graphical, Numerical, Algebraic*, AP Edition](https://www.savvas.com/florida/solutions/mathematics/core-programs/calculus-graphical-numerical-algebraic-ap-edition) (author list; commercial; checked 2026-12-16)
 
 ## Next stop
 

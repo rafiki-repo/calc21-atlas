@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-15
+updated: 2026-12-16
 sources: unverified-seed
 ---
 
@@ -175,11 +175,17 @@ Zoom in far enough on a differentiable function's graph and it looks like a stra
 
 ## M
 
+### Mean value theorem
+If a function is continuous on a closed interval and differentiable inside it, then at some point its instantaneous slope equals its average slope over the whole interval. Drive 120 km in 2 hours, and at some moment the speedometer read exactly 60 km/h. It links what a derivative says at one point to what a function does overall.
+
 ### Method of exhaustion
 The ancient Greek way to find a curved area or volume without limits: trap it between simpler shapes from inside and outside, and show that any other answer leads to a contradiction. Archimedes used it to prove results he had first found by slicing. See [[Archimedes Palimpsest]].
 
-### Mean value theorem
-If a function is continuous on a closed interval and differentiable inside it, then at some point its instantaneous slope equals its average slope over the whole interval. Drive 120 km in 2 hours, and at some moment the speedometer read exactly 60 km/h. It links what a derivative says at one point to what a function does overall.
+### MOOC
+A "massive open online course": a free or low-cost course anyone can join online, often with paid certificates. [[Robert Ghrist]]'s calculus course on Coursera dates from 2013. See [[Resources#Courses and lectures]].
+
+### Multiple representations
+Seeing one idea several ways: as a formula, a table of numbers, a graph, and (some add) a sentence in words. The 1990s calculus reform called it the "Rule of Three"; [[Deborah Hughes Hallett]] said it should have been the Rule of Four, with writing.
 
 ## O
 

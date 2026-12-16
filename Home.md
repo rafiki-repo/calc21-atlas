@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Calc21 Atlas
@@ -98,6 +98,8 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **What happens when a YouTuber asks his viewers to make the lessons, and grade each other?** → [[Summer of Math Exposition]]
 - **A pinball can bounce forever between bumpers. Why can't a wave?** → [[Semyon Dyatlov]]
 - **Experts said it couldn't be done in higher dimensions. A grad student, using a late master's notes, did it.** → [[Alex Cohen]]
+- **In the 1990s, calculus class had a culture war. Whose textbook was in the middle?** → [[Deborah Hughes Hallett]]
+- **Who studies how robot swarms sense holes, and draws his own calculus videos?** → [[Robert Ghrist]]
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 type: person
 status: draft
-updated: 2026-12-15
-last_checked: 2026-12-15
+updated: 2026-12-16
+last_checked: 2026-12-16
 tags: [researcher, quantum-chaos, scattering, fourier-analysis, waves]
-sources: [math.mit.edu, en.wikipedia.org, quantamagazine.org, math.berkeley.edu, ls.berkeley.edu]
+sources: [arxiv.org, math.mit.edu, en.wikipedia.org, quantamagazine.org, math.berkeley.edu, ls.berkeley.edu]
 ---
 
 # Semyon Dyatlov
@@ -16,6 +16,7 @@ sources: [math.mit.edu, en.wikipedia.org, quantamagazine.org, math.berkeley.edu,
 - **Waves vs. paths.** In a chaotic system, most paths fly apart fast, but a thin, fractal-shaped set of them can stay trapped. Dyatlov's work asks what waves do on those same spaces: do they pile up on the trapped paths, or spread out? It links the [[Glossary#Geodesic|geodesics]] (straightest paths) of a curved surface to how waves behave there. That link is the 2026 **Bôcher Prize** citation: "pioneering work connecting the dynamics of geodesic flows and the behavior of waves."
 - **The fractal uncertainty principle (2016).** The ordinary uncertainty principle says a function can't be squeezed tightly in both position and frequency. Dyatlov's version, first with **Joshua Zahl** and then in full one-dimensional form with key ideas from **Jean Bourgain**, says a function can't be concentrated on a *porous fractal* (full of holes at every scale) in both position and frequency. Extending it to higher dimensions stalled for years; [[Alex Cohen]] did it in his MIT thesis (*Annals*, 2025).
 - **Waves can't hide.** With **Long Jin** (*Acta Mathematica*, 2018), Dyatlov used it to show that high-energy waves on a hyperbolic surface (a standard model of chaos) spread out over the whole surface: no region is left empty. *Quanta* reports that whether they spread out *evenly*, the 1994 Rudnick-Sarnak conjecture, is still open.
+- **Still going (2026 preprints, not yet refereed).** With [[Alex Cohen]]: a new fractal uncertainty principle that gives hyperbolic surfaces of "half dimension" a decay-rate gap of 1/64 ([arXiv, Sep 2026](https://arxiv.org/abs/2609.30261)), and a "nonlinear" version for sets on the line ([arXiv, Oct 2026](https://arxiv.org/abs/2610.37549)), released early because a paper by Cohen, Li, and Tao uses it.
 - **Scattering resonances.** Many systems leak energy to infinity, so instead of clean frequencies they have **[[Glossary#Scattering resonance|resonances]]**: a rate of ringing plus a rate of decay. The PhD thesis was on resonances in general relativity, around black holes.
 
 ## Recognition

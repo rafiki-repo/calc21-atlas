@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # Resources
@@ -27,7 +27,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 ## Courses and lectures
 
 - [[MIT OCW Single Variable Calculus]]: a full MIT semester built for self-study (free)
-- Robert Ghrist's *Single Variable Calculus* (Penn, on Coursera since 2013): hand-drawn graphics and animations; about 60,000 learners in its first year and a half, per [Penn Today](https://penntoday.upenn.edu/news/penn-professor-s-open-calculus-course-engages-students-locally-and-globally) (free to take as of 2014; current terms not checked)
+- Robert Ghrist's *Single Variable Calculus* (Penn, on Coursera since 2013): hand-drawn graphics and animations; about 60,000 learners in its first year and a half, per [Penn Today](https://penntoday.upenn.edu/news/penn-professor-s-open-calculus-course-engages-students-locally-and-globally) (free to take as of 2014; now five parts, free to join with paid certificates, per Coursera on 2026-12-16). His multivariable *Calculus BLUE* video texts are also on YouTube. See [[Robert Ghrist]]
 - Strang's *Highlights of Calculus*: 17 short videos on the big ideas and on derivatives (free). See [[Gilbert Strang]].
 - MIT 18.642 stochastic calculus lectures: Itô's formula through Black-Scholes (free, advanced). See [[Stochastic Calculus]].
 

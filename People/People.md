@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # People
@@ -56,6 +56,8 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Trefor Bazett]]: University of Victoria teaching professor; free calculus "video books" and the Dr. Trefor YouTube channel (2024 PIMS Education Prize)
 - [[Ben Orlin]]: the Math with Bad Drawings cartoonist; *Change Is the Only Constant* (2019) tells calculus in 28 short stories
 - [[David Bressoud]]: Macalester mathematician and former MAA president; led national studies of college calculus and wrote *Calculus Reordered* (2019)
+- [[Deborah Hughes Hallett]]: co-founded the Harvard Calculus Consortium; her 1994 reform textbook sat at the center of the 1990s calculus wars (2022 AMS teaching-impact award)
+- [[Robert Ghrist]]: Penn applied topologist who draws and animates his own calculus: an early Coursera course and the Calculus BLUE video texts
 
 ### Explainers from the past
 - Silvanus P. Thompson (1851-1916): physicist and author of the 1910 classic [[Calculus Made Easy]]

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Rabbit Holes
@@ -212,8 +212,17 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 ---
 
+## Trail 21: Fights over how to teach it
+
+1. [[Deborah Hughes Hallett]]: the 1990s reform war, and the textbook in the middle of it
+2. [[Calculus Misconceptions]]: the wrong ideas reformers were trying to dislodge
+3. [[Active Learning in Calculus]]: the same argument 30 years later, now with a randomized trial
+4. [[David Bressoud]]: what if the order of topics is the problem?
+5. [[Straight Into Calculus]]: or skip precalculus altogether?
+6. [[Calculus or Statistics Debate]]: or skip calculus?
+
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]]; see also Trails 12 and 17)
 - **Strange calculi, part 2:** p-adic calculus, calculus on fractals (time scales and multiplicative calculus joined Trail 9; Malliavin is a section of [[Stochastic Calculus]])
 - **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

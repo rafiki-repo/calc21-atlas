@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-05
+updated: 2026-12-16
 ---
 
 # Education
@@ -24,4 +24,5 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 
 - [[Calculus and AI#Where chatbots stumble]]: what studies say about AI as a calculus solver and tutor, and where it goes wrong
 - [[Free Calculus Textbooks]]: open textbooks that many courses use
+- [[Deborah Hughes Hallett]]: the 1990s calculus reform fight, the Rule of Three (and Four), and what stuck
 - [[David Bressoud]]: led the MAA's national studies of college calculus, and argues for teaching the ideas in historical order

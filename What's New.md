@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-16
+- **The calculus wars.** New [[People]] profile: [[Deborah Hughes Hallett]]. With Andrew Gleason she co-founded the Harvard Calculus Consortium, and their 1994 reform textbook was in about 500 colleges by 1997. Formula, numbers, graph: the "Rule of Three" (she says it should have been Four, adding writing). Critics called reform calculus watered down; much of it is now standard. 2022 AMS teaching-impact award.
+- **Draw it yourself.** New profile: [[Robert Ghrist]] (Penn). An applied topologist (can a swarm of sensors tell it has a hole in its coverage?) who writes, draws, and animates his own calculus: a 2013 Coursera course with more than 130,000 students by Penn's count, and the multivariable *Calculus BLUE* video texts.
+- **Fresh preprints.** [[Semyon Dyatlov]] adds two 2026 papers with Alex Cohen (not yet refereed). [[David Bressoud]] notes his co-authorship of the AP textbook *Calculus: Graphical, Numerical, Algebraic*.
+- **Also:** the [[Glossary]] adds *MOOC* and *multiple representations*. New Trail 21 in [[Rabbit Holes]], "Fights over how to teach it."
 
 ## 2026-12-15
 - **Why waves can't hide.** New [[People]] profile: [[Semyon Dyatlov]] (MIT). His 2016 *fractal uncertainty principle* (with Joshua Zahl, then Jean Bourgain) says a function can't crowd onto a hole-riddled fractal in both position and frequency, so a wave can't stay trapped on a chaotic path the way a pinball can. Two 2026 AMS prizes: the Bôcher, and the Doob with Maciej Zworski for a research book that is free online.
