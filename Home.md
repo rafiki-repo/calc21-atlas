@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Calc21 Atlas
@@ -100,6 +100,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Experts said it couldn't be done in higher dimensions. A grad student, using a late master's notes, did it.** → [[Alex Cohen]]
 - **In the 1990s, calculus class had a culture war. Whose textbook was in the middle?** → [[Deborah Hughes Hallett]]
 - **Who studies how robot swarms sense holes, and draws his own calculus videos?** → [[Robert Ghrist]]
+- **Students start Calculus I confident. Why do so many, especially women, finish it planning to quit?** → [[Leaving STEM After Calculus]]
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-11-23
+updated: 2026-12-17
 last_checked: 2026-11-23
 tags: [active-learning, teaching, randomized-trial, college-calculus]
 sources: [datadryad.org, news.fiu.edu, theconversation.com, edsurge.com]
@@ -43,5 +43,6 @@ sources: [datadryad.org, news.fiu.edu, theconversation.com, edsurge.com]
 
 - [[AP Calculus]]: the high school version of the same course, and its score record
 - [[Widening Access to Calculus]]: tutoring and courseware projects, with no outcome trials yet
+- [[Leaving STEM After Calculus]]: the national survey that found Calculus I drains confidence, and the seven habits of programs that didn't
 - [[Trefor Bazett]]: a professor who also builds free video lessons with exercises
 - [[Education]]

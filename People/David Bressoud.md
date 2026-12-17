@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-16
+updated: 2026-12-17
 last_checked: 2026-12-16
 tags: [educator, author, education-research, history, maa]
 sources: [savvas.com, davidbressoud.org, press.princeton.edu, en.wikipedia.org]
@@ -20,7 +20,7 @@ sources: [savvas.com, davidbressoud.org, press.princeton.edu, en.wikipedia.org]
   4. **limits** (grown out of the algebra of inequalities).
   Textbooks usually run the other way, starting with limits. Bressoud argues that teaching informed by the historical order gives students a sounder way in. (An argument about teaching, not a settled finding.)
 - **Studying college calculus at national scale.** He led NSF-funded projects run through the Mathematical Association of America (MAA), per his site:
-  - *Characteristics of Successful Programs in College Calculus*: a five-year study of mainstream Calculus I.
+  - *Characteristics of Successful Programs in College Calculus*: a five-year study of mainstream Calculus I. Its headline findings are in [[Leaving STEM After Calculus]].
   - *Progress through Calculus*: its successor, covering the whole Precalculus-to-Calculus II sequence and how universities can improve student success.
   - *The Role of Calculus in the Transition from High School to College Mathematics*: a 2016 workshop and report.
 - **"Launchings":** a monthly column on undergraduate math teaching, running since 2005 and now on the MAA's *Math Values* site.
@@ -43,5 +43,6 @@ sources: [savvas.com, davidbressoud.org, press.princeton.edu, en.wikipedia.org]
 
 - [[Fundamental Theorem of Calculus]]: where accumulation and rate of change meet
 - [[Active Learning in Calculus]]: what one randomized trial says about how to teach it
+- [[Leaving STEM After Calculus]]: what his national study found about confidence and who continues
 - [[Calculus or Statistics Debate]]: whether calculus should be the gateway at all
 - [[Cauchy and Bolzano]]: limits came last historically, and here is when

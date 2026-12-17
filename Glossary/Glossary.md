@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-16
+updated: 2026-12-17
 sources: unverified-seed
 ---
 
@@ -34,11 +34,11 @@ The random, jittery path of a small particle knocked about by molecules, and the
 ### Calculus of variations
 The branch of calculus that looks for the *function* (a curve, a surface, a shape) that makes some total as small or large as possible, such as the shortest path or the lowest-energy shape. Its equations are differential equations. See [[Cristiana De Filippis]].
 
-### Cauchy sequence
-A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
-
 ### Cauchy horizon
 In general relativity, a boundary inside some black holes past which Einstein's equations no longer fix a single future from the starting data. Whether real black holes keep one is the question of [[Strong Cosmic Censorship]].
+
+### Cauchy sequence
+A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
 
 ### Cavalieri's principle
 If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]].
@@ -61,6 +61,9 @@ A sequence or series *converges* if it settles toward a single finite value. If 
 ### Convolution
 A way of blending two functions by sliding one across the other and adding up the overlap, a kind of moving average. It explains why the [[Borwein Integrals]] pattern breaks.
 
+### Corequisite course
+A support class taken *at the same time* as the main course, instead of a prerequisite taken before it. California's community colleges pair Calculus I with one so students can skip precalculus; see [[Straight Into Calculus]].
+
 ### Counterexample
 A single specific case that shows a general claim is false. One is enough. See [[Jacobian Conjecture]].
 
@@ -72,17 +75,20 @@ A point where the derivative is zero (or does not exist): a flat spot on the gra
 ### Derivative
 The instantaneous rate of change of a function; the slope of its graph at a point.
 
+### DFW rate
+The share of students in a course who earn a D, fail (F), or withdraw (W). Math departments use it as a rough gauge of a gateway course; one national study found about 25% for Calculus I at doctoral universities. See [[Leaving STEM After Calculus]].
+
 ### Differentiable
 A function is differentiable at a point if it has a well-defined slope (derivative) there. Differentiable functions are always continuous, but not the reverse: see [[Weierstrass Function]], continuous everywhere and differentiable nowhere.
 
 ### Differential equation
 An equation involving a function and its derivatives. Solving it means finding the function. Everyday examples: [[SIR Epidemic Model]], [[Weather Forecasting]]. See [[Navier-Stokes Smoothness Problem]] for a famous case, and a contested 2026 claim.
 
-### Divided difference
-The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / (*b* − *a*). The derivative is its limit as the points merge, and the [[Glossary#Mean value theorem|mean value theorem]] says some tangent matches it. Bounding it by nearby slopes is the [[Smale Mean Value Problem]].
-
 ### Dispersive equation
 A wave equation in which waves of different frequencies travel at different speeds, so a bump spreads out over time. In *nonlinear* dispersive equations the spreading competes with effects that pull waves together, which can produce solitary waves that keep their shape. See [[Carlos Kenig]].
+
+### Divided difference
+The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / (*b* − *a*). The derivative is its limit as the points merge, and the [[Glossary#Mean value theorem|mean value theorem]] says some tangent matches it. Bounding it by nearby slopes is the [[Smale Mean Value Problem]].
 
 ## E
 

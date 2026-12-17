@@ -1,12 +1,17 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-17
+- **Confidence in, plans out.** New [[Education]] note: [[Leaving STEM After Calculus]]. The MAA's 2010 national survey (14,000+ students) found Calculus I lowered confidence by about half a standard deviation, even among strong students. A 2016 *PLOS ONE* analysis found women's odds of dropping plans for Calculus II were about 1.5 times men's; the authors point to confidence, not ability. Plus the seven habits the study saw in departments whose students kept going.
+- **California's deadline moves.** [[Straight Into Calculus]] now cites the Chancellor's Office memo itself: colleges have until **July 1, 2028** (not 2027) to show their precalculus courses help, and meanwhile must tell students those courses are optional.
+- **Also:** the [[Glossary]] adds *corequisite course* and *DFW rate* (and fixes two out-of-order entries). [[David Bressoud]] and [[Active Learning in Calculus]] link the new note, which also joins Trails 13 and 21 in [[Rabbit Holes]].
 
 ## 2026-12-16
 - **The calculus wars.** New [[People]] profile: [[Deborah Hughes Hallett]]. With Andrew Gleason she co-founded the Harvard Calculus Consortium, and their 1994 reform textbook was in about 500 colleges by 1997. Formula, numbers, graph: the "Rule of Three" (she says it should have been Four, adding writing). Critics called reform calculus watered down; much of it is now standard. 2022 AMS teaching-impact award.

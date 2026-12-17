@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-05
-last_checked: 2026-12-05
+updated: 2026-12-17
+last_checked: 2026-12-17
 tags: [community-college, placement, corequisite, california, ab-1705, policy]
 sources: [cccco.edu, kqed.org]
 ---
@@ -32,7 +32,7 @@ Both columns are claims from interested parties, as reported by EdSource (Nov 20
 
 ## Where it stands
 
-- **Validation deadline:** the Dec 2024 guidance gave colleges until **July 1, 2027** to prove their prep courses work. News reports in Nov 2026 say the Chancellor's Office has pushed this back a year and that no college had yet validated a precalculus course; that update has not been checked against the Chancellor's Office's own memo here.
+- **Validation deadline: now July 1, 2028.** The Dec 2024 guidance gave colleges until July 1, 2027 to prove their prep courses work. A Chancellor's Office memo of **Oct 13, 2026** (ESS 26-67) extends that by one year for every college, citing colleges' requests for more time. The rules stay in force meanwhile: an unvalidated prep course must be described to students as **optional**, and they must be told it has not been shown to improve their chances of finishing calculus. Colleges still relying on one file a **spring 2027 progress report**. News reports (EdSource, Nov 2026; not fetched for this check) say no college had yet validated a precalculus course.
 - **Who decides what works:** colleges must report outcome data, and the Chancellor's Office says it will keep evaluating Calculus I and II completion and STEM degree completion.
 
 ## Next stop
@@ -40,9 +40,12 @@ Both columns are claims from interested parties, as reported by EdSource (Nov 20
 - [[Calculus or Statistics Debate]]: the high school version of "who should take calculus?"
 - [[Widening Access to Calculus]]: California's falling high school calculus numbers
 - [[Active Learning in Calculus]]: what a randomized trial found about *how* to teach Calculus I
+- [[Leaving STEM After Calculus]]: what happens to students' confidence once they are in Calculus I
 - [[Education]]
 
-## Sources (checked 2026-12-05)
+## Sources (checked 2026-12-05; memo ESS 26-67 checked 2026-12-17)
+
+- [Advancing Equitable STEM Pathways: Validation and Extension Guidance (AB 1705)](https://www.cccco.edu/wp-content/uploads/2026/10/ess-26-67-ab-1705-extension-a11y.pdf), California Community Colleges Chancellor's Office, memo ESS 26-67, Oct 13, 2026 (PDF)
 
 - [Updated Guidance for Placement and Enrollment for Students in STEM Programs](https://www.cccco.edu/-/media/CCCCO-Website/docs/memo/academic-affairs-24-69-ab-1705-stem-preparatory-course-validations.pdf), California Community Colleges Chancellor's Office, memo AA 24-69, Dec 10, 2024 (PDF)
 - [AB 1705 STEM Pathways: Evaluation and Collaboration](https://www.cccco.edu/-/media/CCCCO-Website/docs/presentation-slides/ab-1705-webinar-dec-3-2025-final-a11y.pdf), Chancellor's Office webinar slides, Dec 3, 2025 (PDF)

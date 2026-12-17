@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Rabbit Holes
@@ -141,10 +141,9 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Calculus or Statistics Debate]]: should calculus be the gateway at all?
 4. [[AI Tutors in Math Class]]: what randomized trials say about chatbot tutors
 5. [[Widening Access to Calculus]]: why fewer California schools offer it, and who is trying to fill the gap
-6. [[Free Calculus Textbooks]]: what a school with no budget can use
-7. [[David Bressoud]]: who ran national studies of college Calculus I, and makes a case for teaching it in historical order
-8. [[Straight Into Calculus]]: California skips precalculus for STEM majors, and argues over the results
-9. [[Calculus Misconceptions]]: what students actually believe about limits and tangents
+6. [[Leaving STEM After Calculus]]: confident students walk in, and many walk out with other plans
+7. [[Straight Into Calculus]]: California skips precalculus for STEM majors, and argues over the results
+8. [[Calculus Misconceptions]]: what students actually believe about limits and tangents
 
 ## Trail 14: From π²/6 to the Riemann hypothesis
 
@@ -217,9 +216,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Deborah Hughes Hallett]]: the 1990s reform war, and the textbook in the middle of it
 2. [[Calculus Misconceptions]]: the wrong ideas reformers were trying to dislodge
 3. [[Active Learning in Calculus]]: the same argument 30 years later, now with a randomized trial
-4. [[David Bressoud]]: what if the order of topics is the problem?
-5. [[Straight Into Calculus]]: or skip precalculus altogether?
-6. [[Calculus or Statistics Debate]]: or skip calculus?
+4. [[Leaving STEM After Calculus]]: what the course does to confidence, and seven habits of departments that keep students
+5. [[David Bressoud]]: what if the order of topics is the problem?
+6. [[Straight Into Calculus]]: or skip precalculus altogether?
+7. [[Calculus or Statistics Debate]]: or skip calculus?
 
 ## Trails we want to build
 
