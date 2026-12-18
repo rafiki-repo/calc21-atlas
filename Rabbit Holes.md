@@ -46,6 +46,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 6. [[Navier-Stokes Smoothness Problem]] — the 2026 claim that takes months to check
 7. [[Terence Tao]] — the mathematician at the center of much of this
 8. [[AI Tutors in Math Class]] — and back in the classroom: do chatbot tutors teach?
+9. [[Where Calculus Questions Went]] — the Q&A site where calculus questions dropped from about 1,500 a month to 41
 
 ## Trail 5: Calculus on a zero budget
 

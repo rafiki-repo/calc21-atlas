@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-17
+updated: 2026-12-18
 sources: unverified-seed
 ---
 
@@ -19,13 +19,17 @@ A function that gives the running total of a quantity, such as the area under a 
 ### Antiderivative
 A function whose derivative is the one you started with. Not unique: adding a constant gives another. See [[Fundamental Theorem of Calculus]].
 
-### Automatic differentiation
-A way for a computer to get exact derivatives of a program by applying the chain rule to each step, rather than by approximating slopes. It is how neural networks are trained. See [[Backpropagation and the Chain Rule]] and [[Physics-Informed Neural Networks]].
-
 ### Autoformalization
 Using AI to translate ordinary written math into a formal language that a [[Glossary#Proof assistant|proof assistant]] can check. See [[Proof Assistants and Lean]].
 
+### Automatic differentiation
+A way for a computer to get exact derivatives of a program by applying the chain rule to each step, rather than by approximating slopes. It is how neural networks are trained. See [[Backpropagation and the Chain Rule]] and [[Physics-Informed Neural Networks]].
+
 ## B
+
+### Benchmark
+In AI, a fixed set of test problems with known answers, used to score and compare models. A model can score well by recognizing familiar problems, so newer benchmarks change the numbers and symbols to test understanding; see [[Calculus and AI]].
+
 ### Brownian motion
 The random, jittery path of a small particle knocked about by molecules, and the mathematical model of it. The path is continuous but has no slope anywhere. See [[Stochastic Calculus]].
 
@@ -91,6 +95,9 @@ A wave equation in which waves of different frequencies travel at different spee
 The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / (*b* − *a*). The derivative is its limit as the points merge, and the [[Glossary#Mean value theorem|mean value theorem]] says some tangent matches it. Bounding it by nearby slopes is the [[Smale Mean Value Problem]].
 
 ## E
+
+### Effect size
+How big a difference a treatment makes, often given in **standard deviations** so studies on different scales can be compared. For example, an effect of −0.37 SD on grades means the average student with the treatment landed about a third of a standard deviation below the average student without it. See [[AI Tutors in Math Class]].
 
 ### Eigenvalue
 A special value of a parameter at which an equation has a nonzero solution that it otherwise lacks. In [[Euler Buckling]], the loads at which a pushed column can bend are eigenvalues; the smallest one is the critical load.
@@ -262,11 +269,11 @@ A differential equation with a random term added, so its solutions are random pa
 
 ## T
 
-### Time scale
-Any closed set of real numbers used as the "times" a function is defined on: the whole line, the integers, or a mix with gaps. Calculus on a time scale covers derivatives and differences in one theory. See [[Time Scales Calculus]].
-
 ### Tangent line
 The straight line that best matches a curve at one point; its slope is the derivative there. Unlike a circle's tangent, it can cross the curve elsewhere, and even at the point itself (as at an inflection point). A classic trip-up; see [[Calculus Misconceptions]].
+
+### Time scale
+Any closed set of real numbers used as the "times" a function is defined on: the whole line, the integers, or a mix with gaps. Calculus on a time scale covers derivatives and differences in one theory. See [[Time Scales Calculus]].
 
 ## U
 
@@ -281,11 +288,11 @@ A sequence of functions converges *uniformly* if, past some point, every functio
 
 ## V
 
-### Vis viva
-Latin for "living force": Leibniz's name for *mv*², a moving body's mass times the square of its speed. Half of it is today's kinetic energy. Whether *mv* or *mv*² was the true measure of force was argued for decades; see [[Emilie du Chatelet]].
-
 ### Vector field
 A rule that attaches an arrow (a vector) to every point in space, like wind speed and direction on a weather map. See [[CalcPlot3D]].
+
+### Vis viva
+Latin for "living force": Leibniz's name for *mv*², a moving body's mass times the square of its speed. Half of it is today's kinetic energy. Whether *mv* or *mv*² was the true measure of force was argued for decades; see [[Emilie du Chatelet]].
 
 ## W
 

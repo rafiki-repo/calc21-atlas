@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-18
+- **The questions stopped coming.** New [[Education]] note: [[Where Calculus Questions Went]]. Counted through Stack Exchange's public API: new *calculus* questions on Math Stack Exchange fell from 1,478 in November 2014 to 652 in November 2022 (the month ChatGPT launched) to **41** in November 2026. The fall began before chatbots; the steepest part came after. What the numbers do and don't show.
+- **A college trial, and grades went down.** [[AI Tutors in Math Class]] adds a randomized trial of 2,379 University of Maryland undergraduates (IZA working paper, Oct 2026): sections with a course-integrated GPT-4o tutor finished with final grades 0.27-0.37 standard deviations lower, and used the course site far less. Not peer reviewed; not calculus-specific.
+- **Change the constants, lose the answer.** [[Calculus and AI]] adds **ASyMOB** (ICML 2026): take 100 seed problems (integrals, limits, differential equations, series), swap in new constants and symbols, and average model success fell from 74.6% to 46.8%.
+- **Also:** [[Robert Ghrist]] adds his ChatGPT-based course tutor, "CALCBLUEBOT." The [[Glossary]] adds *benchmark* and *effect size*, and fixes the order of three entry pairs. Trail 4 in [[Rabbit Holes]] gets a ninth stop.
 
 ## 2026-12-17
 - **Confidence in, plans out.** New [[Education]] note: [[Leaving STEM After Calculus]]. The MAA's 2010 national survey (14,000+ students) found Calculus I lowered confidence by about half a standard deviation, even among strong students. A 2016 *PLOS ONE* analysis found women's odds of dropping plans for Calculus II were about 1.5 times men's; the authors point to confidence, not ability. Plus the seven habits the study saw in departments whose students kept going.

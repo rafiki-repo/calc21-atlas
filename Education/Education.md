@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Education
@@ -15,7 +15,8 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 - [[Widening Access to Calculus]]: California's falling calculus numbers, plus free courseware, remote tutoring, and revised AP practice, and what is not yet known about them
 - [[AP Calculus]]: the AB and BC exams, what changes in May 2027, and pass rates since 2002, plus the new AP Precalculus
 - [[Active Learning in Calculus]]: a randomized trial of 811 students that compared group work with lectures, and its fine print
-- [[AI Tutors in Math Class]]: five randomized trials of chatbot tutors, why practice gains don't always survive the test, and what's missing for calculus
+- [[AI Tutors in Math Class]]: six randomized trials of chatbot tutors, including a 2026 university trial where grades went down, why practice gains don't always survive the test, and what's missing for calculus
+- [[Where Calculus Questions Went]]: new calculus questions on Math Stack Exchange, November by November from 2014 to 2026, and what the fall does and doesn't show
 - [[Straight Into Calculus]]: California's 2022 law that starts community college STEM majors in calculus with support on the side, the fight over the data, and the deadline now moved to 2028
 - [[Leaving STEM After Calculus]]: a national MAA study found Calculus I lowers students' confidence, and women more often drop plans for Calculus II; plus seven habits of programs that bucked the trend
 - [[Calculus Misconceptions]]: "you never reach the limit," "a tangent touches once," and other well-documented wrong ideas, from 40 years of research

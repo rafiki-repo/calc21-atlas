@@ -1,10 +1,10 @@
 ---
 type: person
 status: draft
-updated: 2026-12-16
-last_checked: 2026-12-16
+updated: 2026-12-18
+last_checked: 2026-12-18
 tags: [educator, researcher, applied-topology, video, mooc]
-sources: [snfpaideia.upenn.edu, pikprofessors.upenn.edu, penntoday.upenn.edu]
+sources: [34st.com, snfpaideia.upenn.edu, pikprofessors.upenn.edu, penntoday.upenn.edu]
 ---
 
 # Robert Ghrist
@@ -17,6 +17,7 @@ sources: [snfpaideia.upenn.edu, pikprofessors.upenn.edu, penntoday.upenn.edu]
   - A hand-written, illustrated online calculus text (2012), the "funny little calculus text"
   - ***Single Variable Calculus* on Coursera** (from 2013): Penn's profile reports more than **130,000** students, and in 2013 it was among the first Coursera courses recommended for credit by the American Council on Education. See [[Resources#Courses and lectures]]
   - **Calculus BLUE**: a multivariable calculus project of YouTube "video texts" in four volumes (vectors and matrices, derivatives, integrals, fields), with a printed teaching guide (commercial)
+- **A chatbot teaching assistant.** *34th Street*, Penn's student magazine, reported in Jan 2025 that his MATH 1410 students use "CALCBLUEBOT," a ChatGPT-based bot steered by a roughly 400-line prompt to follow his syllabus and notation. It sets practice problems and tailors examples to each student. Ghrist credits it with helping students master the material; no outside evaluation is reported. See [[AI Tutors in Math Class]]
 - **The research side: applied topology.** Topology studies the features of a shape that survive stretching, like holes and loops. Ghrist applies it to sensor networks (does a swarm of sensors leave a gap in coverage?), robotics, signal processing, and data. Penn calls his *Elementary Applied Topology* (2014) a leading textbook in the field.
 
 ## Recognition
@@ -35,6 +36,7 @@ BS in mechanical engineering (Toledo, 1991); PhD in applied mathematics (Cornell
 
 ## Sources (checked 2026-12-16)
 
+- [Generation GPT](https://www.34st.com/article/2025/01/chat-gpt-classroom-penn-philly-prof-g-teachers-assistant-robert-ghrist-bruce-lenthall), Caleb Crain, *34th Street Magazine*, Jan 31, 2025: the chatbot tutor (checked 2026-12-18)
 - [Penn SNF Paideia profile](https://snfpaideia.upenn.edu/people/robert-ghrist/) (Mar 2026): titles, education, awards, Calculus BLUE
 - [Penn Integrates Knowledge profile](https://pikprofessors.upenn.edu/meet-the-professors/robert-ghrist): research areas, online text, Coursera numbers, Chauvenet Prize
 - [Penn Today](https://penntoday.upenn.edu/news/penn-professor-s-open-calculus-course-engages-students-locally-and-globally) (2014): the Coursera course's early years
