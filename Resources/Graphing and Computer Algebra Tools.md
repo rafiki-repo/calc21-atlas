@@ -49,6 +49,7 @@ sources: [amplify.com, blog.desmos.com, apcentral.collegeboard.org, geogebra.org
 ## Next stop
 
 - [[CalcPlot3D]]: a free 3D plotter built specifically for Calc III
+- [[Calculus with Code]]: the do-it-yourself route, with Julia or Python
 - [[Calculus and AI]]: what happens when the "tool" is a chatbot instead of a CAS
 - [[AP Calculus]]: the exam that now ships with a calculator inside
 - [[Resources]]

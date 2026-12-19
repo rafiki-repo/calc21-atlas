@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-18
+updated: 2026-12-19
 sources: unverified-seed
 ---
 
@@ -177,6 +177,9 @@ A number that cannot be written as a fraction of whole numbers, such as √2 or 
 
 ### Jacobian
 For a map with several inputs and outputs, the Jacobian is the grid (matrix) of all its partial derivatives, the multivariable version of the derivative. Its determinant measures how the map stretches or squashes volume near a point. See [[Jacobian Conjecture]].
+
+### Jupyter notebook
+A document that mixes text, runnable code, and its output (numbers, graphs) in one page. Widely used to teach calculus alongside Python or Julia. See [[Calculus with Code]].
 
 ## L
 

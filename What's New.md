@@ -1,12 +1,17 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-19
+- **Calculus, with a keyboard.** New [[Resources]] note: [[Calculus with Code]]. Free notes that teach calculus with a programming language open: John Verzani's *Calculus with Julia* (CUNY Staten Island; limits to Stokes' theorem, MIT-licensed source), lab manuals from Lethbridge and Penn State in Python and Jupyter, and a new commercial book, *Learn Calculus with Python* (No Starch, Nov 2026).
+- **Referees grade the machines.** [[AI as Research Collaborator]] adds **First Proof**: ten unpublished research problems, four AI systems, 30 expert referees. Between them the systems passed 7 problems; the best single system, 6 of the 9 it submitted. Strong on routine steps, thin on the hard ones, shaky on citations. [[Calculus and AI]] links it.
+- **Also:** [[Free Calculus Textbooks]] adds David Guichard's *Whitman Calculus* (CC BY-NC-SA). The [[Glossary]] adds *Jupyter notebook*. Trail 5 in [[Rabbit Holes]] gets a ninth stop.
 
 ## 2026-12-18
 - **The questions stopped coming.** New [[Education]] note: [[Where Calculus Questions Went]]. Counted through Stack Exchange's public API: new *calculus* questions on Math Stack Exchange fell from 1,478 in November 2014 to 652 in November 2022 (the month ChatGPT launched) to **41** in November 2026. The fall began before chatbots; the steepest part came after. What the numbers do and don't show.

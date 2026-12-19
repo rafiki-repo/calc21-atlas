@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Calc21 Atlas
@@ -102,6 +102,7 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Who studies how robot swarms sense holes, and draws his own calculus videos?** → [[Robert Ghrist]]
 - **Students start Calculus I confident. Why do so many, especially women, finish it planning to quit?** → [[Leaving STEM After Calculus]]
 - **In 2014, about 1,500 calculus questions a month on the biggest math Q&A site. In November 2026: 41. Where did they go?** → [[Where Calculus Questions Went]]
+- **Can a five-line loop teach you what a limit is? Free notes in Julia and Python bet it can.** → [[Calculus with Code]]
 
 ---
 

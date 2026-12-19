@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Rabbit Holes
@@ -57,7 +57,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Trefor Bazett]] — free "video books" that pair lessons with exercises
 6. [[CalcPlot3D]] — for when calculus goes 3D
 7. [[Graphing and Computer Algebra Tools]] — free graphing and algebra in a browser tab
-8. [[Widening Access to Calculus]] — who is trying to get calculus to more students
+8. [[Calculus with Code]] — free notes that teach calculus with Julia or Python open beside you
+9. [[Widening Access to Calculus]] — who is trying to get calculus to more students
 
 ## Trail 6: Medal-winning analysis
 

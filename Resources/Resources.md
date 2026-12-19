@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 # Resources
@@ -12,7 +12,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 ## Textbooks
 
-- [[Free Calculus Textbooks]]: OpenStax and Active Calculus compared, plus UBC's CLP Calculus and the differential-equations-first *Calculus in Context* (free, open-licensed)
+- [[Free Calculus Textbooks]]: OpenStax and Active Calculus compared, plus UBC's CLP Calculus, Whitman College's single-variable text, and the differential-equations-first *Calculus in Context* (free, open-licensed)
 - [[Pauls Online Notes|Paul's Online Notes]]: one Lamar University instructor's step-by-step notes for Calculus I-III and differential equations, with worked practice problems (free; copyrighted, not open-licensed)
 - [[Gilbert Strang]]'s *Calculus* (3rd ed.): a complete single- and multivariable text, free as PDF on MIT OpenCourseWare
 - Keisler's *Elementary Calculus: An Infinitesimal Approach*: first-year calculus done with infinitesimals instead of limits (free online). See [[Nonstandard Analysis]], which also lists Bryan Dawson's newer infinitesimal textbooks (commercial).
@@ -39,6 +39,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 ## Software: graphing and computer algebra
 
 - [[Graphing and Computer Algebra Tools]]: Desmos, GeoGebra, SageMath, SymPy, and Wolfram|Alpha compared (mostly free)
+- [[Calculus with Code]]: free notes and lab manuals that teach calculus through Julia or Python (CSI, Lethbridge, Penn State), plus a new commercial book
 
 ## Videos and channels
 

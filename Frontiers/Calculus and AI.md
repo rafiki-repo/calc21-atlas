@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-18
+updated: 2026-12-19
 last_checked: 2026-12-18
 tags: [ai, proof-assistants, lean, education]
 sources: [proceedings.mlr.press, theregister.com, arxiv.org, teorth.github.io, math-inc.github.io, deepmind.google, techcrunch.com]
@@ -26,6 +26,7 @@ The evidence is still thin and mostly from preprints or vendors, but some consis
 - **Arithmetic is still the weak link.** In the second round of the **ORCA benchmark** (500 practical math questions, run by researchers linked to Omni Calculator, a company with a stake in calculators; reported by *The Register*, Feb 2026), the best model scored about 73%. **Calculation errors** were the most common type of mistake (about 40%).
 - **Answers wobble.** The same benchmark found that models often gave a *different* answer when asked the same question again. This happened mostly when the answer was wrong.
 - **Small slips are more common than misunderstandings.** A 2025 arXiv preprint by Zhang and Graf (arithmetic, algebra, and number theory; GPT-4o, o1, DeepSeek models) found **procedural slips** were the most common error. Conceptual errors were rarer. Pairing two AI agents to check each other helped substantially.
+- **Research problems: partly.** In the refereed **First Proof** test (Jun 2026), AI systems passed 7 of 10 unpublished research problems between them, with the best single system at 6. Details in [[AI as Research Collaborator]].
 - **Competitions are a different story.** On the 2025 [[Putnam Competition]], official graders scored the best AI entrant at 103/120, above the human Fellow cutoff (according to the evaluators, MathArena). Contest proofs and everyday word problems test different things.
 - **Hard integrals are still hard.** **IntegralBench** (arXiv preprint, Jul 2025) set nine models 317 graduate-level definite integrals from a textbook and integral competitions. The best, Qwen3-235B, got about **50%** numerically right (56% in exact form), with three tries per problem. Models have moved on since, so this is a baseline, not a verdict.
 - **Change the numbers, lose the answer.** **ASyMOB** (Shalyt, Elimelech, Kaminer, Technion; ICML 2026) takes about 100 seed problems in integration, limits, differential equations, and series and makes 35,368 variants by swapping in new constants and symbols that leave the math just as hard. Averaged over the models tested (2025 releases such as o4-mini and Gemini 2.5), success fell from **74.6%** on the originals to **46.8%** on the variants. Limits were easiest, integrals hardest. The authors read the drop as a sign of pattern memorization; the strongest models held up much better, and letting models run code helped the weaker ones. One integral was solved only when a model simplified it first and then handed it to a computer algebra system.
