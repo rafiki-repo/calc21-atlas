@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-20
+- **No, not every operator.** New [[Open Problems]] note: [[Invariant Subspace Problem]]. Every matrix has a direction it leaves alone; in infinite dimensions, analysts have asked since the 1930s whether some subspace always survives. Banach spaces got their "no" in 1987. On Dec 2 Anthropic posted a five-page, Claude-written "no" for Hilbert space, with a Lean proof. Terence Tao called it "surprisingly elementary" and wrote a 35-page explanation; three follow-up preprints by other mathematicians came within a week. Not yet peer reviewed.
+- **Research desk.** [[Research Watch]] adds the invariant subspace claim, the two AI-linked Yang-Mills constructions (short distances only; the mass gap untouched, per *Quanta*), and the inaugural **Pan Prize** to Peter Sarnak (Nov 25). The Salem Prize is still unannounced.
+- **9 out of 10.** [[AI as Research Collaborator]] adds episode 7 and First Proof's third batch: the best system solved 9 of 10 unpublished research problems, an open-weight system none, and referees still docked citations and exposition. [[Calculus and AI]] and [[Terence Tao]] updated.
+- **Also:** the [[Glossary]] adds *Hilbert space*, *invariant subspace*, and *operator*, and the *eigenvalue* entry now covers eigenvectors. Trail 16 in [[Rabbit Holes]] gets an eighth stop.
 
 ## 2026-12-19
 - **Calculus, with a keyboard.** New [[Resources]] note: [[Calculus with Code]]. Free notes that teach calculus with a programming language open: John Verzani's *Calculus with Julia* (CUNY Staten Island; limits to Stokes' theorem, MIT-licensed source), lab manuals from Lethbridge and Penn State in Python and Jupyter, and a new commercial book, *Learn Calculus with Python* (No Starch, Nov 2026).

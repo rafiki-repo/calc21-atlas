@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 # Open Problems
@@ -24,6 +24,7 @@ Every entry states its **status** and **last_checked** date. Claimed proofs are 
 | [[Sendov Conjecture]] | Polynomials / complex analysis | Is every root of a polynomial close to a flat spot? (AI-assisted proof posted Aug 2026, simplified by Tao, Lean-checked; not yet peer reviewed) |
 | [[Smale Mean Value Problem]] | Polynomials / complex analysis | Is a chord to some flat spot never steeper than the tangent? (Smale's guess *K* = 1 disproved by an AI-found, Lean-checked counterexample, Sep 2026; sharp constant 4 claimed, Nov 2026; preprints) |
 | [[Strong Cosmic Censorship]] | PDEs / general relativity | Does Einstein's gravity always predict one future? (Penrose's original form fails, *Annals* 2025; weaker forms open) |
+| [[Invariant Subspace Problem]] | Operators / functional analysis | Must every operator on an infinite-dimensional space leave some subspace alone? (Banach case settled 1987; Hilbert case answered "no" by an AI-written, Lean-checked counterexample, Dec 2026; not yet peer reviewed) |
 | [[Irrationality of Zeta Values]] | Series / number theory | Are 1 + 1/2⁵ + 1/3⁵ + ... and Euler's constant fractions? (ζ(5) claimed irrational, 2026; Catalan's constant claim disputed; γ open) |
 
 For recent results and prizes in analysis, see [[Research Watch]].

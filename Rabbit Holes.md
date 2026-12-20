@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Rabbit Holes
@@ -174,6 +174,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
 6. [[Proof in the Age of AI]]: 2026's version of the old argument
 7. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
+8. [[Invariant Subspace Problem]]: an AI proof so terse that Tao wrote 35 pages on how a person might have found it
 
 ## Trail 17: Is the solution smooth?
 

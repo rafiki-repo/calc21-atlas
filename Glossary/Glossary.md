@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-19
+updated: 2026-12-20
 sources: unverified-seed
 ---
 
@@ -100,7 +100,7 @@ The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / 
 How big a difference a treatment makes, often given in **standard deviations** so studies on different scales can be compared. For example, an effect of −0.37 SD on grades means the average student with the treatment landed about a third of a standard deviation below the average student without it. See [[AI Tutors in Math Class]].
 
 ### Eigenvalue
-A special value of a parameter at which an equation has a nonzero solution that it otherwise lacks. In [[Euler Buckling]], the loads at which a pushed column can bend are eigenvalues; the smallest one is the critical load.
+A special value of a parameter at which an equation has a nonzero solution that it otherwise lacks. In [[Euler Buckling]], the loads at which a pushed column can bend are eigenvalues; the smallest one is the critical load. For a matrix, an *eigenvector* is a nonzero vector the matrix only stretches (by the eigenvalue), without turning it; in infinite dimensions such vectors can vanish, which is where the [[Invariant Subspace Problem]] starts.
 
 ### Elastica
 The curve a thin, springy rod takes when it is bent: Latin for a thin elastic strip. Jacob Bernoulli posed the problem in 1691, and Euler classified all nine shapes in 1744, getting the column-buckling load along the way. See [[Euler Buckling]].
@@ -156,6 +156,9 @@ The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about 
 ### Hausdorff dimension
 A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. See [[Kakeya Conjecture]].
 
+### Hilbert space
+A space of vectors, possibly with infinitely many coordinates, where lengths and angles still make sense and limits behave well. The standard example, ℓ², holds the sequences (*a*₁, *a*₂, ...) whose squares add up to a finite total. It is the home of Fourier series and of quantum mechanics. See [[Invariant Subspace Problem]].
+
 ## I
 
 ### Improper integral
@@ -169,6 +172,9 @@ The accumulated total of a changing quantity; the area under a curve. The *defin
 
 ### Intermediate value theorem
 If a continuous function takes two values, it takes every value in between. So a continuous curve that starts below the axis and ends above it must cross it. First proved by Bolzano in 1817; see [[Cauchy and Bolzano]].
+
+### Invariant subspace
+A collection of vectors, closed under adding and scaling, that a linear map never pushes vectors out of. The line through an eigenvector is the simplest example. See [[Invariant Subspace Problem]].
 
 ### Irrational number
 A number that cannot be written as a fraction of whole numbers, such as √2 or π. Proving that a specific limit is irrational can be very hard. See [[Irrationality of Zeta Values]].
@@ -207,6 +213,9 @@ Seeing one idea several ways: as a formula, a table of numbers, a graph, and (so
 
 ### Open educational resource (OER)
 Teaching material, such as a textbook, released under a license that lets anyone use, copy, and adapt it, often a Creative Commons license. "Free to read" is not the same thing: [[Pauls Online Notes|Paul's Online Notes]] is free but copyrighted. See [[Free Calculus Textbooks]].
+
+### Operator
+A linear map between spaces of vectors or functions: the infinite-dimensional cousin of a matrix. Differentiation (*f* ↦ *f*′) and integration (*f* ↦ ∫₀ˣ *f*) are operators. See [[Invariant Subspace Problem]].
 
 ## P
 

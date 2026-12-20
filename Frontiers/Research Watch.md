@@ -1,10 +1,10 @@
 ---
 type: map
 status: draft
-updated: 2026-12-15
-last_checked: 2026-12-15
+updated: 2026-12-20
+last_checked: 2026-12-20
 tags: [research, prizes, analysis, pde]
-sources: [euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
+sources: [github.com/anthropics/formal-math, chinadailyhk.com, euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
 
 # Research Watch
@@ -17,6 +17,8 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 
 | Result | Who | Status | Atlas note |
 |---|---|---|---|
+| Invariant subspace problem on Hilbert space: **no**, some operator on ℓ² leaves no closed subspace alone | Claude (Anthropic); explained by [[Terence Tao]] | Claimed (Dec 2, 2026) with a five-page paper and a Lean proof; Tao's 35-page explanation and three follow-up preprints by other mathematicians within two weeks. Not peer reviewed | [[Invariant Subspace Problem]] |
+| Yang-Mills quantum field in 3D space plus time: the short-distance half of a construction (the Millennium Problem's mass gap untouched) | OpenAI (Oct 26); Ethan Sussman and [[Levent Alpoge\|Levent Alpöge]], with Claude (Nov 9) | Claimed, two independent Lean-checked constructions; *Quanta* (Dec 9) reports experts calling the short-distance step substantial and the long-distance step incomplete | (no note yet) |
 | The Riemann hypothesis | [[Levent Alpoge\|Levent Alpöge]], with Claude | Claimed (Nov 20, 2026). A 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on Nov 21; not yet understood or peer reviewed by humans | [[Riemann Hypothesis]] |
 | Quasi-Riemann hypothesis (all zeta zeros have real part between 1/12 and 11/12) | OpenAI | Claimed (Oct 2026); experts quoted by *Quanta* largely think it is correct; the 1/12 version is not formally verified | [[Riemann Hypothesis]] |
 | At least 67.2% of zeta zeros lie on the critical line (was 41.6%) | Anthropic Claude model | Company research post and Lean formalization (Aug 2026); not peer reviewed | [[Riemann Hypothesis]] |
@@ -45,7 +47,8 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
 - **EMS Prizes** (every 4 years, at the European Congress of Mathematics, for young researchers): the 2024 round (Seville) included analysts [[Cristiana De Filippis]] (elliptic regularity), Maria Colombo (fluid dynamics, optimal transport, kinetic theory), and Jacek Jendrej (soliton resolution for wave maps).
 - **Joseph L. Doob Prize** (AMS, for a single recent research book). **2026:** [[Semyon Dyatlov]] and Maciej Zworski, for *Mathematical Theory of Scattering Resonances* (AMS, 2019), [free as a PDF](https://math.mit.edu/~dyatlov/res/res_final.pdf) on Dyatlov's site.
-- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-12-15.
+- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; winners not yet seen as of 2026-12-20.
+- **Pan Prize** (new in 2026, honoring the Chinese number theorist Pan Chengdong): first awarded to Peter Sarnak (Princeton), whose work on zeta functions and automorphic forms sits where analysis meets number theory, at a ceremony in Jinan on Nov 25, 2026 (Xinhua via *China Daily*).
 - **Abel Prize** (yearly): 2026 went to Gerd Faltings for arithmetic geometry, outside calculus' orbit.
 
 ## Further reading
@@ -54,6 +57,8 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - [Long-Sought Proof Tames Some of Math's Unruliest Equations](https://www.quantamagazine.org/long-sought-proof-tames-some-of-maths-unruliest-equations-20260206/), *Quanta*, Feb 6, 2026 (De Filippis and Mingione); papers: [arXiv 2201.07369](https://arxiv.org/abs/2201.07369), [arXiv 2401.07160](https://arxiv.org/abs/2401.07160)
 
 - [Dafermos and Luk receive 2026 AMS Bôcher Memorial Prize](https://www.math.princeton.edu/news/dafermos-and-luk-receive-2026-ams-bocher-memorial-prize), Princeton Mathematics; paper: [arXiv 1710.01722](https://arxiv.org/abs/1710.01722); background: [Wikipedia: cosmic censorship hypothesis](https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis)
+- [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/), *Quanta*, Dec 11, 2026, and [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/), *Quanta*, Dec 9, 2026
+- [Peter Sarnak receives inaugural Pan Prize](https://www.chinadailyhk.com/article/643270), *China Daily* (Xinhua), Nov 26, 2026
 - [Breakthrough Prize announces 2026 laureates](https://breakthroughprize.org/News/98) (Apr 18, 2026)
 
 ## Where to watch
@@ -66,6 +71,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - [[Open Problems]]: what is still unsolved
 - [[Calculus and AI]]: the other big research story
 - [[Riemann Hypothesis]]: 2026's biggest claim
+- [[Invariant Subspace Problem]]: December's analysis headline
 - [[Terence Tao]]
 - [[Frank Merle]]: 2026 Breakthrough Prize, for blow-ups and solitons
 - [[Frontiers]]
