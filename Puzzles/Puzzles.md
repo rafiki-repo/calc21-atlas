@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 # Puzzles
@@ -16,6 +16,8 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 - [[Gaussian Integral]]: no antiderivative, yet the area under the bell curve is exactly √π
 - [[Gabriels Horn|Gabriel's Horn]]: finite volume, infinite surface, and a 1640s argument about paint
 - [[Block Stacking Problem]]: books leaning off a table edge, the harmonic series, and a 2009 twist
+- [[Ant on a Rubber Rope]]: the rope outruns the ant 100,000 to one, and the ant still arrives
+- [[Snowplow Problem]]: 2 miles, then 1 mile; when did the snow start? (Answer: the golden ratio decides)
 
 ## Tricks of the trade
 
@@ -25,7 +27,8 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 
 - [[MIT Integration Bee]]: speed integration, live on stage, every January, plus bees from Florida to Lisbon
 - [[Putnam Competition]]: six hours, twelve proofs, an AI entrant in 2025, four shorter sessions from Dec 2026, and problems from both years to try
+- [[International Mathematics Competition]]: an international undergraduate contest, two five-hour papers each summer (lately in Bulgaria), with 2026 problems to try
 
 ## Still to map
 
-More classic "trick" integrals, recreational series, and olympiad-style calculus problems.
+More classic "trick" integrals, recreational series, olympiad-style calculus problems, and word problems with a differential equation inside.

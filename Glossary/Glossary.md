@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-20
+updated: 2026-12-21
 sources: unverified-seed
 ---
 
@@ -142,6 +142,9 @@ A derivative of non-whole order, such as a half derivative: do it twice and you 
 ### Geodesic
 The straightest possible path on a curved surface or space, like a great circle on a globe. How geodesics spread apart or bunch together shapes how waves behave on that surface. See [[Research Watch]] (Dyatlov's 2026 Bôcher Prize).
 
+### Golden ratio
+The number φ = (1 + √5)/2 ≈ 1.618, the positive solution of *x*² = *x* + 1. Its reciprocal, about 0.618, is φ − 1. It turns up in unexpected calculus answers, such as the [[Snowplow Problem]] and a 2026 [[International Mathematics Competition]] problem.
+
 ### Gradient
 For a function of several variables, the vector of its partial derivatives. It points in the direction of steepest increase. See [[CalcPlot3D]] to see one.
 
@@ -151,7 +154,7 @@ A way to minimize a function by repeatedly taking a small step in the direction 
 ## H
 
 ### Harmonic series
-The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]] and the infinite surface of [[Gabriels Horn|Gabriel's Horn]].
+The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]], the [[Ant on a Rubber Rope]], and the infinite surface of [[Gabriels Horn|Gabriel's Horn]].
 
 ### Hausdorff dimension
 A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. See [[Kakeya Conjecture]].

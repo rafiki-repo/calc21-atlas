@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-21
+- **Not enough information? Yes there is.** New [[Puzzles]] note: [[Snowplow Problem]]. Snow starts falling one morning; a plow sets out at noon and clears 2 miles in the first hour, 1 in the second. Ralph Agnew's 1942 textbook puzzle has a definite answer, about 11:23 a.m., and the golden ratio decides it. Plus Robert Israel's two-plow sequel, whose model briefly needs a plow at infinite speed.
+- **The ant always wins, eventually.** New note: [[Ant on a Rubber Rope]]. A rope stretching a kilometre a second, an ant crawling a centimetre a second, and the harmonic series, which says the ant arrives. It takes about *e*^100,000 seconds.
+- **Ten problems, two days.** New note: [[International Mathematics Competition]], the summer contest for undergraduates, started in Plovdiv in 1994. In 2026, 448 students were ranked; Ivan Chasovskikh (MIPT) topped it with 92 of 100. Two 2026 problems to try, one with the golden ratio hiding inside.
+- **Bishop's operators get their subspaces.** [[Invariant Subspace Problem]] adds a Nov 30 preprint claiming that every operator in a 1950s family once tipped as counterexamples does have an invariant subspace. Not yet peer reviewed.
+- **Also:** [[Multiplicative Calculus]] cites Bashirov, Kurpınar, and Özyapıcı's 2008 paper and its 2011 complex sequel. The [[Glossary]] adds *golden ratio*. New Trail 22 in [[Rabbit Holes]], "Word problems with a twist," and a seventh stop on Trail 7.
 
 ## 2026-12-20
 - **No, not every operator.** New [[Open Problems]] note: [[Invariant Subspace Problem]]. Every matrix has a direction it leaves alone; in infinite dimensions, analysts have asked since the 1930s whether some subspace always survives. Banach spaces got their "no" in 1987. On Dec 2 Anthropic posted a five-page, Claude-written "no" for Hilbert space, with a Lean proof. Terence Tao called it "surprisingly elementary" and wrote a 35-page explanation; three follow-up preprints by other mathematicians came within a week. Not yet peer reviewed.

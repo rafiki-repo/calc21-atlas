@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Rabbit Holes
@@ -78,6 +78,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Putnam Competition]] — twelve proofs in six hours, cut into four sessions from 2026
 5. [[Borwein Integrals]] — a pattern that holds seven times, then breaks
 6. [[Calculus and AI]] — when the machines entered the Putnam too
+7. [[International Mathematics Competition]] — the summer contest for undergraduates, ten problems over two days
 
 ## Trail 8: Calculus at work
 
@@ -223,6 +224,14 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[David Bressoud]]: what if the order of topics is the problem?
 6. [[Straight Into Calculus]]: or skip precalculus altogether?
 7. [[Calculus or Statistics Debate]]: or skip calculus?
+
+## Trail 22: Word problems with a twist
+
+1. [[Snowplow Problem]]: "not enough information," except there is, and the golden ratio falls out
+2. [[Ant on a Rubber Rope]]: the rope wins every second and still loses the race
+3. [[Block Stacking Problem]]: the same slow-growing series, built out of books
+4. [[Gabriels Horn|Gabriel's Horn]]: a horn you can fill but never paint
+5. [[International Mathematics Competition]]: where puzzles like these become a five-hour exam
 
 ## Trails we want to build
 

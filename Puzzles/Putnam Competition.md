@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-09
+updated: 2026-12-21
 last_checked: 2026-12-09
 tags: [competition, proofs, ai]
 sources: [kskedlaya.org, news.mit.edu, matharena.ai, math.gatech.edu, math.toronto.edu]
@@ -60,6 +60,7 @@ In plain words: squeeze the sine arch between two upside-down parabolas. It is a
 ## Next stop
 
 - [[MIT Integration Bee]]: the faster, flashier cousin
+- [[International Mathematics Competition]]: the international counterpart, held each summer
 - [[Calculus and AI]]: what "AI aced an exam" does and doesn't mean
 - [[Basel Problem]]: a 17th-century Putnam-style puzzle
 - [[Block Stacking Problem]]: another series hiding in a picture

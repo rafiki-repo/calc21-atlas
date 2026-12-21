@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Calc21 Atlas
@@ -104,6 +104,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **In 2014, about 1,500 calculus questions a month on the biggest math Q&A site. In November 2026: 41. Where did they go?** → [[Where Calculus Questions Went]]
 - **Every matrix has a direction it leaves alone. Does every infinite one? A five-page AI-written paper said no in Dec 2026.** → [[Invariant Subspace Problem]]
 - **Can a five-line loop teach you what a limit is? Free notes in Julia and Python bet it can.** → [[Calculus with Code]]
+- **A plow clears 2 miles, then 1. When did the snow start? (You have enough information.)** → [[Snowplow Problem]]
+- **A rope stretches a kilometre a second; an ant crawls a centimetre. Does the ant reach the end?** → [[Ant on a Rubber Rope]]
+- **Where do undergraduates from 50 countries sit two five-hour papers of analysis problems?** → [[International Mathematics Competition]]
 
 ---
 

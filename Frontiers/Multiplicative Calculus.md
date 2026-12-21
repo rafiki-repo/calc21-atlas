@@ -1,8 +1,8 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-11
-last_checked: 2026-12-11
+updated: 2026-12-21
+last_checked: 2026-12-21
 tags: [strange-calculi, multiplicative-calculus, non-newtonian-calculus, product-integral, exponential-growth]
 sources: [en.wikipedia.org (Product integral, Multiplicative calculus), planetmath.org (Non-Newtonian calculus), arXiv 2107.14152]
 ---
@@ -35,6 +35,7 @@ Look at the formula again: *f*\* is just *e* raised to the **logarithmic derivat
 
 - **Vito Volterra** introduced the product integral in **1887** to solve systems of linear differential equations.
 - **Michael Grossman** and **Robert Katz** (1922–2022) worked out a whole family of **non-Newtonian calculi** between 1967 and 1970, including the geometric calculus above and the **bigeometric** calculus, which compares ratios in both input and output (so it is unchanged by rescaling, and is tied to *elasticity* in economics). Their book *Non-Newtonian Calculus* followed in 1972.
+- **Agamirza Bashirov, Emine Mısırlı Kurpınar, and Ali Özyapıcı** set out to make the geometric version better known to analysts, with applications, in "Multiplicative calculus and its applications" (*Journal of Mathematical Analysis and Applications*, 2008; paywalled). Bashirov and Mustafa Riza later extended it to complex numbers ([arXiv 1103.1462](https://arxiv.org/abs/1103.1462), 2011, preprint), and argue that Cauchy's integral formula does not carry over.
 - Since then the idea keeps resurfacing in papers, for example a 2021 arXiv preprint building a multiplicative calculus of variations so that solutions stay positive.
 
 ## Where it shows up

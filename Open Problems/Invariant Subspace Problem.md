@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-20
-last_checked: 2026-12-20
+updated: 2026-12-21
+last_checked: 2026-12-21
 tags: [functional-analysis, operators, hilbert-space, ai, lean]
 sources: [github.com/anthropics/formal-math, quantamagazine.org, terrytao.wordpress.com, arxiv.org, en.wikipedia.org]
 ---
@@ -42,6 +42,7 @@ So by 2026 the Banach-space version was settled both ways, and **Hilbert space**
 - **The Lean check:** the repository proves the negation of the full Hilbert-space statement in Lean 4 with Mathlib, using only Lean's standard axioms; two outside kernel checkers also accepted it. The README warns that no tool checks that the Lean statement matches the paper, so the statement file is kept short for humans to compare.
 - **Tao's verdict, so far:** *Quanta* quotes him calling it "surprisingly elementary." On his blog (Dec 15) he says the five pages are "very densely written without any motivation," took him close to an hour to follow, and that he had not yet checked a few small steps carefully. His arXiv paper (2612.21477) retells the proof as an exploration, wrong turns included.
 - **Within a week, follow-ups:** preprints by other mathematicians extend it to all reflexive *L*ᵖ spaces (Mathur and Gupta, claiming a Lean check of the main theorem), to real Hilbert spaces (Badea, who also says such operators are "abundant"), and to invariant convex sets (Badea, Calderaro, Noor, Viana Reis). All are preprints.
+- **A side road, settled the other way:** in the 1950s Errett Bishop proposed a family of operators on functions on [0, 1) (multiply by *x*, then shift by an irrational amount α, wrapping around) as likely counterexamples. A Nov 30, 2026 preprint by Eva Gallardo-Gutiérrez and Miguel Monsalve López claims every one of them *does* have an invariant subspace, using tools from operator algebras (arXiv 2612.00252; not yet peer reviewed).
 
 ## Why it connects to calculus
 
@@ -60,5 +61,5 @@ Calculus is full of operators: **differentiation** and **integration** are linea
 - [anthropics/formal-math: isp-hilbert-spaces](https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces), GitHub: README, Lean files, and the five-page paper (PDF)
 - [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/), *Quanta*, Dec 11, 2026
 - [A motivated explanation of the negative solution to the invariant subspace problem](https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/), Terence Tao's blog, Dec 15, 2026; paper: [arXiv 2612.21477](https://arxiv.org/abs/2612.21477)
-- Follow-ups: [arXiv 2612.12033](https://arxiv.org/abs/2612.12033) (Mathur, Gupta), [arXiv 2612.11974](https://arxiv.org/abs/2612.11974) (Badea), [arXiv 2612.15738](https://arxiv.org/abs/2612.15738) (Badea et al.)
+- Follow-ups: [arXiv 2612.12033](https://arxiv.org/abs/2612.12033) (Mathur, Gupta), [arXiv 2612.11974](https://arxiv.org/abs/2612.11974) (Badea), [arXiv 2612.15738](https://arxiv.org/abs/2612.15738) (Badea et al.); Bishop operators: [arXiv 2612.00252](https://arxiv.org/abs/2612.00252) (Gallardo-Gutiérrez, Monsalve López)
 - [Invariant subspace problem](https://en.wikipedia.org/wiki/Invariant_subspace_problem), Wikipedia (history; its 2026 section was internally inconsistent when checked)
