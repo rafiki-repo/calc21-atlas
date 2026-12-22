@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Rabbit Holes
@@ -231,7 +231,16 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 2. [[Ant on a Rubber Rope]]: the rope wins every second and still loses the race
 3. [[Block Stacking Problem]]: the same slow-growing series, built out of books
 4. [[Gabriels Horn|Gabriel's Horn]]: a horn you can fill but never paint
-5. [[International Mathematics Competition]]: where puzzles like these become a five-hour exam
+5. [[Pursuit Curves]]: four mice, one square, infinitely many turns, and an answer of exactly 1
+6. [[International Mathematics Competition]]: where puzzles like these become a five-hour exam
+
+## Trail 23: The body, by calculus
+
+1. [[Glossary#Exponential decay|Exponential decay]]: the curve behind the next two stops
+2. [[Pharmacokinetics]]: how a drug fades from the blood, and why doses level off
+3. [[CT Scans]]: how an X-ray fades through tissue, and how integrals become a picture
+4. [[SIR Epidemic Model]]: from one body to a whole population
+5. [[Marginal Value Theorem]]: and how animals, people included, decide when to move on
 
 ## Trails we want to build
 

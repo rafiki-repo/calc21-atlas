@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 # Applications
@@ -20,6 +20,8 @@ Calculus out in the world: physics, engineering, biology, economics, and machine
 
 - [[SIR Epidemic Model]]: three differential equations, a threshold, and herd immunity
 - [[Pharmacokinetics]]: drug levels as exponential decay, and repeated doses as a geometric series
+- [[CT Scans]]: thousands of integrals in, one picture out, by a formula from 1917
+- [[Marginal Value Theorem]]: when a hungry animal should move on, decided by a tangent line
 
 ## Economics and finance
 
@@ -36,5 +38,5 @@ Calculus out in the world: physics, engineering, biology, economics, and machine
 
 ## Still to map
 
-- **Economics:** marginal analysis and optimization
+- **Economics:** marginal analysis and optimization (its cousin in biology is the [[Marginal Value Theorem]])
 - **Engineering:** signals

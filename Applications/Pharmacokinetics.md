@@ -1,7 +1,7 @@
 ---
 type: application
 status: draft
-updated: 2026-12-11
+updated: 2026-12-22
 last_checked: 2026-12-11
 tags: [biology, medicine, exponential-decay, differential-equations, series]
 sources: [med.libretexts.org (Rosow, Standaert, Strichartz, Principles of Pharmacology, from MIT OCW HST.151)]
@@ -38,6 +38,7 @@ Real bodies are not one tank. Many drugs need two or more compartments (blood, t
 ## Next stop
 
 - [[SIR Epidemic Model]]: another small system of rate equations from medicine
+- [[CT Scans]]: exponential decay along an X-ray beam, turned into a picture
 - [[Time Scales Calculus]]: one framework for continuous decay punctuated by doses
 - [[Basel Problem]]: more infinite series that add up to something finite
 - [[Glossary#Exponential decay]]

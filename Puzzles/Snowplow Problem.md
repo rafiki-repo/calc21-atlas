@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 last_checked: 2026-12-21
 tags: [differential-equations, word-problem, golden-ratio, recreational]
 sources: [en.wikipedia.org (Ralph Palmer Agnew), personal.math.ubc.ca (Robert Israel), quantvault.org]
@@ -49,5 +49,6 @@ Robert Israel (UBC) posed a harder version for a differential equations class in
 
 - [[Ant on a Rubber Rope]]: another puzzle where a logarithm decides the ending
 - [[Glossary#Differential equation|Differential equation]]: the tool that cracks it
+- [[Pursuit Curves]]: mice, dogs, and a chase that a differential equation settles
 - [[International Mathematics Competition]]: the golden ratio turns up in a 2026 contest problem too
 - [[Puzzles]]

@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-22
+- **Integrals in, picture out.** New [[Applications]] note: [[CT Scans]]. Each X-ray beam measures one integral; a formula Johann Radon published in 1917 turns thousands of them into a slice of you. The first patient was scanned in 1971. Includes a 2 × 2 puzzle that shows why the scanner has to go round.
+- **When to leave the apple tree.** New note: [[Marginal Value Theorem]]. Eric Charnov's 1976 rule: go when your current rate drops to your overall average. Great tits, dung flies, and starlings roughly comply, and a 2026 paper looks at why people and rats are so erratic about it.
+- **Four mice, one metre.** New [[Puzzles]] note: [[Pursuit Curves]]. Each mouse chases the next around a square, circles the centre infinitely often, and runs exactly one side. Plus a dog, a hare, and a gap that stops shrinking at half.
+- **Euler meets the iron.** [[Euler Buckling]] adds what happened when engineers tested the formula: Hodgkinson's cast-iron pillars (1840), the 1889 tangent-modulus fix, and Shanley's 1940s verdict.
+- **Also:** [[Research Watch]] reports that the 2026 Salem Prize was apparently not awarded. The [[Glossary]] adds *logarithmic spiral* and *Radon transform*. New Trail 23 in [[Rabbit Holes]], "The body, by calculus," and a sixth stop on Trail 22.
 
 ## 2026-12-21
 - **Not enough information? Yes there is.** New [[Puzzles]] note: [[Snowplow Problem]]. Snow starts falling one morning; a plow sets out at noon and clears 2 miles in the first hour, 1 in the second. Ralph Agnew's 1942 textbook puzzle has a definite answer, about 11:23 a.m., and the golden ratio decides it. Plus Robert Israel's two-plow sequel, whose model briefly needs a plow at infinite speed.

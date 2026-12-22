@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Calc21 Atlas
@@ -106,6 +106,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Can a five-line loop teach you what a limit is? Free notes in Julia and Python bet it can.** → [[Calculus with Code]]
 - **A plow clears 2 miles, then 1. When did the snow start? (You have enough information.)** → [[Snowplow Problem]]
 - **A rope stretches a kilometre a second; an ant crawls a centimetre. Does the ant reach the end?** → [[Ant on a Rubber Rope]]
+- **How does a hospital scanner see inside you without a camera? It solves for a function from its integrals.** → [[CT Scans]]
+- **When should you give up on a half-picked apple tree? There is a derivative for that.** → [[Marginal Value Theorem]]
+- **Four mice chase each other round a square. How far does each one run?** → [[Pursuit Curves]]
 - **Where do undergraduates from 50 countries sit two five-hour papers of analysis problems?** → [[International Mathematics Competition]]
 
 ---

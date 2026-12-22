@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 sources: unverified-seed
 ---
 
@@ -198,6 +198,9 @@ The value a function approaches as its input approaches some point. The idea tha
 ### Local linearity
 Zoom in far enough on a differentiable function's graph and it looks like a straight line: its [[#Tangent line|tangent line]]. The derivative is the slope of that line. Some courses, such as the free *Calculus in Context*, introduce the derivative this way. See [[Free Calculus Textbooks]].
 
+### Logarithmic spiral
+A spiral that crosses every line from its centre at the same angle, so it looks the same at every magnification. In polar coordinates, *r* = *ae*^(*bθ*). It is the path of the chasing mice in [[Pursuit Curves]].
+
 ## M
 
 ### Mean value theorem
@@ -243,6 +246,9 @@ Software, such as Lean, that checks proofs step by step against strict logical r
 A version of a formula with an extra number *q* that turns back into the ordinary formula when *q* = 1. The q-analog of *n* is 1 + *q* + ... + *q*ⁿ⁻¹. See [[Quantum Calculus]].
 
 ## R
+
+### Radon transform
+The collection of a function's integrals along every straight line in the plane. Johann Radon showed in 1917 how to recover the function from them, which is what a CT scanner's software does. See [[CT Scans]].
 
 ### Regularity
 How smooth a solution is: whether it is continuous, has derivatives, and how many. *Regularity theory* proves that solutions of certain equations are automatically smoother than first assumed. See [[Cristiana De Filippis]] and [[Glossary#Smooth|smooth]].

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Puzzles
@@ -18,6 +18,7 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 - [[Block Stacking Problem]]: books leaning off a table edge, the harmonic series, and a 2009 twist
 - [[Ant on a Rubber Rope]]: the rope outruns the ant 100,000 to one, and the ant still arrives
 - [[Snowplow Problem]]: 2 miles, then 1 mile; when did the snow start? (Answer: the golden ratio decides)
+- [[Pursuit Curves]]: four mice chase each other round a square, spiral forever, and run exactly one side
 
 ## Tricks of the trade
 
