@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-21
+updated: 2026-12-23
 last_checked: 2026-11-21
 tags: [series, zeta, irrationality, number-theory, lean]
 sources: [github.com, isa-afp.org, functor.network, arxiv.org, epoch.ai]
@@ -60,5 +60,6 @@ Every number here is a **limit**: an infinite [[Glossary#Series|series]] or a su
 - [[Basel Problem]]: the ζ(2) story that started it all
 - [[Riemann Hypothesis]]: the other big 2026 question about ζ, and its claimed proof
 - [[Proof Assistants and Lean]]: how a 29,000-line proof check works
+- [[p-adic Calculus]]: another number system with its own zeta values, many odd ones proved irrational
 - [[Moving Sofa Problem]]: another claimed proof waiting on referees
 - [[Open Problems]]

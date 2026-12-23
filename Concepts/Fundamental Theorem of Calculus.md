@@ -1,7 +1,7 @@
 ---
 type: concept
 status: solid
-updated: 2026-11-16
+updated: 2026-12-23
 last_checked: 2026-11-16
 tags: [core, integrals, derivatives]
 sources: [openstax.org, mathshistory.st-andrews.ac.uk, 3blue1brown.com]
@@ -40,6 +40,7 @@ Isaac Barrow came close with his "differential triangle" but never stated the th
 
 ## Next stop
 
+- [[Planimeter]]: the same edge-tells-you-the-inside idea, one dimension up, as a hand tool
 - [[Newton vs Leibniz]]: the two people who each saw this connection
 - [[Lean Companion to Analysis I]]: see this theorem proved so a computer can check every step
 - [[Feynman Integration Trick]]: another way to play derivatives against integrals

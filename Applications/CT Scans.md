@@ -1,7 +1,7 @@
 ---
 type: application
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 last_checked: 2026-12-22
 tags: [medicine, imaging, integrals, inverse-problems, fourier-analysis]
 sources: [arXiv 2312.02393 (Beckmann lecture notes), whitman.edu (Bolles senior project), en.wikipedia.org (History of computed tomography, Radon transform, Allan MacLeod Cormack)]
@@ -51,6 +51,7 @@ You can't tell: 3, 2 / 1, 4 works, and so does 2, 3 / 2, 3. Two viewing angles a
 
 ## Next stop
 
+- [[Planimeter]]: a hand tool that finds the inside by tracing the edge
 - [[Archimedes Palimpsest]]: slices again, 2,200 years earlier, to find a volume
 - [[Pharmacokinetics]]: the same exponential decay, in time instead of along a beam
 - [[Glossary#Fourier analysis|Fourier analysis]]: the tool behind the filter

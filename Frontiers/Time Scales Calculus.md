@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-12
+updated: 2026-12-23
 last_checked: 2026-12-11
 tags: [strange-calculi, time-scales, difference-equations, differential-equations]
 sources: [ku.de (Hilger), web.mst.edu (Agarwal, Bohner, O'Regan, Peterson 2002 survey PDF), en.wikipedia.org, arXiv 2310.19984]
@@ -58,5 +58,6 @@ The rules shift slightly to cope with gaps. The product rule becomes (*fg*)^Δ =
 - [[Discrete Calculus]]: the integer case on its own
 - [[Quantum Calculus]]: the *qt* case on its own
 - [[Multiplicative Calculus]]: a different twist, where the derivative measures ratios
+- [[Calculus on Fractals]]: when the set is a fractal in the plane
 - [[Pharmacokinetics]]: the dosing problem in ordinary calculus
 - [[Frontiers]]

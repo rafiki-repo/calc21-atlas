@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Calc21 Atlas
@@ -110,6 +110,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **When should you give up on a half-picked apple tree? There is a derivative for that.** → [[Marginal Value Theorem]]
 - **Four mice chase each other round a square. How far does each one run?** → [[Pursuit Curves]]
 - **Where do undergraduates from 50 countries sit two five-hour papers of analysis problems?** → [[International Mathematics Competition]]
+- **When does 1 + 2 + 4 + 8 + ... equal −1? When "small" means "divisible by 2 many times."** → [[p-adic Calculus]]
+- **How does heat spread through a shape that is all holes?** → [[Calculus on Fractals]]
+- **How do you measure a lake's area by tracing its shoreline once? With two rods and a wheel.** → [[Planimeter]]
 
 ---
 

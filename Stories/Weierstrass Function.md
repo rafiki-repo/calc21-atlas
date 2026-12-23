@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-01
+updated: 2026-12-23
 last_checked: 2026-11-30
 tags: [history, rigor, continuity, differentiability, fractals]
 sources: [mathshistory.st-andrews.ac.uk (Weierstrass), quantamagazine.org (Jan 23, 2025), en.wikipedia.org (Weierstrass function), math.cmu.edu (Tice notes)]
@@ -47,6 +47,7 @@ Weierstrass taught at secondary schools until he was about 40, and later recalle
 
 ## Next stop
 
+- [[Calculus on Fractals]]: what calculus does when there is no tangent line
 - [[Cauchy and Bolzano]]: the first definitions of limit and continuity, 50 years earlier
 - [[Cavalieri and Fermat]]: the loose "infinitely thin" methods that rigor had to clean up
 - [[Stochastic Calculus]]: calculus for paths that look like this one

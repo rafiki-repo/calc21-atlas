@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Rabbit Holes
@@ -103,6 +103,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 7. [[Quantum Calculus]]: steps that multiply, and a power rule where 3 becomes 1 + *q* + *q*²
 8. [[Time Scales Calculus]]: all of the above step sizes, gaps included, in one theory
 9. [[Multiplicative Calculus]]: a derivative that divides, where 2ˣ has slope 2
+10. [[p-adic Calculus]]: divisible means small, and a series converges as soon as its terms shrink
+11. [[Calculus on Fractals]]: no slopes left, so start from the second derivative
 
 ## Trail 10: Calculus before calculus
 
@@ -242,8 +244,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[SIR Epidemic Model]]: from one body to a whole population
 5. [[Marginal Value Theorem]]: and how animals, people included, decide when to move on
 
+## Trail 24: The edge knows the inside
+
+1. [[Fundamental Theorem of Calculus]]: two endpoints tell you a whole integral
+2. [[Glossary#Green's theorem|Green's theorem]]: one dimension up, a boundary curve tells you about a region
+3. [[Planimeter]]: that theorem, built from two rods and a wheel
+4. [[CT Scans]]: beams through the outside, a picture of the inside
+5. [[Rough Paths]]: why a jittery path has to carry its own area with it
+
 ## Trails we want to build
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]]; see also Trails 12 and 17)
-- **Strange calculi, part 2:** p-adic calculus, calculus on fractals (time scales and multiplicative calculus joined Trail 9; Malliavin is a section of [[Stochastic Calculus]])
 - **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

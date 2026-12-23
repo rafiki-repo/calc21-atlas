@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Applications
@@ -35,6 +35,7 @@ Calculus out in the world: physics, engineering, biology, economics, and machine
 
 - [[PID Controller]]: past, present, and future error, as integral, value, and derivative; born steering a battleship in 1922
 - [[Euler Buckling]]: when a pushed column suddenly bows, from a 1744 eigenvalue problem
+- [[Planimeter]]: trace a shape's outline and read off its area; Green's theorem as a hand tool
 
 ## Still to map
 

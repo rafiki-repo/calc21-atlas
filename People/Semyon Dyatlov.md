@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-16
+updated: 2026-12-23
 last_checked: 2026-12-16
 tags: [researcher, quantum-chaos, scattering, fourier-analysis, waves]
 sources: [arxiv.org, math.mit.edu, en.wikipedia.org, quantamagazine.org, math.berkeley.edu, ls.berkeley.edu]
@@ -43,6 +43,7 @@ Undergraduate at Novosibirsk State University (2003-08); PhD at UC Berkeley (201
 
 ## Next stop
 
+- [[Calculus on Fractals]]: vibrations on the fractal itself
 - [[Alex Cohen]]: the student who took the fractal uncertainty principle to every dimension
 - [[Strong Cosmic Censorship]]: the other 2026 Bôcher Prize, also about waves near black holes
 - [[Research Watch]]: where these results sit among recent work in analysis

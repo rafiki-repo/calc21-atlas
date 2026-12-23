@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-11
+updated: 2026-12-23
 ---
 
 # Frontiers
@@ -31,5 +31,7 @@ Versions of calculus built for jobs the ordinary kind can't do.
 - [[Quantum Calculus]]: multiply by *q* instead of adding *h*; no limits needed
 - [[Time Scales Calculus]]: one calculus for the whole line, the integers, and anything with gaps in between
 - [[Multiplicative Calculus]]: "by what factor?" instead of "by how much?"; exponentials become the straight lines
+- [[p-adic Calculus]]: call a number small if 5 divides it many times, and 1 + 2 + 4 + 8 + ... can equal −1
+- [[Calculus on Fractals]]: heat and vibration on a shape with no smooth patch, starting from the second derivative
 
-*Still to map:* p-adic calculus, calculus on fractals.
+*Still to map:* smooth infinitesimal analysis (a paragraph in [[Nonstandard Analysis]] for now).

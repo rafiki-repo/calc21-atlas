@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 # People
@@ -28,6 +28,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - Abraham Robinson: made infinitesimals rigorous in the 1960s. See [[Nonstandard Analysis]]
 - F. H. Jackson (1870–1960): Navy chaplain and parish priest who built much of q-calculus. See [[Quantum Calculus]]
 - Terry Lyons (Oxford): created rough path theory in the 1990s; now works on signature methods for data. See [[Rough Paths]]
+- Jun Kigami: defined the Laplacian on the Sierpinski gasket in 1989, a starting point for calculus on fractals. See [[Calculus on Fractals]]
 
 ## Today's voices
 ### Researchers

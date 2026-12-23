@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 sources: unverified-seed
 ---
 
@@ -151,13 +151,16 @@ For a function of several variables, the vector of its partial derivatives. It p
 ### Gradient descent
 A way to minimize a function by repeatedly taking a small step in the direction opposite the [[Glossary#Gradient|gradient]], i.e. downhill. See [[Backpropagation and the Chain Rule]].
 
+### Green's theorem
+The line integral of a [[#Vector field|vector field]] around a closed curve equals the double integral of its curl over the region inside. In short, the edge knows about the interior. The [[Planimeter]] uses it to measure area.
+
 ## H
 
 ### Harmonic series
 The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]], the [[Ant on a Rubber Rope]], and the infinite surface of [[Gabriels Horn|Gabriel's Horn]].
 
 ### Hausdorff dimension
-A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. See [[Kakeya Conjecture]].
+A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. The Sierpinski gasket's is about 1.585. See [[Kakeya Conjecture]] and [[Calculus on Fractals]].
 
 ### Hilbert space
 A space of vectors, possibly with infinitely many coordinates, where lengths and angles still make sense and limits behave well. The standard example, ℓ², holds the sequences (*a*₁, *a*₂, ...) whose squares add up to a finite total. It is the home of Fourier series and of quantum mechanics. See [[Invariant Subspace Problem]].
@@ -192,6 +195,9 @@ A document that mixes text, runnable code, and its output (numbers, graphs) in o
 
 ## L
 
+### Laplacian
+The sum of a function's second derivatives in every direction. It measures how far the value at a point sits from the average of the values around it, and it drives the equations for heat, waves, and electric fields. See [[Calculus on Fractals]], where the "average" version is used as the definition.
+
 ### Limit
 The value a function approaches as its input approaches some point. The idea that makes "instantaneous" meaningful.
 
@@ -224,6 +230,9 @@ Teaching material, such as a textbook, released under a license that lets anyone
 A linear map between spaces of vectors or functions: the infinite-dimensional cousin of a matrix. Differentiation (*f* ↦ *f*′) and integration (*f* ↦ ∫₀ˣ *f*) are operators. See [[Invariant Subspace Problem]].
 
 ## P
+
+### p-adic numbers
+For a prime *p*, the number system you get by calling a number small when it is divisible by a high power of *p*, then filling in the gaps. See [[p-adic Calculus]].
 
 ### Partial derivative
 The derivative of a multivariable function with respect to one variable, holding the others fixed.

@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-23
+- **1 + 2 + 4 + 8 + ... = −1.** New [[Frontiers]] note: [[p-adic Calculus]]. Call a number small when a prime divides it many times, and the convergence test students wish were true becomes a theorem. The price: a function can have derivative zero everywhere and still never repeat a value.
+- **Heat on a shape that is all holes.** New note: [[Calculus on Fractals]]. The Sierpinski gasket has no tangent lines, so Jun Kigami started from the second derivative instead (1989). A two-fifths, two-fifths, one-fifth rule gives exact temperatures by hand, and some vibrations never leave their corner.
+- **Area by tracing.** New [[Applications]] note: [[Planimeter]]. Two rods and a wheel that turn a trip round the edge into the area inside. It is Green's theorem in metal, by an inventor who, according to a 2026 study, did not know Green's theorem.
+- **Foragers plan ahead.** [[Marginal Value Theorem]] adds a 2026 *Cognition* study: people weigh the other options, not just the average rate.
+- **Also:** the [[Glossary]] adds *Green's theorem*, *Laplacian*, and *p-adic numbers*. Trail 9 in [[Rabbit Holes]] gets two stops, and there is a new Trail 24, "The edge knows the inside."
 
 ## 2026-12-22
 - **Integrals in, picture out.** New [[Applications]] note: [[CT Scans]]. Each X-ray beam measures one integral; a formula Johann Radon published in 1917 turns thousands of them into a slice of you. The first patient was scanned in 1971. Includes a 2 × 2 puzzle that shows why the scanner has to go round.
