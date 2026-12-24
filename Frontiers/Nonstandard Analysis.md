@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-13
+updated: 2026-12-24
 last_checked: 2026-11-17
 tags: [strange-calculi, infinitesimals, logic, history]
 sources: [plato.stanford.edu, people.math.wisc.edu]
@@ -23,7 +23,7 @@ The derivative of *x*² becomes nearly literal. Compute ((*x* + *dx*)² − *x*�
 
 ## A cousin
 
-**Smooth infinitesimal analysis** (from F. W. Lawvere's ideas in the 1970s) takes another route. It uses infinitesimals that are not zero but whose square *is* zero, and in it every function is smooth. It relies on a different logic and is mostly of interest to specialists.
+**[[Smooth Infinitesimal Analysis]]** (from F. W. Lawvere's ideas in the 1970s) takes another route: infinitesimals whose *square* is zero, and a world where every function is smooth. The cost is a different logic.
 
 ## Go deeper
 
@@ -35,6 +35,7 @@ The derivative of *x*² becomes nearly literal. Compute ((*x* + *dx*)² − *x*�
 
 - [[Newton vs Leibniz]]: the infinitesimal's original champions
 - [[Cavalieri and Fermat]]: Fermat's "adequality," which some historians read infinitesimally
+- [[Marx and the Derivative]]: Karl Marx on why d*x* is "a chimera" (1881)
 - [[Cauchy and Bolzano]]: the limit-based answer to Berkeley, from the 1810s-20s
 - [[Fundamental Theorem of Calculus]]: what both approaches end up proving
 - [[Proof Assistants and Lean]]: another case of logicians shoring up calculus

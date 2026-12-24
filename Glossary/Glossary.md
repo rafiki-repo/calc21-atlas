@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-23
+updated: 2026-12-24
 sources: unverified-seed
 ---
 
@@ -30,13 +30,16 @@ A way for a computer to get exact derivatives of a program by applying the chain
 ### Benchmark
 In AI, a fixed set of test problems with known answers, used to score and compare models. A model can score well by recognizing familiar problems, so newer benchmarks change the numbers and symbols to test understanding; see [[Calculus and AI]].
 
+### Brachistochrone
+The curve of fastest descent between two points under gravity: an upside-down cycloid. Finding it was Johann Bernoulli's 1696 challenge. See [[Brachistochrone]].
+
 ### Brownian motion
 The random, jittery path of a small particle knocked about by molecules, and the mathematical model of it. The path is continuous but has no slope anywhere. See [[Stochastic Calculus]].
 
 ## C
 
 ### Calculus of variations
-The branch of calculus that looks for the *function* (a curve, a surface, a shape) that makes some total as small or large as possible, such as the shortest path or the lowest-energy shape. Its equations are differential equations. See [[Cristiana De Filippis]].
+The branch of calculus that looks for the *function* (a curve, a surface, a shape) that makes some total as small or large as possible, such as the shortest path or the lowest-energy shape. Its equations are differential equations. It grew out of the [[Brachistochrone]] problem. See [[Cristiana De Filippis]].
 
 ### Cauchy horizon
 In general relativity, a boundary inside some black holes past which Einstein's equations no longer fix a single future from the starting data. Whether real black holes keep one is the question of [[Strong Cosmic Censorship]].
@@ -74,6 +77,9 @@ A single specific case that shows a general claim is false. One is enough. See [
 ### Critical point
 A point where the derivative is zero (or does not exist): a flat spot on the graph, where maxima and minima hide. How far a polynomial's critical points can be from its roots is the [[Sendov Conjecture]].
 
+### Cycloid
+The curve traced by a point on the rim of a wheel rolling along a straight line. Turned upside down, it is the fastest slide between two points, and a bead on it reaches the bottom in the same time wherever it starts. See [[Brachistochrone]].
+
 ## D
 
 ### Derivative
@@ -93,6 +99,9 @@ A wave equation in which waves of different frequencies travel at different spee
 
 ### Divided difference
 The slope of the chord between two points on a graph: (*f*(*b*) − *f*(*a*)) / (*b* − *a*). The derivative is its limit as the points merge, and the [[Glossary#Mean value theorem|mean value theorem]] says some tangent matches it. Bounding it by nearby slopes is the [[Smale Mean Value Problem]].
+
+### Dual number
+A number of the form *a* + *bε*, where *ε* is not zero but *ε*² is. Put *a* + *ε* into a polynomial and the coefficient of *ε* is the derivative at *a*. Used in [[#Automatic differentiation|automatic differentiation]]. See [[Smooth Infinitesimal Analysis]].
 
 ## E
 
@@ -170,8 +179,11 @@ A space of vectors, possibly with infinitely many coordinates, where lengths and
 ### Improper integral
 An integral over an infinite interval, or of a function that blows up somewhere in the range. It is defined as a limit, and the limit may be finite or not: ∫₁^∞ 1/*x*² d*x* = 1, while ∫₁^∞ 1/*x* d*x* is infinite. See [[Gabriels Horn|Gabriel's Horn]] and [[Gaussian Integral]].
 
+### Indeterminate form
+A limit such as 0/0 or ∞/∞ where the pieces alone don't decide the answer: it could be anything. L'Hôpital's rule is one way to settle it. See [[LHopital and Bernoulli]].
+
 ### Infinitesimal
-A quantity smaller than any positive number but not zero. Central to early calculus (see [[Newton vs Leibniz]]); modern treatments mostly replace it with limits, though [[Nonstandard Analysis]] revives it rigorously.
+A quantity smaller than any positive number but not zero. Central to early calculus (see [[Newton vs Leibniz]]); modern treatments mostly replace it with limits, though [[Nonstandard Analysis]] and [[Smooth Infinitesimal Analysis]] revive it rigorously.
 
 ### Integral
 The accumulated total of a changing quantity; the area under a curve. The *definite* integral gives a number; the *indefinite* integral gives a family of antiderivatives.
@@ -197,6 +209,9 @@ A document that mixes text, runnable code, and its output (numbers, graphs) in o
 
 ### Laplacian
 The sum of a function's second derivatives in every direction. It measures how far the value at a point sits from the average of the values around it, and it drives the equations for heat, waves, and electric fields. See [[Calculus on Fractals]], where the "average" version is used as the definition.
+
+### L'Hôpital's rule
+For a 0/0 or ∞/∞ limit, replace the functions by their derivatives: if *f*′/*g*′ has a limit, *f*/*g* has the same one. Johann Bernoulli found it. See [[LHopital and Bernoulli]].
 
 ### Limit
 The value a function approaches as its input approaches some point. The idea that makes "instantaneous" meaningful.

@@ -1,10 +1,10 @@
 ---
 type: application
 status: draft
-updated: 2026-12-23
-last_checked: 2026-12-23
+updated: 2026-12-24
+last_checked: 2026-12-24
 tags: [engineering, surveying, greens-theorem, line-integral, instruments, history]
-sources: [tildesites.bowdoin.edu (Pietraho), rekeninstrumenten.nl (van der Salm 2026), science.uva.nl (museum), en.wikipedia.org (Planimeter)]
+sources: [tildesites.bowdoin.edu (Pietraho), rekeninstrumenten.nl (van der Salm 2026), science.uva.nl (museum), en.wikipedia.org (Planimeter), persweb.wabash.edu (Foote)]
 ---
 
 # Planimeter
@@ -40,6 +40,12 @@ A planimeter's tracing arm is 10 cm long and its wheel is 6 cm around. You trace
 Net turning is 1½ turns, or 9 cm of rolling. Area = 10 × 9 = **90 cm²**. The backward turns are not an error; they are the subtraction.
 </details>
 
+## The version with no wheel
+
+Around 1875 the Danish cavalry officer and mathematician **Holger Prytz** wanted something cheaper. His "hatchet" planimeter is a bent rod: a point at one end, a chisel edge at the other, no moving parts. Trace the shape with the point and the chisel trails behind like a bicycle's back wheel, ending a little to one side of where it began. **Area ≈ rod length × that sideways shift.**
+
+It is only an approximation, and a longer rod does better: on one ellipse, Robert Foote (Wabash College) found an error of 26% with a rod of length 5 and about 5% with length 20. A half-open penknife will do as one.
+
 ## A little history
 
 - **1814:** the German surveyor Johann Martin Hermann devises an area-measuring instrument based on a cone. It is then forgotten. (Some accounts say 1818.) Johannes Oppikofer builds another conical one in 1827.
@@ -52,12 +58,14 @@ Net turning is 1½ turns, or 9 cm of rolling. Area = 10 × 9 = **90 cm²**. The 
 - [The planimeter](https://tildesites.bowdoin.edu/~tpietrah/hugo/math1800/docs/labs/lab_planimeter/), Thomas Pietraho (Bowdoin College). A multivariable calculus lab that derives the instrument from Green's theorem, with exercises. Free.
 - [A Mathematical Explanation of the Polar Planimeter](https://www.rekeninstrumenten.nl/Publicaties/The_Polar_Planimeter_of_Jakob_Amsler_Engelse_Versie_Definitief_June_2026.pdf), Simon van der Salm (2nd ed., June 2026; free PDF). Both proofs, Amsler's and Green's, plus the history. By an independent researcher; self-published.
 - [Planimeter](https://www.science.uva.nl/museum/planimeter.html), University of Amsterdam computer museum. One page, one diagram, the geometric proof.
+- [Prytz Planimeters](https://persweb.wabash.edu/facstaff/footer/Planimeter/Prytz/Prytz.htm), Robert Foote (Wabash College), with a [how-to and error examples](https://persweb.wabash.edu/facstaff/footer/Planimeter/Prytz/PrytzArea.htm) (checked 2026-12-24). His paper, [Geometry of the Prytz Planimeter](https://arxiv.org/abs/math/9808070), is advanced. Free.
 - [Planimeter](https://en.wikipedia.org/wiki/Planimeter), Wikipedia. Types of planimeter and a second derivation.
 
 ## Next stop
 
 - [[CT Scans]]: another machine that finds the inside from the outside
 - [[PID Controller]]: a second integral built into hardware
+- [[Pursuit Curves]]: the family the hatchet's trailing edge belongs to
 - [[Rough Paths]]: where the area swept by a path becomes part of the theory
 - [[Fundamental Theorem of Calculus]]: the one-dimensional version of the trick
 - [[Applications]]

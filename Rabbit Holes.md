@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Rabbit Holes
@@ -97,14 +97,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Fundamental Theorem of Calculus]]: the ordinary rules, before we bend them
 2. [[Fractional Calculus]]: a half derivative, and a 1695 letter calling it a paradox
 3. [[Nonstandard Analysis]]: the infinitesimals Berkeley mocked, made rigorous
-4. [[Stochastic Calculus]]: calculus on a path with no slope anywhere
-5. [[Rough Paths]]: random-path calculus rebuilt, by tracking the area a path sweeps
-6. [[Discrete Calculus]]: no infinitely small steps at all, just steps of 1
-7. [[Quantum Calculus]]: steps that multiply, and a power rule where 3 becomes 1 + *q* + *q*²
-8. [[Time Scales Calculus]]: all of the above step sizes, gaps included, in one theory
-9. [[Multiplicative Calculus]]: a derivative that divides, where 2ˣ has slope 2
-10. [[p-adic Calculus]]: divisible means small, and a series converges as soon as its terms shrink
-11. [[Calculus on Fractals]]: no slopes left, so start from the second derivative
+4. [[Smooth Infinitesimal Analysis]]: a second kind of infinitesimal, whose square is zero
+5. [[Stochastic Calculus]]: calculus on a path with no slope anywhere
+6. [[Rough Paths]]: random-path calculus rebuilt, by tracking the area a path sweeps
+7. [[Discrete Calculus]]: no infinitely small steps at all, just steps of 1
+8. [[Quantum Calculus]]: steps that multiply, and a power rule where 3 becomes 1 + *q* + *q*²
+9. [[Time Scales Calculus]]: all of the above step sizes, gaps included, in one theory
+10. [[Multiplicative Calculus]]: a derivative that divides, where 2ˣ has slope 2
+11. [[p-adic Calculus]]: divisible means small, and a series converges as soon as its terms shrink
+12. [[Calculus on Fractals]]: no slopes left, so start from the second derivative
 
 ## Trail 10: Calculus before calculus
 
@@ -251,6 +252,23 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Planimeter]]: that theorem, built from two rods and a wheel
 4. [[CT Scans]]: beams through the outside, a picture of the inside
 5. [[Rough Paths]]: why a jittery path has to carry its own area with it
+
+## Trail 25: Named after the wrong person?
+
+1. [[LHopital and Bernoulli|L'Hôpital and Bernoulli]]: a rule named after the man who paid for it
+2. [[Maria Gaetana Agnesi]]: a curve that wasn't hers, under a name that was a mistranslation
+3. [[Feynman Integration Trick]]: Feynman made it famous, Leibniz had it first
+4. [[Kerala School]]: a π series long credited to Leibniz, known in India centuries before
+5. [[Newton vs Leibniz]]: the fight over the whole subject
+
+## Trail 26: The infinitely small, on trial
+
+1. [[Cavalieri and Fermat]]: nudge by *e*, then throw *e* away (1630s)
+2. [[Berkeley and The Analyst]]: the prosecution, 1734
+3. [[Cauchy and Bolzano]]: limits, and no more need for the accused
+4. [[Marx and the Derivative]]: Karl Marx calls it "a chimera," 1881
+5. [[Nonstandard Analysis]]: acquitted by a logician in the 1960s
+6. [[Smooth Infinitesimal Analysis]]: and again in the 1970s, under different laws
 
 ## Trails we want to build
 

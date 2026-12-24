@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Calc21 Atlas
@@ -113,6 +113,10 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **When does 1 + 2 + 4 + 8 + ... equal −1? When "small" means "divisible by 2 many times."** → [[p-adic Calculus]]
 - **How does heat spread through a shape that is all holes?** → [[Calculus on Fractals]]
 - **How do you measure a lake's area by tracing its shoreline once? With two rods and a wheel.** → [[Planimeter]]
+- **Who really found l'Hôpital's rule? The man he paid 300 pounds a year to keep quiet.** → [[LHopital and Bernoulli|L'Hôpital and Bernoulli]]
+- **What is the fastest slide from A to B? (Sometimes it dips below B.)** → [[Brachistochrone]]
+- **Why did Friedrich Engels dream about differentiating shirt-buttons?** → [[Marx and the Derivative]]
+- **Can a number be too small to be nonzero, yet not provably zero? Give up one law of logic and calculus gets very short.** → [[Smooth Infinitesimal Analysis]]
 
 ---
 

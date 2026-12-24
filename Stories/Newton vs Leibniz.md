@@ -1,10 +1,10 @@
 ---
 type: story
 status: solid
-updated: 2026-11-30
+updated: 2026-12-24
 last_checked: 2026-11-16
 tags: [history, priority-dispute]
-sources: [mathshistory.st-andrews.ac.uk]
+sources: [mathshistory.st-andrews.ac.uk, "Knobloch 2012 (Documenta Mathematica)"]
 ---
 
 # Newton vs Leibniz
@@ -16,6 +16,7 @@ sources: [mathshistory.st-andrews.ac.uk]
 - **1665-66:** With Cambridge closed by the plague, **Isaac Newton** works out his "method of fluxions" at home. He circulates little and publishes less. His main treatise, written in 1671, appears only in 1736.
 - **1675:** **Gottfried Wilhelm Leibniz** has settled on the ∫ notation, still used today.
 - **1684 and 1686:** Leibniz **publishes first**, on differential and then integral calculus, in *Acta Eruditorum*. The 1684 paper had no proofs. Jacob Bernoulli called it "an enigma rather than an explanation."
+- **1696-99:** The first shots. After the [[Brachistochrone]] contest, Leibniz implies that only users of his calculus could have solved it. Newton's follower **Nicolas Fatio de Duillier** replies in 1699, calling Leibniz the second inventor (Knobloch, 2012).
 - **1711:** John Keill, writing in the Royal Society's *Transactions*, accuses Leibniz of plagiarism. Leibniz asks the Society to correct the record.
 - **1712-13:** The Society, whose president since 1703 was Newton, appoints a committee. It does not ask Leibniz for his account. Its report, published as the *Commercium Epistolicum*, finds for Newton. According to the MacTutor history archive, **Newton wrote it himself**, and then anonymously reviewed it.
 
@@ -40,6 +41,7 @@ Both built on earlier work (Barrow, [[Cavalieri and Fermat|Fermat, Cavalieri]], 
 
 ## Next stop
 
+- [[LHopital and Bernoulli]]: a quieter credit story, settled by a contract
 - [[Berkeley and The Analyst]]: the 1734 attack on both men's infinitesimals
 - [[Fundamental Theorem of Calculus]]: the connection both of them used
 - [[Feynman Integration Trick]]: a Leibniz technique that Feynman made famous

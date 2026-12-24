@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-07
+updated: 2026-12-24
 last_checked: 2026-11-17
 tags: [strange-calculi, fractional-calculus, derivatives]
 sources: [mathpages.com, chalkdustmagazine.com, blog.wolfram.com]
@@ -9,7 +9,7 @@ sources: [mathpages.com, chalkdustmagazine.com, blog.wolfram.com]
 
 # Fractional Calculus
 
-**Hook:** You can take a first derivative and a second derivative. In 1695 L'Hôpital asked Leibniz about a *half* derivative. The answer turned out to be yes, with some fine print.
+**Hook:** You can take a first derivative and a second derivative. In 1695 [[LHopital and Bernoulli|L'Hôpital]] asked Leibniz about a *half* derivative. The answer turned out to be yes, with some fine print.
 
 ## The idea
 

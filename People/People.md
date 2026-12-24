@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # People
@@ -17,6 +17,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 
 ## Founders
 - Isaac Newton and Gottfried Leibniz: see [[Newton vs Leibniz]]
+- Johann Bernoulli (1667-1748) and Guillaume de l'Hôpital (1661-1704): the teacher who found the rule and the marquis who bought it. See [[LHopital and Bernoulli|L'Hôpital and Bernoulli]] and [[Brachistochrone]]
 - George Berkeley (1685-1753): the bishop who attacked the founders' logic in 1734; Thomas Bayes and Colin Maclaurin answered. See [[Berkeley and The Analyst]]
 - Maria Gaetana Agnesi (1718-1799): wrote *Instituzioni analitiche* (1748-49), an Italian-language calculus textbook praised by the Paris Academy. See [[Maria Gaetana Agnesi]]
 - Émilie du Châtelet (1706-1749): her French *Principia* (finished 1749, published 1756-59) is still the standard one; its commentary recast Newton in Leibniz's calculus. See [[Emilie du Chatelet]]

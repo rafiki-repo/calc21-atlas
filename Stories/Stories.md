@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-13
+updated: 2026-12-24
 ---
 
 # Stories
@@ -16,6 +16,8 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 
 ## The founders and after
 - [[Newton vs Leibniz]] — the priority dispute, and the committee report Newton wrote himself
+- [[LHopital and Bernoulli|L'Hôpital and Bernoulli]] — the 1694 contract that sold the most famous rule in first-year calculus
+- [[Brachistochrone]] — the 1696 dare: find the fastest slide. Newton reportedly answered overnight
 - [[Berkeley and The Analyst]] — a bishop's 1734 charge that calculus gets right answers from two cancelling mistakes, and the replies from Bayes and Robins
 - [[Maria Gaetana Agnesi]] — the 1748 Italian textbook that gathered the new calculus into one course, and the "witch" that was a mistranslation
 - [[Emilie du Chatelet]] — the standard French *Principia* (finished 1749), whose commentary redid Newton's geometry in Leibniz's calculus
@@ -25,6 +27,7 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 ## The rigor revolution
 - [[Cauchy and Bolzano]] — the first real definitions of limit and continuity (1817-1821), one widely read and one ignored
 - [[Weierstrass Function]] — continuous everywhere, a slope nowhere: the 1872 "monster" that broke an old belief
+- [[Marx and the Derivative]] — Karl Marx's 1881 attempt to define a slope without the infinitely small, and Engels' dream about it
 - [[Space-Filling Curves]] — Peano's 1890 line that covers a whole square, and its later life routing delivery vans
 
 *(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters"; other 18th-century expositors.)*

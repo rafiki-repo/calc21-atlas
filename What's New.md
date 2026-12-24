@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-24
+- **The rule that was bought.** New [[Stories]] note: [[LHopital and Bernoulli|L'Hôpital and Bernoulli]]. In 1694 a marquis put a young Johann Bernoulli on a 300-pound retainer for his discoveries, told nobody else, and printed the rule for 0/0 in the first differential calculus textbook. The proof surfaced in Basel in 1921. Try the test case that stumped him.
+- **The fastest slide.** New [[Puzzles]] note: [[Brachistochrone]]. Bernoulli's 1696 dare, solved by treating a sliding bead as a ray of light. The winning curve sometimes dips below the finish line. [[Newton vs Leibniz]] adds how the contest helped start the calculus war.
+- **"Buttons to differentiate."** New note: [[Marx and the Derivative]]. Karl Marx's 1881 attempt to define a slope without the infinitely small, Engels' delighted reply, and a 2026 paper on where the two disagreed.
+- **Square it and it's gone.** New [[Frontiers]] note: [[Smooth Infinitesimal Analysis]]. Steps whose square is exactly zero give the product rule in one line; the price is a law of logic.
+- **Also:** [[Planimeter]] adds a version with no wheel at all. The [[Glossary]] adds *brachistochrone*, *cycloid*, *dual number*, *indeterminate form*, and *L'Hôpital's rule*. Two new trails in [[Rabbit Holes]]: "Named after the wrong person?" and "The infinitely small, on trial."
 
 ## 2026-12-23
 - **1 + 2 + 4 + 8 + ... = −1.** New [[Frontiers]] note: [[p-adic Calculus]]. Call a number small when a prime divides it many times, and the convergence test students wish were true becomes a theorem. The price: a function can have derivative zero everywhere and still never repeat a value.
