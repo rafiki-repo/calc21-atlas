@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-03
+updated: 2026-12-25
 last_checked: 2026-12-01
 tags: [history, rigor, limits, continuity]
 sources: [mathshistory.st-andrews.ac.uk (Bolzano, Cauchy), en.wikipedia.org (Cours d'Analyse, intermediate value theorem, epsilon-delta definition, uniform convergence, Philipp Ludwig von Seidel), scholarship.claremont.edu (Grabiner 1983)]
@@ -43,6 +43,7 @@ MacTutor notes a priority debate: Hans Freudenthal argued Cauchy formed his defi
 
 ## Next stop
 
+- [[Riemann and the Integral]]: Cauchy's integral, opened up to functions that jump
 - [[Weierstrass Function]]: the next act, in which intuition about curves fails outright
 - [[Cavalieri and Fermat]]: the loose "infinitely thin" methods this cleaned up
 - [[Proof in the Age of AI]]: the 2026 argument over what counts as a proof

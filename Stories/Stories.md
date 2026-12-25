@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Stories
@@ -26,8 +26,12 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 
 ## The rigor revolution
 - [[Cauchy and Bolzano]] — the first real definitions of limit and continuity (1817-1821), one widely read and one ignored
+- [[Riemann and the Integral]] — the 1854 definition in today's textbooks, and a function that jumps everywhere but still has an area
 - [[Weierstrass Function]] — continuous everywhere, a slope nowhere: the 1872 "monster" that broke an old belief
 - [[Marx and the Derivative]] — Karl Marx's 1881 attempt to define a slope without the infinitely small, and Engels' dream about it
 - [[Space-Filling Curves]] — Peano's 1890 line that covers a whole square, and its later life routing delivery vans
 
-*(Future: Ibn al-Haytham's paraboloid; Riemann's integral; more 19th-century "monsters"; other 18th-century expositors.)*
+## Calculus in culture
+- [[Tolstoy and the Calculus of History]] — *War and Peace* pauses to ask historians to integrate
+
+*(Future: Ibn al-Haytham's paraboloid; more 19th-century "monsters"; other 18th-century expositors.)*

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Rabbit Holes
@@ -22,11 +22,12 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 1. [[Basel Problem]] — adding up 1/n² and landing on π²/6
 2. [[Irrationality of Zeta Values]] — swap squares for fifth powers, and a 2026 preprint finally says "not a fraction"
-3. [[Sophomores Dream|Sophomore's Dream]] — an integral equals 1 + 1/2² + 1/3³ + ..., and the joke name says it shouldn't
-4. [[Block Stacking Problem]] — the harmonic series diverges, so a pile of books can lean out forever
-5. [[Gabriels Horn|Gabriel's Horn]] — 1/x² converges, 1/x doesn't, and a horn ends up with finite volume and infinite skin
-6. [[Glossary]] — "series" and "convergence" in plain words
-7. [[Puzzles]] — more mathematical mischief of this kind
+3. [[Is Pi Plus e a Fraction|Is π + e a Fraction?]] — a sum of just two terms, and it was still too hard until (maybe) December 2026
+4. [[Sophomores Dream|Sophomore's Dream]] — an integral equals 1 + 1/2² + 1/3³ + ..., and the joke name says it shouldn't
+5. [[Block Stacking Problem]] — the harmonic series diverges, so a pile of books can lean out forever
+6. [[Gabriels Horn|Gabriel's Horn]] — 1/x² converges, 1/x doesn't, and a horn ends up with finite volume and infinite skin
+7. [[Glossary]] — "series" and "convergence" in plain words
+8. [[Puzzles]] — more mathematical mischief of this kind
 
 ## Trail 3: The edge of what's known
 
@@ -174,11 +175,12 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Berkeley and The Analyst]]: a bishop mocks the founders' "ghosts of departed quantities" (1734)
 2. [[Nonstandard Analysis]]: one eventual answer, infinitesimals made rigorous in the 1960s
 3. [[Cauchy and Bolzano]]: the first real definitions of limit and continuity, and a famous slip
-4. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
-5. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
-6. [[Proof in the Age of AI]]: 2026's version of the old argument
-7. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
-8. [[Invariant Subspace Problem]]: an AI proof so terse that Tao wrote 35 pages on how a person might have found it
+4. [[Riemann and the Integral]]: when does a function have an area? An 1854 test, and an undrawable function that passes it
+5. [[Weierstrass Function]]: the 1872 curve that showed intuition cannot be trusted
+6. [[Proof Assistants and Lean]]: rigor taken to its limit, every step checked by software
+7. [[Proof in the Age of AI]]: 2026's version of the old argument
+8. [[Sendov Conjecture]]: an AI proof that a person read, checked, and cut to a sixth of its length
+9. [[Invariant Subspace Problem]]: an AI proof so terse that Tao wrote 35 pages on how a person might have found it
 
 ## Trail 17: Is the solution smooth?
 
@@ -270,7 +272,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Nonstandard Analysis]]: acquitted by a logician in the 1960s
 6. [[Smooth Infinitesimal Analysis]]: and again in the 1970s, under different laws
 
+## Trail 27: Calculus, as told by outsiders
+
+1. [[Berkeley and The Analyst]]: a bishop, who found the logic faulty
+2. [[Tolstoy and the Calculus of History]]: a novelist, who wanted to integrate humanity
+3. [[Marx and the Derivative]]: a revolutionary, who wanted the infinitely small abolished
+4. [[Calculus Made Easy]]: a physicist, who wanted the fuss abolished
+5. [[Ben Orlin]]: a cartoonist, with 28 stories
+
 ## Trails we want to build
 
 - **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]]; see also Trails 12 and 17)
-- **The rigor revolution, part 2:** Riemann's integral, Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)
+- **The rigor revolution, part 2:** [[Riemann and the Integral]], Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

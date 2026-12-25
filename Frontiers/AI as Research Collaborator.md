@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-20
+updated: 2026-12-25
 last_checked: 2026-12-20
 tags: [ai, research, analysis, pde]
 sources: [arxiv.org, deepmind.google, tech-insider.org, simons.berkeley.edu, 1stproof.org]
@@ -44,7 +44,7 @@ Alpöge and Buckmaster claimed AI-assisted, Lean-formalized blow-up for Navier-S
 [[Levent Alpoge|Alpöge]] posted a claimed proof of the [[Riemann Hypothesis]], made "working with Claude," as about 17 million lines of Lean. The Lean FRO and Mathlib Initiative certified the Lean proof a day later. It followed two AI-linked steps on the same problem: an Anthropic model's 67.2% bound for zeros on the critical line (Aug) and OpenAI's quasi-Riemann hypothesis (Oct). **Status: formally verified, not yet understood or peer reviewed by humans.**
 
 **7. An operator question from the 1930s, in five pages (Dec 2026)**
-Anthropic posted a counterexample to the [[Invariant Subspace Problem]] on Hilbert space, the last natural open case of a question analysts had chased since the 1930s, with a Lean proof. Its paper says an internal Claude model produced the proof on Nov 14, borrowing an idea from OpenAI's October release. [[Terence Tao]] called it "surprisingly elementary" and wrote a 35-page "motivated explanation"; follow-up preprints by other mathematicians appeared within a week. The same fortnight brought a flood of large Lean-backed claims outside analysis, several made with AI (abc conjecture, smooth 4D Poincaré, resolution of singularities) and an argument over Lean code released with deliberately scrambled names (*Quanta*, Dec 11 and 17). **Status: Lean-checked, not yet peer reviewed.**
+Anthropic posted a counterexample to the [[Invariant Subspace Problem]] on Hilbert space, the last natural open case of a question analysts had chased since the 1930s, with a Lean proof. Its paper says an internal Claude model produced the proof on Nov 14, borrowing an idea from OpenAI's October release. [[Terence Tao]] called it "surprisingly elementary" and wrote a 35-page "motivated explanation"; follow-up preprints by other mathematicians appeared within a week. The same fortnight brought a flood of large Lean-backed claims outside analysis, several made with AI (abc conjecture, smooth 4D Poincaré, resolution of singularities) and an argument over Lean code released with deliberately scrambled names (*Quanta*, Dec 11 and 17; see [[Proof in the Age of AI]]). One of them would settle whether [[Is Pi Plus e a Fraction|π + e is a fraction]]. **Status: Lean-checked, not yet peer reviewed.**
 
 ## A controlled test: First Proof (Jun-Oct 2026)
 

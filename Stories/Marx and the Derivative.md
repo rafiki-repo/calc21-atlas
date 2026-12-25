@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 last_checked: 2026-12-24
 tags: [history, foundations, infinitesimals, 19th-century, philosophy]
 sources: ["arXiv 2606.01739 (Katz, Kuhlemann, Kutateladze, HOPOS 2026)", marxists.org (Mathematical Manuscripts; Engels letter 1881), en.wikipedia.org (Mathematical manuscripts of Karl Marx)]
@@ -48,5 +48,6 @@ Engels replied in August 1881 that the thing was "as clear as daylight," adding:
 - [[Berkeley and The Analyst]]: the original complaint about the vanishing step
 - [[Nonstandard Analysis]]: infinitely small numbers, no longer a chimera
 - [[Smooth Infinitesimal Analysis]]: a second comeback, with steps whose square is zero
+- [[Tolstoy and the Calculus of History]]: the integral, as used by a novelist
 - [[Cauchy and Bolzano]]: the answer that stuck
 - [[Stories]]

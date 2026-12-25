@@ -1,8 +1,8 @@
 ---
 type: map
 status: draft
-updated: 2026-12-22
-last_checked: 2026-12-22
+updated: 2026-12-25
+last_checked: 2026-12-25
 tags: [research, prizes, analysis, pde]
 sources: [github.com/anthropics/formal-math, chinadailyhk.com, euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
@@ -17,9 +17,10 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 
 | Result | Who | Status | Atlas note |
 |---|---|---|---|
+| Schanuel's conjecture (so π + *e* and π*e* are transcendental) | OpenAI | Claimed (Dec 12, 2026); Lean statements independently checked by Andrew Sutherland (MIT). Not peer reviewed | [[Is Pi Plus e a Fraction\|Is π + e a Fraction?]] |
 | Invariant subspace problem on Hilbert space: **no**, some operator on ℓ² leaves no closed subspace alone | Claude (Anthropic); explained by [[Terence Tao]] | Claimed (Dec 2, 2026) with a five-page paper and a Lean proof; Tao's 35-page explanation and three follow-up preprints by other mathematicians within two weeks. Not peer reviewed | [[Invariant Subspace Problem]] |
 | Yang-Mills quantum field in 3D space plus time: the short-distance half of a construction (the Millennium Problem's mass gap untouched) | OpenAI (Oct 26); Ethan Sussman and [[Levent Alpoge\|Levent Alpöge]], with Claude (Nov 9) | Claimed, two independent Lean-checked constructions; *Quanta* (Dec 9) reports experts calling the short-distance step substantial and the long-distance step incomplete | (no note yet) |
-| The Riemann hypothesis | [[Levent Alpoge\|Levent Alpöge]], with Claude | Claimed (Nov 20, 2026). A 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on Nov 21; not yet understood or peer reviewed by humans | [[Riemann Hypothesis]] |
+| The Riemann hypothesis | [[Levent Alpoge\|Levent Alpöge]], with Claude | Claimed (Nov 20, 2026). A 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on Nov 21, since cut to about 300,000 lines by an Anthropic colleague; Clay (Dec 23) is waiting for "rigorous human understanding"; not yet understood or peer reviewed by humans | [[Riemann Hypothesis]] |
 | Quasi-Riemann hypothesis (all zeta zeros have real part between 1/12 and 11/12) | OpenAI | Claimed (Oct 2026); experts quoted by *Quanta* largely think it is correct; the 1/12 version is not formally verified | [[Riemann Hypothesis]] |
 | At least 67.2% of zeta zeros lie on the critical line (was 41.6%) | Anthropic Claude model | Company research post and Lean formalization (Aug 2026); not peer reviewed | [[Riemann Hypothesis]] |
 | Local smoothing conjecture in every dimension (would imply Kakeya and restriction in every dimension) | OpenAI | Claimed (Oct 26, 2026), Lean-checked in an "ε-loss" form; no named outside review; not peer reviewed | [[Local Smoothing Conjecture]] |

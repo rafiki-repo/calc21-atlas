@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Calc21 Atlas
@@ -117,6 +117,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **What is the fastest slide from A to B? (Sometimes it dips below B.)** → [[Brachistochrone]]
 - **Why did Friedrich Engels dream about differentiating shirt-buttons?** → [[Marx and the Derivative]]
 - **Can a number be too small to be nonzero, yet not provably zero? Give up one law of logic and calculus gets very short.** → [[Smooth Infinitesimal Analysis]]
+- **Why does *War and Peace* stop to explain the integral?** → [[Tolstoy and the Calculus of History]]
+- **Can a function that jumps in every interval, however small, still have an area?** → [[Riemann and the Integral]]
+- **π and *e* are irrational. Is their sum? An AI-written proof from December 2026, not yet peer reviewed, says yes.** → [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]
 
 ---
 

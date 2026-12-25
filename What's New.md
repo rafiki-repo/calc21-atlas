@@ -1,12 +1,20 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-25
+- **Napoleon is not the integral.** New [[Stories]] note: [[Tolstoy and the Calculus of History]]. *War and Peace* breaks off to solve Achilles and the tortoise, then tells historians to integrate "the differential of history." With the chess-playing mathematician who probably gave Tolstoy the idea.
+- **Jumps everywhere, area anyway.** New note: [[Riemann and the Integral]]. The 1854 side project that became the textbook definition, and the undrawable function that passes its test. 2026 was Riemann's 200th birthday.
+- **5.85987...** New [[Open Problems]] note: [[Is Pi Plus e a Fraction|Is π + e a Fraction?]] OpenAI's Dec 12 claim to have proved Schanuel's conjecture would settle it (no). Lean-checked, not peer reviewed. Includes a two-line puzzle you can do with a quadratic.
+- **A proof nobody can read.** [[Proof in the Age of AI]] covers December's dispute: 14.5 million lines of Lean with scrambled names, an open letter, and an apology. [[Levent Alpoge]] updated.
+- **Riemann, a month on.** [[Riemann Hypothesis]] adds Clay's Dec 23 statement, a rewrite 98% shorter, and a volunteer audit. [[Irrationality of Zeta Values]] adds OpenAI's claim to every odd zeta value at once.
+- **Also:** [[Nonstandard Analysis]] adds a 2026 history of infinitesimals. The [[Glossary]] adds *transcendental number*. New Trail 27 in [[Rabbit Holes]], "Calculus, as told by outsiders," and stops on Trails 2 and 16.
 
 ## 2026-12-24
 - **The rule that was bought.** New [[Stories]] note: [[LHopital and Bernoulli|L'Hôpital and Bernoulli]]. In 1694 a marquis put a young Johann Bernoulli on a 300-pound retainer for his discoveries, told nobody else, and printed the rule for 0/0 in the first differential calculus textbook. The proof surfaced in Basel in 1921. Try the test case that stumped him.

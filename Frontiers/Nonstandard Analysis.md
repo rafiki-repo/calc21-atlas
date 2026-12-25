@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 last_checked: 2026-11-17
 tags: [strange-calculi, infinitesimals, logic, history]
 sources: [plato.stanford.edu, people.math.wisc.edu]
@@ -30,6 +30,8 @@ The derivative of *x*² becomes nearly literal. Compute ((*x* + *dx*)² − *x*�
 - [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html), H. Jerome Keisler. A full first-year textbook built on Robinson's infinitesimals (1976; 3rd edition Dover 2012). The online edition is free under CC BY-NC-SA, and the page notes a June 2026 revision.
 - *Calculus Set Free: Infinitesimals to the Rescue* (2021) and *Multivariable Calculus Set Free: Infinitesimals Ride Again* (2026), C. Bryan Dawson (Union University), Oxford University Press. Infinitesimal-first textbooks for Calculus 1-3, per a [Union University news item](https://www.uu.edu/?p=11158) (Sep 3, 2026), which reports the author's own view that students found it easier; no independent study cited. Commercial.
 - [Continuity and Infinitesimals](https://plato.stanford.edu/entries/continuity/), *Stanford Encyclopedia of Philosophy* (revised 2022). The long history, from Zeno through Berkeley to Robinson and Lawvere. Free, and a long read.
+
+- ["A philosophical history of infinitesimals"](https://arxiv.org/abs/2605.13102), Kanovei, Katz, Kudryk, and Kuhlemann, *Revista Latinoamericana de Filosofía* 52 (2026). Argues that Leibniz's infinitesimals can be made rigorous in more than one way, including without the axiom of choice (abstract read, 2026-12-25). Free arXiv copy; demanding.
 
 ## Next stop
 

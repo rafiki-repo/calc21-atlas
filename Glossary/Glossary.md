@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-24
+updated: 2026-12-25
 sources: unverified-seed
 ---
 
@@ -186,7 +186,7 @@ A limit such as 0/0 or ∞/∞ where the pieces alone don't decide the answer: i
 A quantity smaller than any positive number but not zero. Central to early calculus (see [[Newton vs Leibniz]]); modern treatments mostly replace it with limits, though [[Nonstandard Analysis]] and [[Smooth Infinitesimal Analysis]] revive it rigorously.
 
 ### Integral
-The accumulated total of a changing quantity; the area under a curve. The *definite* integral gives a number; the *indefinite* integral gives a family of antiderivatives.
+The accumulated total of a changing quantity; the area under a curve. Which functions have one? See [[Riemann and the Integral]]. The *definite* integral gives a number; the *indefinite* integral gives a family of antiderivatives.
 
 ### Intermediate value theorem
 If a continuous function takes two values, it takes every value in between. So a continuous curve that starts below the axis and ends above it must cross it. First proved by Bolzano in 1817; see [[Cauchy and Bolzano]].
@@ -278,7 +278,7 @@ The collection of a function's integrals along every straight line in the plane.
 How smooth a solution is: whether it is continuous, has derivatives, and how many. *Regularity theory* proves that solutions of certain equations are automatically smoother than first assumed. See [[Cristiana De Filippis]] and [[Glossary#Smooth|smooth]].
 
 ### Riemann sum
-An approximation of an integral made by chopping an interval into thin strips and adding up their areas. As the strips get thinner, the sum approaches the integral. Competition problems sometimes hide one inside a limit; see [[MIT Integration Bee]].
+An approximation of an integral made by chopping an interval into thin strips and adding up their areas. As the strips get thinner, the sum approaches the integral. Riemann used this to *define* the integral in 1854; see [[Riemann and the Integral]]. Competition problems sometimes hide one inside a limit; see [[MIT Integration Bee]].
 
 ### Riemann zeta function
 ζ(*s*) = 1 + 1/2^*s* + 1/3^*s* + ..., extended by Riemann (1859) to complex numbers *s*. ζ(2) = π²/6 is the [[Basel Problem]]. Where ζ equals zero is the [[Riemann Hypothesis]].
@@ -319,6 +319,9 @@ The straight line that best matches a curve at one point; its slope is the deriv
 
 ### Time scale
 Any closed set of real numbers used as the "times" a function is defined on: the whole line, the integers, or a mix with gaps. Calculus on a time scale covers derivatives and differences in one theory. See [[Time Scales Calculus]].
+
+### Transcendental number
+A number that solves no polynomial equation with whole-number coefficients. That is stronger than irrational: √2 is irrational but solves *x*² = 2, so it isn't transcendental. *e* (Hermite, 1873) and π (Lindemann, 1882) are. See [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]
 
 ## U
 

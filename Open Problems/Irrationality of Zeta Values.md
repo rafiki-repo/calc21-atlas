@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-23
-last_checked: 2026-11-21
+updated: 2026-12-25
+last_checked: 2026-12-25
 tags: [series, zeta, irrationality, number-theory, lean]
 sources: [github.com, isa-afp.org, functor.network, arxiv.org, epoch.ai]
 ---
@@ -18,19 +18,21 @@ The **zeta values** are infinite sums: ζ(s) = 1 + 1/2ˢ + 1/3ˢ + ... For which
 - **Even s: settled.** Euler found ζ(2), ζ(4), ζ(6), ... as rational multiples of powers of π (see [[Basel Problem]]). Because powers of π are irrational, so are these sums.
 - **Odd s: hard.** No formula like Euler's is known, so each one has to be attacked directly.
 
-## Status (checked 2026-11-20)
+## Status (checked 2026-11-20, except where dated)
 
 | Value | Status |
 |---|---|
 | ζ(3) | **Irrational.** Roger Apéry proved it in 1978 |
 | ζ(5) | **Proof claimed (Sep 2026).** A preprint by Aabir Fauzan, now formally verified (conditions below) and already being built on. Not yet peer reviewed |
-| ζ(7), ζ(9), ... | **Open** individually. Work by Ball and Rivoal (around 2000) shows that infinitely many odd zeta values are irrational, without saying which ones |
+| ζ(7), ζ(9), ... | All claimed irrational by OpenAI (Dec 2026, below); not peer reviewed. Before that, **open** individually. Work by Ball and Rivoal (around 2000) shows that infinitely many odd zeta values are irrational, without saying which ones |
 
 **The ζ(5) claim in more detail:**
 
 - **Where:** Fauzan posted *ζ(5) is irrational* on **Zenodo** on Sep 17, 2026, rather than on arXiv. The method uses carefully chosen determinants of polynomials, multiple-integral bounds, and prime-by-prime bookkeeping.
 - **Machine-checked:** Within weeks there were several **formalizations**. Dan Romik's Lean 4 version reports no gaps ("no `sorry`"). It takes one input as an axiom, the prime number theorem, which Lean's main library does not yet contain. Its README says Claude models wrote the Lean code under Romik's direction. An Isabelle/HOL port entered the Archive of Formal Proofs in Oct 2026. These confirm the argument as formalized. They are not a substitute for peer review.
 - **Being built on:** an Oct 2026 arXiv preprint (Li Lai) adapts Fauzan's method to prove 1, ζ(3), ζ(4) linearly independent. Another (Nov 2026) improves a bound and states plainly that it is "conditional on Fauzan's preprint."
+
+**December 2026: a claim to all of them at once.** On Dec 12 OpenAI posted an AI-generated paper claiming that π, ζ(3), ζ(5), ζ(7), ... are *algebraically independent*: no polynomial equation with whole-number coefficients links them. That would make every odd zeta value not just irrational but [[Glossary#Transcendental number|transcendental]]. OpenAI's repository includes Lean versions of the independence statement and of the irrationality of every odd zeta value. **Not peer reviewed**, and we found no named outside check of this part (checked 2026-12-25). It came with the claim about [[Is Pi Plus e a Fraction|π + e]].
 
 ## The same family: Euler's constant
 
@@ -46,6 +48,7 @@ Every number here is a **limit**: an infinite [[Glossary#Series|series]] or a su
 
 ## Sources
 
+- [OpenAI's Lean notes on its transcendence papers](https://github.com/openai/math/blob/main/lean/docs/382.md), Dec 2026 (company source)
 - [zeta5-irrationality](https://github.com/danromik/zeta5-irrationality), Dan Romik's Lean 4 formalization (links the Zenodo preprint), Sep 2026
 - [The Irrationality of ζ(5)](https://isa-afp.org/entries/Zeta_5_Irrational.html), Archive of Formal Proofs, Oct 2026
 - [Zeta(5) is irrational](https://functor.network/user/3333/entry/1997), Bogdan Grechuk's explainer, Sep 29, 2026
@@ -57,6 +60,7 @@ Every number here is a **limit**: an infinite [[Glossary#Series|series]] or a su
 
 ## Next stop
 
+- [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]: the same question for calculus' two favourite numbers
 - [[Basel Problem]]: the ζ(2) story that started it all
 - [[Riemann Hypothesis]]: the other big 2026 question about ζ, and its claimed proof
 - [[Proof Assistants and Lean]]: how a 29,000-line proof check works
