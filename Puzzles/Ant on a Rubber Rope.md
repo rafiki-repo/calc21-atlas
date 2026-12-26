@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-21
+updated: 2026-12-26
 last_checked: 2026-12-21
 tags: [series, harmonic-series, logarithm, recreational, paradox]
 sources: [en.wikipedia.org (Ant on a rubber rope), math.hmc.edu (Math Fun Facts)]
@@ -44,6 +44,7 @@ Then the ant's gains are 1/100, 1/200, 1/400, ... of the rope: a **geometric ser
 
 ## Next stop
 
+- [[Flint Hills Series]]: a series nobody could settle for years
 - [[Block Stacking Problem]]: the same harmonic series lets a stack of books lean forever
 - [[Snowplow Problem]]: a logarithm decides that ending too
 - [[Gabriels Horn|Gabriel's Horn]]: 1/*x* refuses to settle down again

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-25
+updated: 2026-12-26
 sources: unverified-seed
 ---
 
@@ -197,10 +197,16 @@ A collection of vectors, closed under adding and scaling, that a linear map neve
 ### Irrational number
 A number that cannot be written as a fraction of whole numbers, such as √2 or π. Proving that a specific limit is irrational can be very hard. See [[Irrationality of Zeta Values]].
 
+### Irrationality measure
+A score for how closely fractions can hug a number. If the best fractions *p*/*q* miss by about 1/*q*^μ, the measure is μ. It is at least 2 for every irrational number, and exactly 2 for almost all of them. See [[Flint Hills Series]].
+
 ## J
 
 ### Jacobian
 For a map with several inputs and outputs, the Jacobian is the grid (matrix) of all its partial derivatives, the multivariable version of the derivative. Its determinant measures how the map stretches or squashes volume near a point. See [[Jacobian Conjecture]].
+
+### Jordan curve
+A closed loop in the plane that never crosses itself. It can be smooth like a circle or infinitely jagged, as long as it has no breaks. See [[Inscribed Square Problem]].
 
 ### Jupyter notebook
 A document that mixes text, runnable code, and its output (numbers, graphs) in one page. Widely used to teach calculus alongside Python or Julia. See [[Calculus with Code]].
@@ -215,6 +221,9 @@ For a 0/0 or ∞/∞ limit, replace the functions by their derivatives: if *f*�
 
 ### Limit
 The value a function approaches as its input approaches some point. The idea that makes "instantaneous" meaningful.
+
+### Limit cycle
+A closed loop that nearby solutions of a system of [[#Differential equation|differential equations]] spiral into, or away from. The mathematical picture of a self-sustaining rhythm. See [[Hilbert Sixteenth Problem]].
 
 ### Local linearity
 Zoom in far enough on a differentiable function's graph and it looks like a straight line: its [[#Tangent line|tangent line]]. The derivative is the slope of that line. Some courses, such as the free *Calculus in Context*, introduce the derivative this way. See [[Free Calculus Textbooks]].

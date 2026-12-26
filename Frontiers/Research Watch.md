@@ -1,8 +1,8 @@
 ---
 type: map
 status: draft
-updated: 2026-12-25
-last_checked: 2026-12-25
+updated: 2026-12-26
+last_checked: 2026-12-26
 tags: [research, prizes, analysis, pde]
 sources: [github.com/anthropics/formal-math, chinadailyhk.com, euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
@@ -18,11 +18,14 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Result | Who | Status | Atlas note |
 |---|---|---|---|
 | Schanuel's conjecture (so π + *e* and π*e* are transcendental) | OpenAI | Claimed (Dec 12, 2026); Lean statements independently checked by Andrew Sutherland (MIT). Not peer reviewed | [[Is Pi Plus e a Fraction\|Is π + e a Fraction?]] |
+| Planar systems with cubic formulas can have at least 25 limit cycles (record was 13) | Hebai Chen, Hongjin He, Man Jia | Preprint (Dec 10, 2026) | [[Hilbert Sixteenth Problem]] |
 | Invariant subspace problem on Hilbert space: **no**, some operator on ℓ² leaves no closed subspace alone | Claude (Anthropic); explained by [[Terence Tao]] | Claimed (Dec 2, 2026) with a five-page paper and a Lean proof; Tao's 35-page explanation and three follow-up preprints by other mathematicians within two weeks. Not peer reviewed | [[Invariant Subspace Problem]] |
 | Yang-Mills quantum field in 3D space plus time: the short-distance half of a construction (the Millennium Problem's mass gap untouched) | OpenAI (Oct 26); Ethan Sussman and [[Levent Alpoge\|Levent Alpöge]], with Claude (Nov 9) | Claimed, two independent Lean-checked constructions; *Quanta* (Dec 9) reports experts calling the short-distance step substantial and the long-distance step incomplete | (no note yet) |
 | The Riemann hypothesis | [[Levent Alpoge\|Levent Alpöge]], with Claude | Claimed (Nov 20, 2026). A 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on Nov 21, since cut to about 300,000 lines by an Anthropic colleague; Clay (Dec 23) is waiting for "rigorous human understanding"; not yet understood or peer reviewed by humans | [[Riemann Hypothesis]] |
 | Quasi-Riemann hypothesis (all zeta zeros have real part between 1/12 and 11/12) | OpenAI | Claimed (Oct 2026); experts quoted by *Quanta* largely think it is correct; the 1/12 version is not formally verified | [[Riemann Hypothesis]] |
 | At least 67.2% of zeta zeros lie on the critical line (was 41.6%) | Anthropic Claude model | Company research post and Lean formalization (Aug 2026); not peer reviewed | [[Riemann Hypothesis]] |
+| For each degree, one finite bound on limit cycles of planar polynomial systems (part of Hilbert's 16th problem) | OpenAI | Claimed (released Oct 6, 2026); the general theorem is not Lean-checked. One December preprint calls it unverified, another author says he checked it and relies on it. Not peer reviewed | [[Hilbert Sixteenth Problem]] |
+| The irrationality measure of π is 2 (so the Flint Hills series converges) | OpenAI | Claimed (released Oct 6, 2026); the π statement is Lean-checked, the series is not. Not peer reviewed | [[Flint Hills Series]] |
 | Local smoothing conjecture in every dimension (would imply Kakeya and restriction in every dimension) | OpenAI | Claimed (Oct 26, 2026), Lean-checked in an "ε-loss" form; no named outside review; not peer reviewed | [[Local Smoothing Conjecture]] |
 | Forced 3D Navier-Stokes blow-up | OpenAI (AI agents), building on [[Cordoba and Martinez-Zoroa\|Córdoba and Martínez-Zoroa]] | Claimed (Sep 2026), Lean-checked, human review ongoing. An Oct 2026 preprint disputes that the Lean and written proofs match. Clay lists the problem as "active" | [[Navier-Stokes Smoothness Problem]] |
 | Unforced 3D Navier-Stokes blow-up (and unforced Euler) | [[Levent Alpoge\|Levent Alpöge]] and [[Tristan Buckmaster]] (Euler also with Matei Coiculescu), with heavy AI use | Claimed (Nov 20, 2026): paper plus Lean files; Tao says a professionally written proof still needs work. Not peer reviewed | [[Navier-Stokes Smoothness Problem]] |
@@ -31,6 +34,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 | Smale's mean value conjecture (*K* = 1) is false; the sharp constant is Smale's own 4 | GPT-6 Astra (OpenAI pre-release model, autonomous run in an Epoch AI test); Jatar and Ng; Adamczewski and Colbrook; Dave Goel, with AI models | Counterexample Lean-checked (Sep 2026); explicit degree-29,984 example and the "equals 4" claim are preprints (Oct-Dec 2026). Not peer reviewed | [[Smale Mean Value Problem]] |
 | ζ(5) is irrational | Aabir Fauzan | Preprint on Zenodo (Sep 2026), formally verified in Lean (assuming the prime number theorem) and Isabelle; already used by follow-up preprints | [[Irrationality of Zeta Values]] |
 | Gerver's sofa is optimal (moving sofa problem) | Jineon Baek | Preprint (Nov 2024), reported under review at *Annals of Mathematics* | [[Moving Sofa Problem]] |
+| Every closed loop of finite length contains a rectangle of every shape, squares included | Tomohiro Asano, Yuichi Ike | Preprint (Dec 2024; error fixed in the Dec 10, 2026 version) | [[Inscribed Square Problem]] |
 | Kakeya conjecture in 3D | Hong Wang, Joshua Zahl | Preprint (Feb 2025), named in a 2026 Fields Medal citation | [[Kakeya Conjecture]] |
 | Fractal uncertainty principle in all dimensions (waves cannot be fractal in both position and frequency) | [[Alex Cohen]] | Published, *Annals of Mathematics* 202 (2025); posted 2023 as an MIT grad student. Extends Bourgain and Dyatlov's 1D result (2016); used in quantum chaos | [[Semyon Dyatlov]] |
 | Schauder regularity for nonuniformly elliptic equations (smoothness of steady states in mixed materials) | [[Cristiana De Filippis]], Giuseppe Mingione | Main paper posted 2022 (arXiv 2201.07369); the sharp threshold published in *Duke Math. J.* 174 (2025). Settles a gap Mingione raised in 2000 | (no note yet) |

@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-25
+updated: 2026-12-26
 last_checked: 2026-12-25
 tags: [e, pi, exponential, irrationality, transcendence, ai, lean]
 sources: [quantamagazine.org (Dec 17 2026), scientificamerican.com (Dec 12 2026), math.mit.edu/~drew/schanuel, github.com/openai/math, uea.ac.uk, "en.wikipedia.org (Transcendental number, Schanuel's conjecture)"]
@@ -49,6 +49,7 @@ sources: [quantamagazine.org (Dec 17 2026), scientificamerican.com (Dec 12 2026)
 ## Next stop
 
 - [[Irrationality of Zeta Values]]: the same question for infinite sums, with one 2026 claim and one dispute
+- [[Flint Hills Series]]: a sum that converges only if fractions can't imitate π too well
 - [[Proof in the Age of AI]]: the argument these December releases set off
 - [[Proof Assistants and Lean]]: what a Lean check does and doesn't tell you
 - [[Open Problems]]

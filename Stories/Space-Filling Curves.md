@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-10
+updated: 2026-12-26
 last_checked: 2026-12-10
 tags: [history, rigor, continuity, dimension, monsters, applications]
 sources: [americanscientist.org (Hayes, "Crinkly Curves," May-June 2013), en.wikipedia.org (Space-filling curve)]
@@ -36,6 +36,7 @@ Finite stages of these curves keep **nearby points nearby**, which turns 2D prob
 
 ## Next stop
 
+- [[Inscribed Square Problem]]: a question that is still open only because continuous curves can be this strange
 - [[Weierstrass Function]]: the other 19th-century monster, unbroken but slope-free
 - [[Cauchy and Bolzano]]: where the definition of continuity came from
 - [[Block Stacking Problem]]: another place where the obvious answer turned out wrong

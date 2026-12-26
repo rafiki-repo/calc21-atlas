@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Calc21 Atlas
@@ -120,6 +120,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Why does *War and Peace* stop to explain the integral?** → [[Tolstoy and the Calculus of History]]
 - **Can a function that jumps in every interval, however small, still have an area?** → [[Riemann and the Integral]]
 - **π and *e* are irrational. Is their sum? An AI-written proof from December 2026, not yet peer reviewed, says yes.** → [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]
+- **One term supplies 80% of this sum so far, all because 355/113 is so close to π. Does the sum ever settle?** → [[Flint Hills Series]]
+- **Draw any loop. Can you always find a perfect square on it? (Asked in 1911, still open.)** → [[Inscribed Square Problem]]
+- **How many different rhythms can one simple equation have? Hilbert asked in 1900, and the problem has been eating proofs since.** → [[Hilbert Sixteenth Problem|Hilbert's Sixteenth Problem]]
 
 ---
 

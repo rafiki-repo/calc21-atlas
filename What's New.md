@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-26
+- **Does this sum ever settle?** New [[Open Problems]] note: [[Flint Hills Series]]. Add up 1/(*n*³ sin² *n*) and one term, *n* = 355, supplies about 80% of the total so far. Whether a worse spike is waiting depends on how closely fractions can imitate π. OpenAI claims the answer (it converges); not peer reviewed. Includes a calculator check.
+- **A square on every loop?** New note: [[Inscribed Square Problem]]. Toeplitz's 1911 question is settled for smooth curves and still open for jagged ones, because the squares might shrink to nothing in the limit. With Terence Tao's integral trick and two preprints revised this month.
+- **How many rhythms?** New note: [[Hilbert Sixteenth Problem|Hilbert's Sixteenth Problem]]. Counting limit cycles has undone famous proofs since 1923. A December preprint lifts the record for cubic systems from 13 to 25, and OpenAI claims there is always a finite bound.
+- **Catalan's constant, again.** [[Irrationality of Zeta Values]] adds OpenAI's Lean-backed claim, and why one expert said it seemed "written by an alien intelligence."
+- **Also:** [[Proof in the Age of AI]] now cites the advisory group's Dec 15 statement directly. [[Research Watch]] gets four rows. The [[Glossary]] adds *irrationality measure*, *Jordan curve*, and *limit cycle*. New Trail 28 in [[Rabbit Holes]], "Easy to ask, hard to answer."
 
 ## 2026-12-25
 - **Napoleon is not the integral.** New [[Stories]] note: [[Tolstoy and the Calculus of History]]. *War and Peace* breaks off to solve Achilles and the tortoise, then tells historians to integrate "the differential of history." With the chess-playing mathematician who probably gave Tolstoy the idea.

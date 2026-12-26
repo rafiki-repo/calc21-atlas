@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-25
-last_checked: 2026-12-25
+updated: 2026-12-26
+last_checked: 2026-12-26
 tags: [series, zeta, irrationality, number-theory, lean]
 sources: [github.com, isa-afp.org, functor.network, arxiv.org, epoch.ai]
 ---
@@ -38,9 +38,14 @@ The **zeta values** are infinite sums: ζ(s) = 1 + 1/2ˢ + 1/3ˢ + ... For which
 
 **Euler's constant** γ ≈ 0.5772 is what is left when you subtract ln n from 1 + 1/2 + ... + 1/n and let n grow. Nobody knows whether it is irrational. Jeffrey Lagarias's 100-page survey calls this "a long-standing open problem." Epoch AI's open-problems list still names γ as an unsolved target, along with ζ(7).
 
-## A disputed cousin: Catalan's constant
+## A contested cousin: Catalan's constant
 
-**Catalan's constant** G = 1 − 1/3² + 1/5² − 1/7² + ... ≈ 0.9160 is another series nobody has proved irrational. A Sep 2026 arXiv preprint by Zhi-Wei Sun claims a proof. Two weeks later a short note by Dane Wachs reported exact computations that contradict a key estimate. It concludes that the proof as written is incomplete, and it takes no side on the answer. **Status (checked 2026-11-21): claimed and disputed. G is still treated as open.**
+**Catalan's constant** G = 1 − 1/3² + 1/5² − 1/7² + ... ≈ 0.9160 drew two separate claims of irrationality in autumn 2026.
+
+- **Zhi-Wei Sun's preprint (Sep):** two weeks later a short note by Dane Wachs reported exact computations that contradict a key estimate. It concludes that the proof as written is incomplete, and takes no side on the answer. (checked 2026-11-21)
+- **OpenAI's paper (released Oct 6):** its Lean notes say the irrationality statement itself is formalized. Mathematicians are still working through the argument, per *Scientific American* (Dec 15). Francis Brown (Oxford) said it seemed "written by an alien intelligence" and that it "tries to pass off the entire proof mechanism as its own, which it is clearly not." Payman Eskandari (Winnipeg) called it "borderline unreadable."
+
+**Status (checked 2026-12-26): claimed, with a Lean proof; not peer reviewed.**
 
 ## Why it connects to calculus
 
@@ -48,6 +53,7 @@ Every number here is a **limit**: an infinite [[Glossary#Series|series]] or a su
 
 ## Sources
 
+- [This famous number is irrational, according to AI](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/), Rachel Crowell, *Scientific American*, Dec 15, 2026, and [OpenAI's Lean note on Catalan's constant](https://github.com/openai/math/blob/main/lean/docs/005.md) (company source)
 - [OpenAI's Lean notes on its transcendence papers](https://github.com/openai/math/blob/main/lean/docs/382.md), Dec 2026 (company source)
 - [zeta5-irrationality](https://github.com/danromik/zeta5-irrationality), Dan Romik's Lean 4 formalization (links the Zenodo preprint), Sep 2026
 - [The Irrationality of ζ(5)](https://isa-afp.org/entries/Zeta_5_Irrational.html), Archive of Formal Proofs, Oct 2026
@@ -61,6 +67,7 @@ Every number here is a **limit**: an infinite [[Glossary#Series|series]] or a su
 ## Next stop
 
 - [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]: the same question for calculus' two favourite numbers
+- [[Flint Hills Series]]: a sum where the question is whether it adds up to anything at all
 - [[Basel Problem]]: the ζ(2) story that started it all
 - [[Riemann Hypothesis]]: the other big 2026 question about ζ, and its claimed proof
 - [[Proof Assistants and Lean]]: how a 29,000-line proof check works

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Rabbit Holes
@@ -279,6 +279,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Marx and the Derivative]]: a revolutionary, who wanted the infinitely small abolished
 4. [[Calculus Made Easy]]: a physicist, who wanted the fuss abolished
 5. [[Ben Orlin]]: a cartoonist, with 28 stories
+
+## Trail 28: Easy to ask, hard to answer
+
+1. [[Flint Hills Series]]: does this one-line sum converge? It depends on how well fractions imitate π
+2. [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]: add two famous numbers, wait a century
+3. [[Inscribed Square Problem]]: is there a square on every loop?
+4. [[Moving Sofa Problem]]: the biggest sofa that turns a corner
+5. [[Hilbert Sixteenth Problem|Hilbert's Sixteenth Problem]]: how many rhythms can one equation have?
+6. [[Open Problems]]: the rest of the list
 
 ## Trails we want to build
 

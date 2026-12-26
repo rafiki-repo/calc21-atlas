@@ -1,10 +1,10 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-25
-last_checked: 2026-12-25
+updated: 2026-12-26
+last_checked: 2026-12-26
 tags: [ai, proof, lean, community, culture]
-sources: [ahmath.org, theconversation.com, sciencenews.org, universiteitleiden.nl, quantamagazine.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
+sources: [ahmath.org, agmai.org, numberphile.com, theconversation.com, sciencenews.org, universiteitleiden.nl, quantamagazine.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
 ---
 
 # Proof in the Age of AI
@@ -38,7 +38,7 @@ On the day of the Riemann claim (Nov 20), AMS president Ravi Vakil posted a 940-
 
 **December's flashpoint: code nobody could read.** [[Levent Alpoge|Levent Alpöge]] (Anthropic) announced 41 theorems on Dec 7, among them the abc conjecture, made with Claude and an unnamed colleague.
 - **The release:** about 14.5 million lines of Lean reached Andrew Sutherland (MIT) on Dec 12, with names replaced by codes such as `w911996`. Sutherland found that all 41 statements check, and published versions with readable names.
-- **The objections:** an advisory group on mathematics and AI said on Dec 15 that the scrambling made the results "unnecessarily difficult" to understand (per *Quanta*). On Dec 16 Álvaro Lozano-Robledo (Connecticut) posted an open letter calling the conduct "anti-scientific" and asking mathematicians to stop collaborating with Alpöge. It had 547 signatures by Dec 24 (per *The Decoder*). It says it is no defence of OpenAI either.
+- **The objections:** the Advisory Group on Mathematics and AI (AGMAI), nine mathematicians including Timothy Gowers, Martin Hairer, and Edward Witten, said on Dec 15 that some of Anthropic's results were announced in ways that "do not meet the basic standards of scientific communication." It asked for the readable Lean source, plain-language proofs, and details of the models and resources used, and for any AI company to publish future results together with their proofs. On Dec 16 Álvaro Lozano-Robledo (Connecticut) posted an open letter calling the conduct "anti-scientific" and asking mathematicians to stop collaborating with Alpöge. It had 547 signatures by Dec 24 (per *The Decoder*). It says it is no defence of OpenAI either.
 - **The reply:** Alpöge called the scrambled release "obviously a mistake" and wrote "I apologize massively." He said Claude's cryptography safeguards had made a clean version hard to produce, and stood by withholding one key idea over cryptography worries (per *Clash Report*, Dec 19). A colleague's shorter, readable rewrite followed on Dec 18. *Quanta* got no reply from Anthropic.
 - **What isn't disputed:** none of this says a proof is wrong. The fight is over whether a proof no one can read counts as sharing it.
 
@@ -55,6 +55,8 @@ The autumn's flashpoints were questions in **analysis**, the rigorous side of ca
 - ["Unnatural maths"](https://www.lrb.co.uk/blog/2026/december/unnatural-maths), Ben Green (Oxford), *London Review of Books* blog, Dec 1, 2026. Suspects the Riemann proof is an "unnatural" one people will struggle to motivate, and worries that machine proofs are piling up faster than humans can understand them
 - [Among a new set of huge AI-generated proofs, evidence of intentional obfuscation](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/), *Quanta*, Dec 17, 2026
 - [The open letter](https://mathandcobb.org/cosign/), Álvaro Lozano-Robledo, Dec 16, 2026; [*The Decoder*'s report](https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/), Dec 24; [Alpöge's reply](https://clashreport.com/world/articles/alpoge-apologizes-for-scrambled-ai-proofs-citing-claude-s-own-safeguards-lxlyx175ztc), *Clash Report*, Dec 19; [Sutherland's readable edition](https://github.com/AndrewVSutherland/alpoge-anon-claude)
+- [AGMAI's statements](https://agmai.org/), including the Dec 15 one on transparency and its Sep 29 release guidelines (checked 2026-12-26)
+- [What next for the Millennium Prizes?](https://www.numberphile.com/videos/what-next-for-the-millennium-prizes), *Numberphile*, Nov 30, 2026: a video interview with Martin Bridson, president of the Clay Mathematics Institute, which awards them. Free. (listing read; video not watched)
 - [A Severe Misalignment of AI in Mathematics](https://actu.epfl.ch/news/a-severe-misalignment-of-ai-in-mathematics/), the Fields medalists' statement, via EPFL
 - ["The Referee Was Right, and So Was Lean"](https://arxiv.org/abs/2611.38553), Hiroki Fukui, arXiv essay, Nov 2026 (not refereed; abstract read). Peer review from 1665 to Lean, by a forensic psychiatrist: once the formal statement is fixed, a checker can do the referee's job, and people are left with choosing the statement and understanding why it is true
 - [Association for Human Mathematics](https://ahmath.org/): the group's own statement of aims and commitments

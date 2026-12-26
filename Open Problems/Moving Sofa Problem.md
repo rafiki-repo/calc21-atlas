@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-20
+updated: 2026-12-26
 last_checked: 2026-11-20
 tags: [geometry, optimization, area, greens-theorem]
 sources: [arxiv.org, quantamagazine.org, horizon.kias.re.kr, thestar.com.my]
@@ -47,6 +47,7 @@ This is an **optimization problem**, but the thing being optimized is a whole sh
 
 ## Next stop
 
+- [[Inscribed Square Problem]]: does every loop pass through the corners of a square?
 - [[Kakeya Conjecture]]: another "how much room do you need to turn?" problem
 - [[Fundamental Theorem of Calculus]]: the one-dimensional version of the Green's theorem trick
 - [[Irrationality of Zeta Values]]: another 2020s result still waiting on referees

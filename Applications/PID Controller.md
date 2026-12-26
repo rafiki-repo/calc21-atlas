@@ -1,7 +1,7 @@
 ---
 type: application
 status: draft
-updated: 2026-12-23
+updated: 2026-12-26
 last_checked: 2026-11-28
 tags: [engineering, control, feedback, derivatives, integrals, history]
 sources: [ieeexplore (Bennett 1984 and 1993, via ntnu.no), Åström & Hägglund 2006 (via ntnu.no), fbswiki.org]
@@ -42,6 +42,7 @@ Karl Åström and T. Hägglund (*Advanced PID Control*, 2006) write that in proc
 
 ## Next stop
 
+- [[Hilbert Sixteenth Problem]]: when a system settles into a rhythm, how many rhythms can it have?
 - [[Fundamental Theorem of Calculus]]: why "add up the past" and "rate of change now" are two sides of one coin
 - [[Weather Forecasting]]: the other big way engineers use derivatives to look ahead
 - [[Euler Buckling]]: the structural engineer's classic, an eigenvalue problem from 1744

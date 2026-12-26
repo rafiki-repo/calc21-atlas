@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-11-14
+updated: 2026-12-26
 last_checked: 2026-11-14
 aliases: ["Hilbert's sixth problem"]
 tags: [pde, mathematical-physics, kinetic-theory]
@@ -35,6 +35,7 @@ It is a question about **when one family of [[Glossary#Differential equation|dif
 
 ## Next stop
 
+- [[Hilbert Sixteenth Problem]]: from the same 1900 list, how many rhythms can an equation have?
 - [[Yu Deng]]
 - [[Navier-Stokes Smoothness Problem]]
 - [[Research Watch]]
