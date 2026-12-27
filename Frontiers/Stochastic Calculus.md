@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-11
+updated: 2026-12-27
 last_checked: 2026-12-11
 tags: [strange-calculi, stochastic-calculus, probability, finance]
 sources: [mathunion.org, ocw.mit.edu, nualart.ku.edu]
@@ -52,6 +52,7 @@ Itô's calculus integrates *along* a random path. **Malliavin calculus** differe
 
 - [[Black-Scholes Equation]]: the most famous application
 - [[Rough Paths]]: how Terry Lyons made the theory work path by path
+- [[Martin Hairer]]: random noise in space as well as time
 - [[Fractional Calculus]]: a different way of stretching the derivative
 - [[SIR Epidemic Model]]: a deterministic model that stochastic versions add noise to
 - [[Diffusion Models]]: SDEs at work in generative AI

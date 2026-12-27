@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-26
-last_checked: 2026-12-26
+updated: 2026-12-27
+last_checked: 2026-12-27
 tags: [ai, proof, lean, community, culture]
 sources: [ahmath.org, agmai.org, numberphile.com, theconversation.com, sciencenews.org, universiteitleiden.nl, quantamagazine.org, scientificamerican.com, terrytao.wordpress.com, arxiv.org]
 ---
@@ -18,7 +18,7 @@ Within a few weeks, AI-assisted claims landed on four problems of analysis: the 
 ## The five arguments
 
 **1. Checked, or understood?**
-Daniel Litt said the Riemann proof is "exceedingly likely to be correct," and also that "No human understands it yet" (per *The Conversation*). For many mathematicians, a proof's job is to explain *why*, not only to certify *that*. [[Terence Tao]] described the Navier-Stokes paper as "technically human-readable," with "more work" needed for "a proper, professionally written proof."
+Daniel Litt said the Riemann proof is "exceedingly likely to be correct," and also that "No human understands it yet" (per *The Conversation*). For many mathematicians, a proof's job is to explain *why*, not only to certify *that*. [[Terence Tao]] described the Navier-Stokes paper as "technically human-readable," with "more work" needed for "a proper, professionally written proof." Philosophers Silvia De Toffoli and Eamon Duede go further: a proof has to be shareable and give insight, so the Riemann result is a "proof in name only" (*IAI News*, Dec 3).
 
 **2. Does a Lean check settle it?**
 Lean confirms the statement that was formalized. People still have to confirm it is the statement they meant. A preprint argued that OpenAI's Navier-Stokes formalization did not match its written proof (see [[Navier-Stokes Smoothness Problem]]). Melissa Lee (Monash) writes that mathematicians generally agree a formalization alone is not enough. More in [[Proof Assistants and Lean]].
@@ -31,14 +31,14 @@ On Sep 11, two dozen Fields medalists, with more joining later, published *A Sev
 **4. Who is responsible?**
 The **Association for Human Mathematics** said no human can claim responsibility for the Riemann proof (per *Science News*). Founded in September 2026, it says it "protects mathematics as a human endeavor against the threat of artificial intelligence" and has over 1,200 members (its own count, checked Dec 9). Members pledge not to work with AI companies or publish AI-generated math; an optional caucus also forgoes AI in research entirely. Bryna Kra (Northwestern) took the opposite view of this case: it was not AI alone, since Alpöge, an experienced mathematician, worked back and forth with Claude.
 
-**Who goes on the byline?** The **Leiden Declaration** (June 2026), written by 16 mathematicians and philosophers convened by Jim Portegies, treats AI as "a tool rather than an author": humans stay fully responsible and disclose which tools they used. The International Mathematical Union backs it. The AI labs split three ways, per *Quanta* (Nov 24): OpenAI's recent papers list "OpenAI" as author, Anthropic lists Claude, and Google DeepMind keeps human author lists. *Quanta* also reports that about half of new math papers now disclose AI use, which one researcher it quotes thinks is an undercount.
+**Who goes on the byline?** The **Leiden Declaration** (June 2026), written by 16 mathematicians and philosophers convened by Jim Portegies, treats AI as "a tool rather than an author": humans stay fully responsible and disclose which tools they used. The International Mathematical Union backs it. The AI labs split three ways, per *Quanta* (Nov 24): OpenAI's recent papers list "OpenAI" as author, Anthropic lists Claude, and Google DeepMind keeps human author lists. *Quanta* also reports that about half of new math papers now disclose AI use, which one researcher it quotes thinks is an undercount. [[Martin Hairer]]'s advice (Aug 2026): name the exact lemma or idea the AI supplied, because a blanket "AI was used" tells readers little.
 
 **5. Does "human-made" become a label?**
 On the day of the Riemann claim (Nov 20), AMS president Ravi Vakil posted a 940-page manuscript by Alessandro Masullo, claiming the generalized Riemann hypothesis, as "all human, with no AI." It is under "major revision," per Brian Conrad (*Scientific American*). Meanwhile, the [[Putnam Competition]] split its exam into four sessions, which university pages relay as a response to AI's "challenges" to competition security.
 
 **December's flashpoint: code nobody could read.** [[Levent Alpoge|Levent Alpöge]] (Anthropic) announced 41 theorems on Dec 7, among them the abc conjecture, made with Claude and an unnamed colleague.
 - **The release:** about 14.5 million lines of Lean reached Andrew Sutherland (MIT) on Dec 12, with names replaced by codes such as `w911996`. Sutherland found that all 41 statements check, and published versions with readable names.
-- **The objections:** the Advisory Group on Mathematics and AI (AGMAI), nine mathematicians including Timothy Gowers, Martin Hairer, and Edward Witten, said on Dec 15 that some of Anthropic's results were announced in ways that "do not meet the basic standards of scientific communication." It asked for the readable Lean source, plain-language proofs, and details of the models and resources used, and for any AI company to publish future results together with their proofs. On Dec 16 Álvaro Lozano-Robledo (Connecticut) posted an open letter calling the conduct "anti-scientific" and asking mathematicians to stop collaborating with Alpöge. It had 547 signatures by Dec 24 (per *The Decoder*). It says it is no defence of OpenAI either.
+- **The objections:** the Advisory Group on Mathematics and AI (AGMAI), nine mathematicians including Timothy Gowers, [[Martin Hairer]], and Edward Witten, said on Dec 15 that some of Anthropic's results were announced in ways that "do not meet the basic standards of scientific communication." It asked for the readable Lean source, plain-language proofs, and details of the models and resources used, and for any AI company to publish future results together with their proofs. On Dec 16 Álvaro Lozano-Robledo (Connecticut) posted an open letter calling the conduct "anti-scientific" and asking mathematicians to stop collaborating with Alpöge. It had 547 signatures by Dec 24 (per *The Decoder*). It says it is no defence of OpenAI either.
 - **The reply:** Alpöge called the scrambled release "obviously a mistake" and wrote "I apologize massively." He said Claude's cryptography safeguards had made a clean version hard to produce, and stood by withholding one key idea over cryptography worries (per *Clash Report*, Dec 19). A colleague's shorter, readable rewrite followed on Dec 18. *Quanta* got no reply from Anthropic.
 - **What isn't disputed:** none of this says a proof is wrong. The fight is over whether a proof no one can read counts as sharing it.
 
@@ -53,6 +53,8 @@ The autumn's flashpoints were questions in **analysis**, the rigorous side of ca
 - [Leiden Declaration warns AI is challenging the core values of mathematics](https://www.universiteitleiden.nl/en/news/2026/06/leiden-declaration-warns-ai-is-challenging-the-core-values-of-mathematics), Leiden University, Jun 2, 2026: the five threats and the recommendations, in brief
 - [Transformation](https://www.quantamagazine.org/updates/transformation/), *Quanta*'s weekly AI-and-math column (authorship item, Nov 24, 2026)
 - ["Unnatural maths"](https://www.lrb.co.uk/blog/2026/december/unnatural-maths), Ben Green (Oxford), *London Review of Books* blog, Dec 1, 2026. Suspects the Riemann proof is an "unnatural" one people will struggle to motivate, and worries that machine proofs are piling up faster than humans can understand them
+- ["AI's Riemann 'proof' is a proof in name only"](https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749), Silvia De Toffoli (IUSS Pavia) and Eamon Duede (Purdue), *IAI News*, Dec 3, 2026
+- [Writing mathematics in the age of AI](https://proofsandprompts.com/2026/08/07/writing-mathematics-in-the-age-of-ai/), Martin Hairer, Aug 7, 2026: practical advice on checking, crediting, and disclosing
 - [Among a new set of huge AI-generated proofs, evidence of intentional obfuscation](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/), *Quanta*, Dec 17, 2026
 - [The open letter](https://mathandcobb.org/cosign/), Álvaro Lozano-Robledo, Dec 16, 2026; [*The Decoder*'s report](https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/), Dec 24; [Alpöge's reply](https://clashreport.com/world/articles/alpoge-apologizes-for-scrambled-ai-proofs-citing-claude-s-own-safeguards-lxlyx175ztc), *Clash Report*, Dec 19; [Sutherland's readable edition](https://github.com/AndrewVSutherland/alpoge-anon-claude)
 - [AGMAI's statements](https://agmai.org/), including the Dec 15 one on transparency and its Sep 29 release guidelines (checked 2026-12-26)

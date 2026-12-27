@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-24
+updated: 2026-12-27
 last_checked: 2026-12-24
 tags: [history, calculus-of-variations, physics, 17th-century, classic-problem]
 sources: [mathshistory.st-andrews.ac.uk (Brachistochrone), "Knobloch 2012 (Documenta Mathematica)", en.wikipedia.org (Brachistochrone curve)]
@@ -65,4 +65,5 @@ Ordinary calculus finds the best *number*. This puzzle asks for the best *curve*
 - [[Pursuit Curves]]: more curves defined by how something moves
 - [[Cristiana De Filippis]]: the calculus of variations today
 - [[Euler Buckling]]: Euler's 1744 book put the same tools to work on bending rods
+- [[Alessio Figalli]]: best shapes three centuries on, from crystals to melting ice
 - [[Puzzles]]

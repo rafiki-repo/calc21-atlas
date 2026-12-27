@@ -1,8 +1,8 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-21
-last_checked: 2026-12-21
+updated: 2026-12-27
+last_checked: 2026-12-27
 tags: [competition, proofs, undergraduate, analysis]
 sources: [imc-math.org.uk (2026 results and problems PDFs), en.wikipedia.org]
 ---
@@ -53,7 +53,29 @@ Write cos(cos *x*) as sin(π/2 − cos *x*). Two sines are equal only if their a
 **(b) Yes.** Try *f*(*x*) = *k*|*x*|^*a*. The exponents match when *a*² − *a* = 1, so *a* is the [[Glossary#Golden ratio|golden ratio]], (1 + √5)/2. Then pick *k* to fix the constant. Official write-up: [Day 2 solutions](https://www.imc-math.org.uk/archive/problems/2026/IMC_2026_Day_2_Solutions.pdf).
 </details>
 
-## Play along (checked 2026-12-21)
+## The forgetful average: 2026, problem 4
+
+> Start with any *x*₁ > 0. Each new term is the arctangent of the average of all the terms so far. Find the limit of *x*ₙ √(ln *n*).
+
+(Proposed by Wanlong Han, Henan, China.)
+
+<details><summary>Answer</summary>
+
+**√(3/2) = √6/2 ≈ 1.225, wherever you start.** Arctan shrinks positive numbers a little, so the average *y* slides toward 0. For small *y*, arctan *y* ≈ *y* − *y*³/3, so each step lowers the average by about *y*³/(3*n*). Treat that as a differential equation, d*y*/d*n* = −*y*³/(3*n*), and it gives 1/*y*² ≈ (2/3) ln *n*. Convergence is painfully slow: starting from 0.5, our computer check had reached only 1.05 after five million terms.
+</details>
+
+## The smallest shadow: 2026, problem 7
+
+> Join each point (*x*, 0), for *x* from 0 to 1, to a point (*f*(*x*), 1) by a straight segment, with *f* continuous. How small can the area covered by all the segments be?
+
+(Proposed by David Preiss, University of Warwick.)
+
+<details><summary>Answer</summary>
+
+**√2 − 1 ≈ 0.414.** Aiming every segment at one point on the top line makes a triangle of area ½. Letting them cross earlier, at height 1/√2, makes a lopsided bow tie with less area: *f*(*x*) = (1 − √2)*x*. How little room a family of segments can cover is also the theme of the [[Kakeya Conjecture]].
+</details>
+
+## Play along (checked 2026-12-27)
 
 - [IMC official site](https://www.imc-math.org.uk/): every year's problems, solutions, and results since 1994, free
 - [IMC 2026 results (PDF)](https://www.imc-math.org.uk/archive/results/2026/IMC_2026_Results.pdf): every competitor's score, problem by problem
@@ -64,4 +86,5 @@ Write cos(cos *x*) as sin(π/2 − cos *x*). Two sines are equal only if their a
 - [[Putnam Competition]]: the North American counterpart, with proofs graded the same way
 - [[MIT Integration Bee]]: the same skills at sprint speed
 - [[Snowplow Problem]]: the golden ratio, hiding in a word problem
+- [[Kakeya Conjecture]]: segments packed into almost no space, at research level
 - [[Puzzles]]

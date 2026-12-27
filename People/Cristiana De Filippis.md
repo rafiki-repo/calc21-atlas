@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-03
+updated: 2026-12-27
 last_checked: 2026-12-03
 tags: [researcher, pde, calculus-of-variations, regularity]
 sources: [euromathsoc.org, quantamagazine.org, en.wikipedia.org, arxiv.org]
@@ -42,4 +42,5 @@ Born in 1992 in Bari, Italy. Studied in Turin and Milano-Bicocca, then a DPhil a
 - [[Research Watch]]: where the result sits among 2025-26 work in analysis
 - [[Weierstrass Function]]: the opposite extreme, a curve with no smoothness at all
 - [[Navier-Stokes Smoothness Problem]]: the most famous "is the solution smooth?" question
+- [[Alessio Figalli]]: is melting ice smooth? Almost always
 - [[People]]

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Rabbit Holes
@@ -186,11 +186,12 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 1. [[Weierstrass Function]]: the 1872 curve with no smoothness at all
 2. [[Cristiana De Filippis]]: a 2025 proof of exactly when smoothness is guaranteed
-3. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
-4. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
-5. [[Strong Cosmic Censorship]]: inside a black hole, continuous but too rough for Einstein's equations
-6. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
-7. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
+3. [[Alessio Figalli]]: melting ice, where the answer is "almost always"
+4. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
+5. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
+6. [[Strong Cosmic Censorship]]: inside a black hole, continuous but too rough for Einstein's equations
+7. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
+8. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
 
 ## Trail 18: The 18th century argues about calculus
 
@@ -289,7 +290,16 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Hilbert Sixteenth Problem|Hilbert's Sixteenth Problem]]: how many rhythms can one equation have?
 6. [[Open Problems]]: the rest of the list
 
+## Trail 29: Taming the jagged
+
+1. [[Weierstrass Function]]: a curve so rough it has no slope anywhere
+2. [[Ingrid Daubechies]]: short waves that can zoom in on an edge
+3. [[Stochastic Calculus]]: jagged paths, handled on average
+4. [[Rough Paths]]: jagged paths, handled one at a time
+5. [[Martin Hairer]]: jagged surfaces, and a Taylor series built out of noise
+6. [[Calculus on Fractals]]: and shapes that are jagged all the way down
+
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Martin Hairer]]; see also Trails 12 and 17)
 - **The rigor revolution, part 2:** [[Riemann and the Integral]], Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-26
+updated: 2026-12-27
 sources: unverified-seed
 ---
 
@@ -146,6 +146,9 @@ Writing a periodic function as an infinite sum of sines and cosines. Whether tha
 ### Fractional derivative
 A derivative of non-whole order, such as a half derivative: do it twice and you get the ordinary derivative. Unlike the ordinary kind, it depends on the function's whole history back to a starting point. See [[Fractional Calculus]].
 
+### Free boundary
+An edge whose position is part of the unknown, such as the surface of melting ice: you solve for the temperature and for where the ice ends at the same time. See [[Alessio Figalli]].
+
 ## G
 
 ### Geodesic
@@ -253,6 +256,9 @@ Teaching material, such as a textbook, released under a license that lets anyone
 ### Operator
 A linear map between spaces of vectors or functions: the infinite-dimensional cousin of a matrix. Differentiation (*f* ↦ *f*′) and integration (*f* ↦ ∫₀ˣ *f*) are operators. See [[Invariant Subspace Problem]].
 
+### Optimal transport
+The cheapest way to rearrange one pile of material into another. Gaspard Monge posed it for moving soil in the 18th century; analysts now also use it to measure how different two shapes or probability distributions are. See [[Alessio Figalli]].
+
 ## P
 
 ### p-adic numbers
@@ -355,6 +361,9 @@ Latin for "living force": Leibniz's name for *mv*², a moving body's mass times 
 
 ### Wave equation
 The [[Glossary#Partial differential equation (PDE)|PDE]] for things that ripple: sound, light, a plucked string. Its second derivative in time matches its spread in space, so disturbances travel at a fixed speed. See [[Local Smoothing Conjecture]].
+
+### Wavelet
+A short wiggle that dies out, stretched and shifted to build up a signal. Unlike the endless sines of [[Glossary#Fourier analysis|Fourier analysis]], wavelets can zoom in on a sudden edge. Used in the JPEG 2000 image standard. See [[Ingrid Daubechies]].
 
 ### Weak solution
 A looser kind of solution to a differential equation. It only has to satisfy the equation "on average" (after integrating against test functions), so it may have kinks or jumps where derivatives do not exist. Weak solutions of fluid equations can be strangely non-unique; see [[Tristan Buckmaster]].

@@ -1,7 +1,7 @@
 ---
 type: application
 status: draft
-updated: 2026-12-23
+updated: 2026-12-27
 last_checked: 2026-12-22
 tags: [medicine, imaging, integrals, inverse-problems, fourier-analysis]
 sources: [arXiv 2312.02393 (Beckmann lecture notes), whitman.edu (Bolles senior project), en.wikipedia.org (History of computed tomography, Radon transform, Allan MacLeod Cormack)]
@@ -56,4 +56,5 @@ You can't tell: 3, 2 / 1, 4 works, and so does 2, 3 / 2, 3. Two viewing angles a
 - [[Pharmacokinetics]]: the same exponential decay, in time instead of along a beam
 - [[Glossary#Fourier analysis|Fourier analysis]]: the tool behind the filter
 - [[Kakeya Conjecture]]: a pure-math question about lines pointing every way
+- [[Ingrid Daubechies]]: wavelets, another way to store and rebuild a picture
 - [[Applications]]

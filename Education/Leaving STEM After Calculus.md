@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-17
-last_checked: 2026-12-17
+updated: 2026-12-27
+last_checked: 2026-12-27
 tags: [persistence, stem, confidence, gender, calculus-i, maa, education-research]
 sources: [journals.plos.org, sci.sdsu.edu, jstor.org]
 ---
@@ -37,6 +37,14 @@ The same project picked out departments whose students kept their confidence and
 
 These are features observed at successful sites, not causes shown by an experiment.
 
+**How common are they?** A follow-up project, *Progress through Calculus*, surveyed US math departments with graduate programs; 134 PhD-granting and 89 master's-granting universities replied. Bressoud's 2017 summary:
+
+- **Active learning:** 35% of the PhD-granting universities had it in at least some sections. It was "much more common" at master's universities.
+- **Recitations:** where they existed, about three in four were only for homework help, questions, and review.
+- **DFW rates** in Calculus I averaged 21% (PhD) and 25% (master's), as reported by the departments.
+
+A San Diego State case study by members of the project team says it is rare to find a department with even one of the seven features in robust form.
+
 ## The fine print
 
 - **One term, one moment.** Data come from 2010-11, and a semester is only one of many influences on what students study. The authors say so.
@@ -56,4 +64,6 @@ These are features observed at successful sites, not causes shown by an experime
 - [Women 1.5 Times More Likely to Leave STEM Pipeline after Calculus Compared to Men: Lack of Mathematical Confidence a Potential Culprit](https://doi.org/10.1371/journal.pone.0157447), Jessica Ellis, Bailey K. Fosdick, Chris Rasmussen, *PLOS ONE* 11(7): e0157447, Jul 13, 2016 (open access)
 - [Seven Characteristics of Successful Calculus Programs](https://www.sci.sdsu.edu/crmse/msed/papers/bressoud-rasmussen.pdf), David Bressoud and Chris Rasmussen, *Notices of the AMS* 62(2), Feb 2015, 144-146 (PDF copy hosted at San Diego State)
 - [Insights from the MAA National Study of College Calculus](https://www.jstor.org/stable/10.5951/mathteacher.109.3.0178), David Bressoud, *Mathematics Teacher* 109(3), Oct 2015, 178-185 (JSTOR; may need access)
+- [MAA Calculus Study: PtC Survey Results](https://launchings.blogspot.com/2017/02), David Bressoud, *Launchings* blog, Feb 1, 2017 (checked 2026-12-27)
+- [A Case Study of Change in the Teaching and Learning of Precalculus to Calculus 2](https://www.sci.sdsu.edu/crmse/msed/papers/apkarian-etal.pdf), Naneh Apkarian, Janet Bowers, Michael O'Sullivan, Chris Rasmussen, San Diego State (undated PDF, checked 2026-12-27)
 - The full report is *Insights and Recommendations from the MAA National Study of College Calculus*, MAA Notes #84 (2015), edited by Bressoud, Vilma Mesa, and Rasmussen. The MAA lists it as a free PDF, but maa.org could not be reached for this check.

@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-29
+updated: 2026-12-27
 last_checked: 2026-11-29
 tags: [strange-calculi, rough-paths, stochastic-calculus, machine-learning]
 sources: [hairer.org (Friz & Hairer), mathunion.org, maths.ox.ac.uk, arXiv 1603.03788, arXiv 2206.14674]
@@ -27,7 +27,7 @@ With that bundle, the solution becomes a deterministic, *continuous* function of
 
 ## What grew out of it
 
-- **Regularity structures.** Martin Hairer extended the ideas to random *partial* differential equations that previously had no meaning, such as the KPZ equation for growing interfaces. His 2014 Fields Medal citation names "the creation of a theory of regularity structures."
+- **Regularity structures.** [[Martin Hairer]] extended the ideas to random *partial* differential equations that previously had no meaning, such as the KPZ equation for growing interfaces. His 2014 Fields Medal citation names "the creation of a theory of regularity structures."
 - **Signatures in machine learning.** The **signature** of a path is the full list of its iterated integrals. K. T. Chen studied it in the 1950s. It works as a set of features for streams of data such as pen strokes, sensor readings, or price series. Chevyrev and Kormilitzin's primer demonstrates it on handwritten digits.
 
 Lyons is the Wallis Professor of Mathematics at Oxford, and his recent work centres on signature methods for data.
@@ -43,5 +43,6 @@ Lyons is the Wallis Professor of Mathematics at Oxford, and his recent work cent
 
 - [[Stochastic Calculus]]: the Itô calculus that rough paths rebuild pathwise
 - [[Kiyosi Ito|Kiyosi Itô]]: the founder whose integral needs the extra area term
+- [[Martin Hairer]]: who carried the idea to partial differential equations
 - [[Diffusion Models]]: another place where noisy differential equations meet machine learning
 - [[Frontiers]]

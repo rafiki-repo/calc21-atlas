@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Calc21 Atlas
@@ -123,6 +123,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **One term supplies 80% of this sum so far, all because 355/113 is so close to π. Does the sum ever settle?** → [[Flint Hills Series]]
 - **Draw any loop. Can you always find a perfect square on it? (Asked in 1911, still open.)** → [[Inscribed Square Problem]]
 - **How many different rhythms can one simple equation have? Hilbert asked in 1900, and the problem has been eating proofs since.** → [[Hilbert Sixteenth Problem|Hilbert's Sixteenth Problem]]
+- **How do you store a photo in a handful of numbers? With waves that know when to stop.** → [[Ingrid Daubechies]]
+- **Is the edge of a melting ice cube smooth? It took until 2021 to show: almost always.** → [[Alessio Figalli]]
+- **How do you solve an equation that makes no sense? Blur it, solve it, then remove the blur.** → [[Martin Hairer]]
 
 ---
 

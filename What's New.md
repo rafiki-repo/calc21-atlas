@@ -1,12 +1,20 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-27
+- **Waves with an off switch.** New [[People]] note: [[Ingrid Daubechies]]. In the 1980s she built short wavelets that catch the edges Fourier's endless sines miss. They went into JPEG 2000 and FBI fingerprint files, and in 2026 brought her two more prizes. Compress eight pixels down to two numbers yourself.
+- **Is melting ice smooth?** New note: [[Alessio Figalli]]. He didn't know how to differentiate when he started university; later he helped show that the edge of melting ice is smooth at almost every instant. Also: the cheapest way to move dirt.
+- **The equation that made no sense.** New note: [[Martin Hairer]]. How he rescued a 1986 physics equation by blurring it, and where he stands (several places) in the AI argument.
+- **Two more to try.** [[International Mathematics Competition]] adds an average that forgets where it started and a bow tie that beats a triangle.
+- **Seven good habits, rarely seen.** [[Leaving STEM After Calculus]] adds a survey of 223 math departments: at PhD universities, 35% had any active-learning calculus sections.
+- **Also:** [[Proof in the Age of AI]] adds two philosophers' case that the Riemann proof is one "in name only," and Hairer's advice on crediting AI. The [[Glossary]] adds *free boundary*, *optimal transport*, and *wavelet*. New Trail 29 in [[Rabbit Holes]], "Taming the jagged."
 
 ## 2026-12-26
 - **Does this sum ever settle?** New [[Open Problems]] note: [[Flint Hills Series]]. Add up 1/(*n*³ sin² *n*) and one term, *n* = 355, supplies about 80% of the total so far. Whether a worse spike is waiting depends on how closely fractions can imitate π. OpenAI claims the answer (it converges); not peer reviewed. Includes a calculator check.
