@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Calc21 Atlas
@@ -126,6 +126,10 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **How do you store a photo in a handful of numbers? With waves that know when to stop.** → [[Ingrid Daubechies]]
 - **Is the edge of a melting ice cube smooth? It took until 2021 to show: almost always.** → [[Alessio Figalli]]
 - **How do you solve an equation that makes no sense? Blur it, solve it, then remove the blur.** → [[Martin Hairer]]
+- **Your café table wobbles. Which theorem fixes it, no napkin required?** → [[Wobbly Table]]
+- **Eighteen students passed, and the testers doubted fourteen. What did the movie leave out?** → [[Jaime Escalante]]
+- **Which calculus textbook paid for a mansion with a concert hall?** → [[James Stewart]]
+- **Who explains 700-year-old infinite series to nearly a million subscribers?** → [[Burkard Polster]]
 
 ---
 

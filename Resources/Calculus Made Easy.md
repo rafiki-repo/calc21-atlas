@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-11-19
+updated: 2026-12-28
 last_checked: 2026-11-19
 cost: free (public domain in the US)
 tags: [books, classic, self-study, culture]
@@ -35,4 +35,5 @@ sources: [calculusmadeeasy.org, en.wikipedia.org]
 - [[Nonstandard Analysis]]: Thompson's "little bits", made rigorous 50 years later
 - [[Grant Sanderson]]: a 21st-century take on the same promise
 - [[Maria Gaetana Agnesi]]: a readable calculus textbook from 1748
+- [[Burkard Polster]]: a 2022 Mathologer video built on this book
 - [[Resources]]

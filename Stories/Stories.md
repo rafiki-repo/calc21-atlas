@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Stories
@@ -33,5 +33,6 @@ The history, feuds, and turning points behind calculus. Back to [[Home]].
 
 ## Calculus in culture
 - [[Tolstoy and the Calculus of History]] — *War and Peace* pauses to ask historians to integrate
+- [[Jaime Escalante]] — the real story behind the 1988 film *Stand and Deliver*, which squeezed ten years into one
 
 *(Future: Ibn al-Haytham's paraboloid; more 19th-century "monsters"; other 18th-century expositors.)*

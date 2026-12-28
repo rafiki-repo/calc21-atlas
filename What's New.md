@@ -1,12 +1,20 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-28
+- **Turn the table.** New [[Puzzles]] note: [[Wobbly Table]]. A rocking café table can be steadied by turning it, thanks to the intermediate value theorem. Includes a four-line proof to try, and the fine print (tiles and short legs spoil it).
+- **Ten years, not one.** New [[People]] note: [[Jaime Escalante]]. The real numbers behind *Stand and Deliver*: 2 passes in 1979, 85 in 1987, 11 in 1996. What built the program, and why accounts of its decline differ.
+- **The house that calculus built.** New note: [[James Stewart]]. The violinist whose 1987 textbook became the standard, plus what "early transcendentals" on the cover means.
+- **Mathologer.** New note: [[Burkard Polster]], with a short guide to the calculus on his channel.
+- **What would the fluid be doing?** [[Navier-Stokes Smoothness Problem]] adds a reading of OpenAI's blow-up by three fluid dynamicists: a force engineered to fit the flow, and still no independent human validation.
+- **Also:** [[Free Calculus Textbooks]] adds *Discover Calculus*, a CC BY text that opens by asking what "close" means. The [[Glossary]] adds *early transcendentals* and *Lipschitz continuous*. Two new trails in [[Rabbit Holes]]: "Theorems in the furniture" and "Who made calculus class?"
 
 ## 2026-12-27
 - **Waves with an off switch.** New [[People]] note: [[Ingrid Daubechies]]. In the 1980s she built short wavelets that catch the edges Fourier's endless sines miss. They went into JPEG 2000 and FBI fingerprint files, and in 2026 brought her two more prizes. Compress eight pixels down to two numbers yourself.

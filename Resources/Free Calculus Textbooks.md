@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-12-19
+updated: 2026-12-28
 last_checked: 2026-11-13
 cost: free online; optional paid print
 tags: [textbooks, oer, open-source]
@@ -33,13 +33,14 @@ sources: [openstax.org, activecalculus.org, personal.math.ubc.ca, scholarworks.s
 - **[CLP Calculus](https://personal.math.ubc.ca/~CLP/)** (UBC): four volumes (differential, integral, multivariable, vector) plus problem books, by Joel Feldman, Andrew Rechnitzer, and Elyse Yeager. Written around 2015-2018 because textbook prices kept rising. Free PDF and web versions; CC BY-NC-SA 4.0 source files (checked 2026-11-25).
 - **[Calculus in Context: The Five College Calculus Project](https://scholarworks.smith.edu/textbooks/11)** by James Callahan, Kenneth Hoffman, David Cox, Donal O'Shea, Harriet Pollatsek, and Lester Senechal (Smith, Hampshire, Amherst, and Mount Holyoke). A reform text from 1995 that puts **differential equations first**: chapter 1 models the spread of a disease and solves it numerically, and the derivative arrives later by zooming in on graphs until they look straight. Free PDFs, instructor handbook, solution manual, and LaTeX source under CC BY-SA 4.0 (checked 2026-12-07). Its 1990s computer programs are in QBasic.
 - **[Whitman Calculus](https://open.umn.edu/opentextbooks/textbooks/whitman-calculus)** by David Guichard (Whitman College, 2010): a compact single-variable text (about 318 pages in the version reviewed), from analytic geometry to series. Reviewers on the Open Textbook Library praise the conversational writing and editable TeX source, and note fewer exercises and figures than commercial books. CC BY-NC-SA (checked 2026-12-19).
+- **[Discover Calculus](https://math.libretexts.org/Courses/Moraine_Valley_Community_College/Discover_Calculus)** by Peter Keep (Moraine Valley Community College, Illinois): two semesters, limits through polar curves, built around activities. The first asks which everyday things count as "close," then turns the answer into a limit. Keep won an Illinois Open Educator Award for it, [reported in Dec 2026](https://southwestregionalpublishing.com/2026/12/16/moraine-valley-math-professor-librarian-win-statewide-awards-for-free-course-materials/). CC BY 4.0, the most permissive license on this page; read online (checked 2026-12-28).
 - **Strang's own *Calculus*** (3rd ed., first printed 1991): one volume, single variable through vector calculus, as a PDF on MIT OpenCourseWare. See [[Gilbert Strang]] (checked 2026-11-22).
 
 Not a textbook, but often used like one: [[Pauls Online Notes|Paul's Online Notes]], free and detailed, though copyrighted rather than openly licensed.
 
 ## Good for / not good for
 
-- **Good for:** self-learners, courses that avoid textbook costs, and instructors who want to adapt material (Active Calculus' license is the more permissive of the two).
+- **Good for:** self-learners, courses that avoid textbook costs, and instructors who want to adapt material (of the two main picks, Active Calculus has the more permissive license).
 - **Not good for:** anyone wanting a single integrated video course. For that, see [[MIT OCW Single Variable Calculus]].
 
 ## Access
@@ -54,4 +55,5 @@ Not a textbook, but often used like one: [[Pauls Online Notes|Paul's Online Note
 - [[Calculus with Code]]: free texts that add a programming language
 - [[Widening Access to Calculus]]: other efforts to lower the barriers
 - [[SIR Epidemic Model]]: the model *Calculus in Context* opens with
+- [[James Stewart]]: the commercial standard these books compete with
 - [[Resources]]

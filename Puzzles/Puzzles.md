@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # Puzzles
@@ -20,6 +20,7 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 - [[Snowplow Problem]]: 2 miles, then 1 mile; when did the snow start? (Answer: the golden ratio decides)
 - [[Brachistochrone]]: the fastest slide between two points is not the straight one (a 1696 dare to Europe)
 - [[Pursuit Curves]]: four mice chase each other round a square, spiral forever, and run exactly one side
+- [[Wobbly Table]]: turn it instead of wedging it; the intermediate value theorem does the rest
 
 ## Tricks of the trade
 

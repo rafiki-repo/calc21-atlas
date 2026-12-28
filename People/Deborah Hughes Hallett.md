@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-16
+updated: 2026-12-28
 last_checked: 2026-12-16
 tags: [educator, author, calculus-reform, textbooks, education]
 sources: [archive.math.arizona.edu, en.wikipedia.org, profiles.arizona.edu, sites.math.duke.edu, chronicle.com (1997, via a UW-Madison copy), savvas.com]
@@ -45,4 +45,5 @@ Cambridge BA (1966), Harvard MA (1976). Harvard from 1975, Professor of the Prac
 - [[David Bressoud]]: a later reformer who studied what actually happens in college Calculus I
 - [[Active Learning in Calculus]]: the 2023 randomized trial that revisited the same argument with data
 - [[AP Calculus]]: where reform ideas ended up for most students
+- [[James Stewart]]: the rival textbook that became the standard
 - [[People]]

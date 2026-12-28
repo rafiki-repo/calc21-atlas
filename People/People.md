@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # People
@@ -64,6 +64,9 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[David Bressoud]]: Macalester mathematician and former MAA president; led national studies of college calculus and wrote *Calculus Reordered* (2019)
 - [[Deborah Hughes Hallett]]: co-founded the Harvard Calculus Consortium; her 1994 reform textbook sat at the center of the 1990s calculus wars (2022 AMS teaching-impact award)
 - [[Robert Ghrist]]: Penn applied topologist who draws and animates his own calculus: an early Coursera course and the Calculus BLUE video texts
+- [[Burkard Polster]]: Monash geometer behind the Mathologer channel; visual proofs, forgotten history, and a theorem about wobbly tables
 
-### Explainers from the past
+### Teachers and explainers from the past
+- [[Jaime Escalante]] (1930-2010): built the East Los Angeles AP Calculus program behind the film *Stand and Deliver*
+- [[James Stewart]] (1941-2014): McMaster mathematician and violinist whose 1987 *Calculus* became the standard textbook, and paid for a house named after the integral
 - Silvanus P. Thompson (1851-1916): physicist and author of the 1910 classic [[Calculus Made Easy]]

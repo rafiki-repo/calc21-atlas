@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Rabbit Holes
@@ -299,7 +299,25 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[Martin Hairer]]: jagged surfaces, and a Taylor series built out of noise
 6. [[Calculus on Fractals]]: and shapes that are jagged all the way down
 
+## Trail 30: Theorems in the furniture
+
+1. [[Wobbly Table]]: turn it until it stands still, guaranteed by a first-year theorem
+2. [[Inscribed Square Problem]]: the same quarter turn, chasing squares on a curve
+3. [[Block Stacking Problem]]: how far books can lean off that table
+4. [[Moving Sofa Problem]]: the largest sofa that gets round the corner
+5. [[Euler Buckling]]: when a table leg would bow
+6. [[PID Controller]]: and the thermostat on the wall
+
+## Trail 31: Who made calculus class?
+
+1. [[Maria Gaetana Agnesi]]: one readable course, 1748
+2. [[Calculus Made Easy]]: one cheeky physicist, 1910
+3. [[James Stewart]]: the 1987 textbook that became the default
+4. [[Deborah Hughes Hallett]]: the 1994 textbook that tried to change it
+5. [[Jaime Escalante]]: the teacher who showed who could pass
+6. [[Free Calculus Textbooks]]: and the books that cost nothing
+
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Martin Hairer]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Martin Hairer]], [[Burkard Polster]]; see also Trails 12 and 17)
 - **The rigor revolution, part 2:** [[Riemann and the Integral]], Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-27
+updated: 2026-12-28
 sources: unverified-seed
 ---
 
@@ -105,6 +105,9 @@ A number of the form *a* + *bε*, where *ε* is not zero but *ε*² is. Put *a* 
 
 ## E
 
+### Early transcendentals
+A textbook ordering that introduces *e*ˣ and ln *x* near the start, before integrals. "Late transcendentals" books wait, so that ln *x* can be defined as the area under 1/*t* from 1 to *x*. See [[James Stewart]].
+
 ### Effect size
 How big a difference a treatment makes, often given in **standard deviations** so studies on different scales can be compared. For example, an effect of −0.37 SD on grades means the average student with the treatment landed about a third of a standard deviation below the average student without it. See [[AI Tutors in Math Class]].
 
@@ -192,7 +195,7 @@ A quantity smaller than any positive number but not zero. Central to early calcu
 The accumulated total of a changing quantity; the area under a curve. Which functions have one? See [[Riemann and the Integral]]. The *definite* integral gives a number; the *indefinite* integral gives a family of antiderivatives.
 
 ### Intermediate value theorem
-If a continuous function takes two values, it takes every value in between. So a continuous curve that starts below the axis and ends above it must cross it. First proved by Bolzano in 1817; see [[Cauchy and Bolzano]].
+If a continuous function takes two values, it takes every value in between. So a continuous curve that starts below the axis and ends above it must cross it. First proved by Bolzano in 1817; see [[Cauchy and Bolzano]]. It also steadies a [[Wobbly Table]].
 
 ### Invariant subspace
 A collection of vectors, closed under adding and scaling, that a linear map never pushes vectors out of. The line through an eigenvector is the simplest example. See [[Invariant Subspace Problem]].
@@ -227,6 +230,9 @@ The value a function approaches as its input approaches some point. The idea tha
 
 ### Limit cycle
 A closed loop that nearby solutions of a system of [[#Differential equation|differential equations]] spiral into, or away from. The mathematical picture of a self-sustaining rhythm. See [[Hilbert Sixteenth Problem]].
+
+### Lipschitz continuous
+Continuous with a speed limit: the line joining any two points on the graph is never steeper than some fixed number. Every such function is continuous, but not the other way round (√*x* gets too steep near 0). See [[Wobbly Table]].
 
 ### Local linearity
 Zoom in far enough on a differentiable function's graph and it looks like a straight line: its [[#Tangent line|tangent line]]. The derivative is the slope of that line. Some courses, such as the free *Calculus in Context*, introduce the derivative this way. See [[Free Calculus Textbooks]].

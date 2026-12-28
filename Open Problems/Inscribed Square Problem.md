@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-26
+updated: 2026-12-28
 last_checked: 2026-12-26
 aliases: ["Square peg problem", "Toeplitz conjecture"]
 tags: [geometry, curves, continuity, integrals, limits]
@@ -57,4 +57,5 @@ The squares might **shrink to a point** on the way. Then the limit gives you fou
 - [[Weierstrass Function]]: the kind of roughness that causes the trouble
 - [[Space-Filling Curves]]: how strange "merely continuous" can get
 - [[Kakeya Conjecture]]: turn a needle instead of fitting a square
+- [[Wobbly Table]]: Emch's quarter-turn idea, put to work in a café
 - [[Open Problems]]

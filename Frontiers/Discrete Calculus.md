@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-12-23
+updated: 2026-12-28
 last_checked: 2026-11-25
 tags: [strange-calculi, discrete-calculus, finite-differences, sums]
 sources: [parabola.unsw.edu.au, cs.purdue.edu]
@@ -56,4 +56,5 @@ which obeys **Δ*x*⁽ⁿ⁾ = *n* *x*⁽ⁿ⁻¹⁾**, exactly like the power r
 - [[p-adic Calculus]]: where repeated differences rebuild every continuous function
 - [[Fractional Calculus]]: another way to bend the rules, with derivatives of order ½
 - [[Basel Problem]]: a sum that discrete tricks *can't* close, which needs π
+- [[Burkard Polster]]: his Mathologer channel has a 47-minute video on this calculus
 - [[Frontiers]]
