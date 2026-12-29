@@ -1,12 +1,19 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-29
+- **Penalized for a class that wasn't offered.** New [[Education]] note: [[Calculus and College Admissions]]. In a 2026 experiment, 292 admissions officers were 16 points less likely to admit an engineering applicant without calculus, even when the school didn't teach it. The gap was half as big among those who read the school profile longest.
+- **70% to 55%.** New note: [[Arriving Without Calculus]]. Fewer University of California students arrive having taken calculus, and UC San Diego now teaches some of them grade-school math. Four suspects, and a catch for each.
+- **"Not yet" instead of F.** New note: [[Mastery Grading]]. Swap averages for a checklist with retries: students got calmer, and exam scores mostly didn't move.
+- **Newton, the play.** New [[Stories]] note: [[Calculus on Stage]]. The chemist behind the Pill wrote a drama about Newton's rigged 1712 committee. Includes the derivative explained by apple, and a small puzzle.
+- **Also:** [[Straight Into Calculus]] adds the numbers from the study behind California's rule, and why they don't settle the fight. The [[Glossary]] adds *mastery grading*. New Trail 32 in [[Rabbit Holes]], "Who gets to take calculus?"
 
 ## 2026-12-28
 - **Turn the table.** New [[Puzzles]] note: [[Wobbly Table]]. A rocking café table can be steadied by turning it, thanks to the intermediate value theorem. Includes a four-line proof to try, and the fine print (tiles and short legs spoil it).

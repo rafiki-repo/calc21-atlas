@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-25
+updated: 2026-12-29
 last_checked: 2026-12-25
 tags: [culture, literature, history, integral, infinitesimals]
 sources: ["marxists.org (War and Peace, Book 11 ch. 1; Second Epilogue ch. 11, Maude translation)", "Ahearn, American Mathematical Monthly 112 (2005), copy at math.mcgill.ca", "arXiv math/0110197 (Vitányi 2001)", "mathtourist.blogspot.com (Ivars Peterson)"]
@@ -52,5 +52,6 @@ In plain terms: Napoleon is not the integral. Everyone is.
 
 - [[Marx and the Derivative]]: another famous 19th-century writer with firm views on the infinitely small
 - [[Riemann and the Integral]]: what "finding the sum" had come to mean in the same decade
+- [[Calculus on Stage]]: Newton and Leibniz as theatre
 - [[Weather Forecasting]]: a place where adding up small pieces really does predict something
 - [[Stories]]

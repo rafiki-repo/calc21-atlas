@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-28
+updated: 2026-12-29
 sources: unverified-seed
 ---
 
@@ -241,6 +241,9 @@ Zoom in far enough on a differentiable function's graph and it looks like a stra
 A spiral that crosses every line from its centre at the same angle, so it looks the same at every magnification. In polar coordinates, *r* = *ae*^(*bθ*). It is the path of the chasing mice in [[Pursuit Curves]].
 
 ## M
+
+### Mastery grading
+Grading by a checklist of skills, each marked done or not yet, with retries allowed, instead of averaging points. See [[Mastery Grading]].
 
 ### Mean value theorem
 If a function is continuous on a closed interval and differentiable inside it, then at some point its instantaneous slope equals its average slope over the whole interval. Drive 120 km in 2 hours, and at some moment the speedometer read exactly 60 km/h. It links what a derivative says at one point to what a function does overall.

@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-07
+updated: 2026-12-29
 last_checked: 2026-11-23
 tags: [access, courseware, tutoring, ai, ap-calculus]
 sources: [learnvia.org, everylearnereverywhere.org, uta.edu, news.mit.edu, blog.khanacademy.org, edpolicyinca.org]
@@ -37,6 +37,7 @@ A Policy Analysis for California Education (PACE) brief (Larson, Jackson, Reed, 
 
 - [[AP Calculus]]: the exam many of these projects prepare students for
 - [[Calculus or Statistics Debate]]: the argument over whether calculus should be the gateway at all, and whether statistics is taking its place
+- [[Calculus and College Admissions]]: what it costs an applicant when the school doesn't offer it
 - [[Straight Into Calculus]]: California community colleges now start STEM majors in calculus
 - [[Free Calculus Textbooks]]: the zero-cost reading list
 - [[Calculus and AI]]: why an AI tutor can be fluent and still wrong

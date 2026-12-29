@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-27
+updated: 2026-12-29
 last_checked: 2026-12-27
 tags: [persistence, stem, confidence, gender, calculus-i, maa, education-research]
 sources: [journals.plos.org, sci.sdsu.edu, jstor.org]
@@ -54,6 +54,7 @@ A San Diego State case study by members of the project team says it is rare to f
 ## Next stop
 
 - [[Active Learning in Calculus]]: a later randomized trial of one of the seven features
+- [[Mastery Grading]]: one attempt to take the fear out of the exam
 - [[Straight Into Calculus]]: California's experiment with *who* gets into Calculus I
 - [[Widening Access to Calculus]]: who reaches calculus at all
 - [[David Bressoud]]: the study's lead, and his case against rushing to calculus in high school

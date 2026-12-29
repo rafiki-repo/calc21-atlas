@@ -1,7 +1,7 @@
 ---
 type: story
 status: solid
-updated: 2026-12-24
+updated: 2026-12-29
 last_checked: 2026-11-16
 tags: [history, priority-dispute]
 sources: [mathshistory.st-andrews.ac.uk, "Knobloch 2012 (Documenta Mathematica)"]
@@ -41,6 +41,7 @@ Both built on earlier work (Barrow, [[Cavalieri and Fermat|Fermat, Cavalieri]], 
 
 ## Next stop
 
+- [[Calculus on Stage]]: the 1712 committee, turned into a play
 - [[LHopital and Bernoulli]]: a quieter credit story, settled by a contract
 - [[Berkeley and The Analyst]]: the 1734 attack on both men's infinitesimals
 - [[Fundamental Theorem of Calculus]]: the connection both of them used

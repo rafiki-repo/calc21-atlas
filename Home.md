@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Calc21 Atlas
@@ -130,6 +130,10 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Eighteen students passed, and the testers doubted fourteen. What did the movie leave out?** → [[Jaime Escalante]]
 - **Which calculus textbook paid for a mansion with a concert hall?** → [[James Stewart]]
 - **Who explains 700-year-old infinite series to nearly a million subscribers?** → [[Burkard Polster]]
+- **Your school doesn't offer calculus. Will a college hold that against you?** → [[Calculus and College Admissions]]
+- **Can you pass high school calculus and still need grade-school math?** → [[Arriving Without Calculus]]
+- **If you fail the chain rule in October and ace it in November, which one counts?** → [[Mastery Grading]]
+- **How do you explain the derivative with an apple and a stopwatch?** → [[Calculus on Stage]]
 
 ---
 

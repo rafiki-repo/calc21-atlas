@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Rabbit Holes
@@ -228,8 +228,9 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Active Learning in Calculus]]: the same argument 30 years later, now with a randomized trial
 4. [[Leaving STEM After Calculus]]: what the course does to confidence, and seven habits of departments that keep students
 5. [[David Bressoud]]: what if the order of topics is the problem?
-6. [[Straight Into Calculus]]: or skip precalculus altogether?
-7. [[Calculus or Statistics Debate]]: or skip calculus?
+6. [[Mastery Grading]]: or is it the averaging?
+7. [[Straight Into Calculus]]: or skip precalculus altogether?
+8. [[Calculus or Statistics Debate]]: or skip calculus?
 
 ## Trail 22: Word problems with a twist
 
@@ -279,7 +280,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 2. [[Tolstoy and the Calculus of History]]: a novelist, who wanted to integrate humanity
 3. [[Marx and the Derivative]]: a revolutionary, who wanted the infinitely small abolished
 4. [[Calculus Made Easy]]: a physicist, who wanted the fuss abolished
-5. [[Ben Orlin]]: a cartoonist, with 28 stories
+5. [[Calculus on Stage]]: a chemist, who put Newton on trial in a theatre
+6. [[Ben Orlin]]: a cartoonist, with 28 stories
 
 ## Trail 28: Easy to ask, hard to answer
 
@@ -316,6 +318,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Deborah Hughes Hallett]]: the 1994 textbook that tried to change it
 5. [[Jaime Escalante]]: the teacher who showed who could pass
 6. [[Free Calculus Textbooks]]: and the books that cost nothing
+
+## Trail 32: Who gets to take calculus?
+
+1. [[Widening Access to Calculus]]: many schools don't offer it
+2. [[Calculus and College Admissions]]: and applicants pay for that
+3. [[Arriving Without Calculus]]: so what happens when they arrive?
+4. [[Straight Into Calculus]]: one answer: start them in calculus anyway
+5. [[Leaving STEM After Calculus]]: getting in is not the same as staying
+6. [[Jaime Escalante]]: and one school that changed the odds
 
 ## Trails we want to build
 

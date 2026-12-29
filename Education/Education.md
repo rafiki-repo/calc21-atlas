@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Education
@@ -17,7 +17,10 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 - [[Active Learning in Calculus]]: a randomized trial of 811 students that compared group work with lectures, and its fine print
 - [[AI Tutors in Math Class]]: six randomized trials of chatbot tutors, including a 2026 university trial where grades went down, why practice gains don't always survive the test, and what's missing for calculus
 - [[Where Calculus Questions Went]]: new calculus questions on Math Stack Exchange, November by November from 2014 to 2026, and what the fall does and doesn't show
-- [[Straight Into Calculus]]: California's 2022 law that starts community college STEM majors in calculus with support on the side, the fight over the data, and the deadline now moved to 2028
+- [[Straight Into Calculus]]: California's 2022 law that starts community college STEM majors in calculus with support on the side, the fight over the data (with the study's own numbers), and the deadline now moved to 2028
+- [[Calculus and College Admissions]]: 292 admissions officers, fake engineering applicants, and a 16-point penalty for not taking a course the school never offered
+- [[Arriving Without Calculus]]: fewer University of California students arrive having taken calculus, one campus now teaches grade-school math, and four suspects
+- [[Mastery Grading]]: replacing averages with a checklist and retries; calmer students, similar exam scores
 - [[Leaving STEM After Calculus]]: a national MAA study found Calculus I lowers students' confidence, and women more often drop plans for Calculus II; plus seven habits of programs that bucked the trend
 - [[Calculus Misconceptions]]: "you never reach the limit," "a tangent touches once," and other well-documented wrong ideas, from 40 years of research
 - [[Calculus or Statistics Debate]]: is high school calculus the ticket to college? A Texas study, Caltech's 2023 rule change, and what is still unknown; UC's 2025 restatement of its math rules; California data on whether statistics is replacing calculus
