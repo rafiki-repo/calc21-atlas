@@ -1,12 +1,20 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-30
+- **Nobody will ever integrate this.** New [[Puzzles]] note: [[Integrals With No Formula]]. *e*^(*x*²) has no antiderivative you can write down, and Liouville showed how to prove it in the 1830s. Includes the proof, and two impossible integrals that add up to an easy one.
+- **AI's first calculus exam.** New [[Frontiers]] note: [[Machines That Integrate]]. In 1961 a program called SAINT solved 84 of 86 integrals. Its successor was named SIN. In 2019 a neural network claimed to beat Mathematica, and a critic read the fine print.
+- **Who marks the exam?** New [[Education]] note: [[AI Graders in Calculus]]. Three studies on real handwriting: usually close to the human score, sometimes harsh on a correct method the rubric forgot.
+- **A map of the Riemann proof.** [[Riemann Hypothesis]] adds a 39-page guide to how the computer proof is organized, and a study that finds its selected steps have older ancestors.
+- **How special is the force?** [[Navier-Stokes Smoothness Problem]] adds two preprints on what OpenAI's outside force can and cannot be.
+- **Also:** [[AI Tutors in Math Class]] adds a Texas pilot in the calculus track: higher scores, but students chose whether to use the AI. The [[Glossary]] adds *elementary function*. New Trail 33 in [[Rabbit Holes]], "The antiderivative hunt."
 
 ## 2026-12-29
 - **Penalized for a class that wasn't offered.** New [[Education]] note: [[Calculus and College Admissions]]. In a 2026 experiment, 292 admissions officers were 16 points less likely to admit an engineering applicant without calculus, even when the school didn't teach it. The gap was half as big among those who read the school profile longest.

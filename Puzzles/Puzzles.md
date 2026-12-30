@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 # Puzzles
@@ -14,6 +14,7 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 - [[Borwein Integrals]]: seven integrals equal π/2, the eighth misses by 10⁻¹¹
 - [[Sophomores Dream|Sophomore's Dream]]: ∫ x⁻ˣ from 0 to 1 equals 1 + 1/2² + 1/3³ + ..., and it's true
 - [[Gaussian Integral]]: no antiderivative, yet the area under the bell curve is exactly √π
+- [[Integrals With No Formula]]: why *e*^(*x*²) can't be integrated, and how anyone can be sure
 - [[Gabriels Horn|Gabriel's Horn]]: finite volume, infinite surface, and a 1640s argument about paint
 - [[Block Stacking Problem]]: books leaning off a table edge, the harmonic series, and a 2009 twist
 - [[Ant on a Rubber Rope]]: the rope outruns the ant 100,000 to one, and the ant still arrives

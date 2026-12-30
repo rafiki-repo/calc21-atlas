@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 
 # Frontiers
@@ -11,6 +11,7 @@ Newer and stranger corners: unusual versions of calculus, plus calculus meeting 
 ## Calculus meets AI
 
 - [[Calculus and AI]]: **start here.** Chatbots, proof checkers, and AI in research, all on one map
+- [[Machines That Integrate]]: from a 1961 program that nearly aced MIT's calculus finals to a neural network that read 80 million examples
 - [[Proof Assistants and Lean]]: software that checks every step of a proof
 - [[AI as Research Collaborator]]: AlphaEvolve, fluid blow-ups, and a contested mass release of proofs
 - [[Proof in the Age of AI]]: checked but not understood? Whose name goes on the paper? The community's arguments after the 2026 claims

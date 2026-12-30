@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-11-28
+updated: 2026-12-30
 last_checked: 2026-11-28
 tags: [integrals, multivariable, probability, history]
 sources: [kconrad.math.uconn.edu]
@@ -40,6 +40,7 @@ It is the normalizing constant of the **normal distribution**, the bell curve of
 
 ## Next stop
 
+- [[Integrals With No Formula]]: how anyone can *prove* there is no antiderivative
 - [[Feynman Integration Trick]]: Conrad's third and fourth proofs use it
 - [[Basel Problem]]: another place π turns up where nobody ordered it
 - [[Diffusion Models]]: Gaussian noise, put to work in AI image generators

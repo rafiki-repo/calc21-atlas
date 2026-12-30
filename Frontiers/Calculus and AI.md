@@ -1,8 +1,8 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-20
-last_checked: 2026-12-18
+updated: 2026-12-30
+last_checked: 2026-12-30
 tags: [ai, proof-assistants, lean, education]
 sources: [proceedings.mlr.press, theregister.com, arxiv.org, teorth.github.io, math-inc.github.io, deepmind.google, techcrunch.com]
 ---
@@ -31,6 +31,7 @@ The evidence is still thin and mostly from preprints or vendors, but some consis
 - **Hard integrals are still hard.** **IntegralBench** (arXiv preprint, Jul 2025) set nine models 317 graduate-level definite integrals from a textbook and integral competitions. The best, Qwen3-235B, got about **50%** numerically right (56% in exact form), with three tries per problem. Models have moved on since, so this is a baseline, not a verdict.
 - **Change the numbers, lose the answer.** **ASyMOB** (Shalyt, Elimelech, Kaminer, Technion; ICML 2026) takes about 100 seed problems in integration, limits, differential equations, and series and makes 35,368 variants by swapping in new constants and symbols that leave the math just as hard. Averaged over the models tested (2025 releases such as o4-mini and Gemini 2.5), success fell from **74.6%** on the originals to **46.8%** on the variants. Limits were easiest, integrals hardest. The authors read the drop as a sign of pattern memorization; the strongest models held up much better, and letting models run code helped the weaker ones. One integral was solved only when a model simplified it first and then handed it to a computer algebra system.
 - **As a tutor, not a solver.** Randomized trials of AI tutors exist for school math and physics, but not yet for college calculus. Results are mixed: big practice gains, small or no test gains. See [[AI Tutors in Math Class]].
+- **As a grader.** On handwritten calculus, AI scores usually land close to a human's, but not close enough for high-stakes exams without a person checking, one of three studies concludes. See [[AI Graders in Calculus]].
 
 **A useful distinction:** a fluent explanation is not the same as a checked one. That gap is why proof assistants (next row) attract so much interest. A first small step for everyday calculus: an Oct 2026 preprint describes a Lean tool that returns a derivative together with a machine-checked proof that it is right (see [[Proof Assistants and Lean]]).
 
@@ -40,6 +41,7 @@ The evidence is still thin and mostly from preprints or vendors, but some consis
 - [[AI as Research Collaborator]]: AlphaEvolve, a fallen conjecture, the contested Navier-Stokes claim, and the Riemann hypothesis claim
 - [[Terence Tao]]: a central figure in both analysis and AI-assisted math
 - [[AI Tutors in Math Class]]: what randomized trials say about chatbot tutors
+- [[Machines That Integrate]]: AI's first calculus exam, in 1961
 - [[Backpropagation and the Chain Rule]]: the calculus inside the machines
 - [[Where Calculus Questions Went]]: calculus questions on Math Stack Exchange fell from about 1,500 a month to 41
 

@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Rabbit Holes
@@ -48,6 +48,7 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 7. [[Terence Tao]] — the mathematician at the center of much of this
 8. [[AI Tutors in Math Class]] — and back in the classroom: do chatbot tutors teach?
 9. [[Where Calculus Questions Went]] — the Q&A site where calculus questions dropped from about 1,500 a month to 41
+10. [[AI Graders in Calculus]] — and who marks the exam?
 
 ## Trail 5: Calculus on a zero budget
 
@@ -327,6 +328,15 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Straight Into Calculus]]: one answer: start them in calculus anyway
 5. [[Leaving STEM After Calculus]]: getting in is not the same as staying
 6. [[Jaime Escalante]]: and one school that changed the odds
+
+## Trail 33: The antiderivative hunt
+
+1. [[Fundamental Theorem of Calculus]]: every continuous function has an antiderivative
+2. [[Integrals With No Formula]]: but some can't be written down, provably
+3. [[Gaussian Integral]]: the most famous of those, with an exact area anyway
+4. [[Machines That Integrate]]: how computers joined the hunt in 1961
+5. [[Graphing and Computer Algebra Tools]]: their descendants, free in your browser
+6. [[MIT Integration Bee]]: and the people who still do it by hand, for fun
 
 ## Trails we want to build
 

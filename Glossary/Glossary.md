@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-29
+updated: 2026-12-30
 sources: unverified-seed
 ---
 
@@ -116,6 +116,9 @@ A special value of a parameter at which an equation has a nonzero solution that 
 
 ### Elastica
 The curve a thin, springy rod takes when it is bent: Latin for a thin elastic strip. Jacob Bernoulli posed the problem in 1691, and Euler classified all nine shapes in 1744, getting the column-buckling load along the way. See [[Euler Buckling]].
+
+### Elementary function
+A function built from *x* and constants using arithmetic, roots, exponentials, logarithms, and trigonometric functions and their inverses, in any combination. The derivative of one is always another; the antiderivative often is not. See [[Integrals With No Formula]].
 
 ### Euler's constant
 The number γ ≈ 0.5772, the limit of (1 + 1/2 + ... + 1/n) − ln n. Nobody knows whether it is irrational. See [[Irrationality of Zeta Values]].

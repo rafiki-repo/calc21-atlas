@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-29
+updated: 2026-12-30
 last_checked: 2026-12-29
 tags: [grading, assessment, test-anxiety, calculus-i, calculus-ii]
 sources: [nemo.asee.org, digitalcommons.georgiasouthern.edu]
@@ -46,6 +46,7 @@ At the University of Virginia's engineering school, Calculus I became **26 learn
 
 ## Next stop
 
+- [[AI Graders in Calculus]]: or keep partial credit, and let a machine award it
 - [[Active Learning in Calculus]]: a change in teaching that *has* had a randomized trial
 - [[Leaving STEM After Calculus]]: why confidence is worth measuring
 - [[AI Tutors in Math Class]]: includes a trial where mastery-based progress and AI help worked best together

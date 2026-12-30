@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-11-25
+updated: 2026-12-30
 last_checked: 2026-11-25
 cost: mostly free; Wolfram|Alpha step-by-step is paid
 tags: [software, graphing, computer-algebra, cas, tools]
@@ -50,6 +50,7 @@ sources: [amplify.com, blog.desmos.com, apcentral.collegeboard.org, geogebra.org
 
 - [[CalcPlot3D]]: a free 3D plotter built specifically for Calc III
 - [[Calculus with Code]]: the do-it-yourself route, with Julia or Python
+- [[Machines That Integrate]]: where the "integrate" button came from
 - [[Calculus and AI]]: what happens when the "tool" is a chatbot instead of a CAS
 - [[AP Calculus]]: the exam that now ships with a calculator inside
 - [[Resources]]

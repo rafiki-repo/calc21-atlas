@@ -1,8 +1,8 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-25
-last_checked: 2026-12-25
+updated: 2026-12-30
+last_checked: 2026-12-30
 tags: [complex-analysis, number-theory, zeta-function, ai, lean, millennium-prize]
 sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconversation.com, leanprover-community.github.io, anthropic.com, math.uwaterloo.ca, claymath.org]
 ---
@@ -11,7 +11,7 @@ sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconver
 
 **Hook:** Since 1859, one question about where a single function equals zero has topped mathematics' wish list. In November 2026, a 17-million-line computer proof said "done." Humans are still reading it.
 
-**Status (as of 2026-12-25): claimed proof.** The Lean code has been certified by the people who maintain Lean and its main library, Mathlib. Mathematicians do not yet understand the argument, and there is no peer-reviewed paper.
+**Status (as of 2026-12-30): claimed proof.** The Lean code has been certified by the people who maintain Lean and its main library, Mathlib. The first human-written guides to the argument have appeared, but the field has not yet absorbed it, and there is no peer-reviewed paper.
 
 ## The question
 
@@ -37,11 +37,13 @@ sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconver
 - **Work in progress:** a human-readable guide for the zeta case, prepared "at the behest of" Michael Rubinstein (Waterloo) with AI models (working draft, Nov 21), still takes its central inequality from the Lean code rather than proving it on paper.
 - **The prize:** Clay's rules ask for publication in a qualifying outlet, **at least two years** of waiting, and "general acceptance" by mathematicians. So a decision cannot come soon.
 
-## December update (checked 2026-12-25)
+## December update (checked 2026-12-30)
 
 - **Clay speaks (Dec 23):** the Clay Mathematics Institute called the announcement "a moment of enormous historic significance." It added that the road to "the required state of rigorous human understanding will undoubtedly be arduous." No prize decision.
 - **A shorter proof:** Luke Sernau (Anthropic) published a rewrite in late November: about 300,000 lines in a readable edition, 76,000 in a compact one, down from 17 million. Its own README says no mathematician has read it through and no paper goes with it.
 - **People are reading it:** the *Riemann Proof Atlas*, a volunteer audit run by Ahmad Hassanat, splits the 300,000 lines into 803 pieces, each needing two approvals. By Dec 18, three were done, including the check that the formal statement says what it should.
+- **A map for humans (Dec 5):** William Banks posted a 39-page account of how the argument is organized. In his telling it is a squeeze. Build a lattice (a grid of points) out of special functions, and bound its spacing from above and from below. The main terms cancel, and what is left limits how unevenly the primes can fall. He notes that Lean certifies the argument but "does not reveal the ideas," and that the complete written versions run to several hundred pages. Preprint; it explains the proof rather than re-proving it.
+- **How new is it?** Leonidas Askianakis (Stanford) compared 58 selected steps with the older literature. All 58 used a technique already on record, and in 48 an earlier argument did the whole job. The novelty, on this reading, is in the assembly. Preprint; the 58 steps are a small, hand-picked sample.
 - **A second route:** on Dec 12 OpenAI posted its own claimed, Lean-backed proof of a broader statement, the *extended* Riemann hypothesis. [[Levent Alpoge|Alpöge]] had announced the same extension on Dec 7. Neither is peer reviewed. The row over how his was released is in [[Proof in the Age of AI]].
 
 ## The first week's reactions
@@ -63,6 +65,7 @@ sources: [quantamagazine.org, scientificamerican.com, sciencenews.org, theconver
 - ["Anthropic mathematician claims to prove Riemann hypothesis"](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/), *Scientific American*, Nov 20, 2026 (updated Nov 21)
 - [Clay's Millennium Prize update](https://www.claymath.org/news/), Dec 23, 2026
 - [Sernau's shorter Lean proof](https://github.com/lsernau/grh-lean) (company source) and the [Riemann Proof Atlas](https://arxiv.org/abs/2612.08225) audit (arXiv preprint, revised Dec 18, 2026)
+- [The Alpöge-Claude proof of the Riemann hypothesis](https://arxiv.org/abs/2612.09198), William D. Banks, arXiv preprint, Dec 5, 2026 (introduction and outline read), and [Recombining earlier mathematics in an AI-assisted proof](https://arxiv.org/abs/2612.00887), Leonidas Askianakis, arXiv preprint, Dec 1, 2026 (opening sections read)
 - [The 67.2% result](https://www.anthropic.com/research/riemann-zeta), Anthropic research post, Aug 10, 2026 (company source)
 - [Rubinstein's working guide](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper.pdf) (PDF draft; heavy going)
 - [Millennium Prize rules](https://www.claymath.org/millennium-problems/rules/), Clay Mathematics Institute

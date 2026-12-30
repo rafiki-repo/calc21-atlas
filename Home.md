@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Calc21 Atlas
@@ -134,6 +134,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Can you pass high school calculus and still need grade-school math?** → [[Arriving Without Calculus]]
 - **If you fail the chain rule in October and ace it in November, which one counts?** → [[Mastery Grading]]
 - **How do you explain the derivative with an apple and a stopwatch?** → [[Calculus on Stage]]
+- **Why can't anyone integrate *e*^(*x*²)? And how do you prove nobody ever will?** → [[Integrals With No Formula]]
+- **What did AI score on its first calculus exam, in 1961?** → [[Machines That Integrate]]
+- **Could an AI grade your handwritten calculus exam fairly?** → [[AI Graders in Calculus]]
 
 ---
 

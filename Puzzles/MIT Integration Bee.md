@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-11-27
+updated: 2026-12-30
 last_checked: 2026-11-27
 tags: [integration, competition, mit]
 sources: [math.mit.edu, en.wikipedia.org, mathematics.pitt.edu, ums.math.ufl.edu, sites.pitt.edu]
@@ -59,6 +59,7 @@ MIT's bee is the original. Wikipedia says it was started in **1981 by Andy Berno
 
 ## Next stop
 
+- [[Integrals With No Formula]]: the ones that will never be on the card
 - [[Feynman Integration Trick]]: the tool that cracks many bee integrals
 - [[Putnam Competition]]: the six-hour, proof-based big sibling
 - [[Basel Problem]]
