@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 last_checked: 2026-12-30
 tags: [ai, history, symbolic-integration, computer-algebra, neural-networks]
 sources: [st.llnl.gov, csail.mit.edu, arxiv.org, en.wikipedia.org]
@@ -52,6 +52,7 @@ His verdict: like the worst possible student, who has "looked at 80 million exam
 ## Next stop
 
 - [[Integrals With No Formula]]: the ones no machine will ever do
+- [[Integral Tables]]: the big books these programs replaced
 - [[Calculus and AI]]: how the newest machines are doing
 - [[MIT Integration Bee]]: the humans, still at it, live on stage
 - [[Graphing and Computer Algebra Tools]]: the free versions in your browser

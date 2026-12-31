@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # People
@@ -50,6 +50,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Alex Cohen]]: NYU harmonic analyst; as an MIT graduate student, proved the fractal uncertainty principle in all dimensions (*Annals of Mathematics*, 2025)
 - [[Semyon Dyatlov]]: MIT analyst linking chaotic paths and waves; the fractal uncertainty principle (2016); 2026 Bôcher and Doob Prizes
 - [[Ingrid Daubechies]]: Duke mathematician who built the wavelets behind JPEG 2000; 2026 World Laureates Foundation Prize
+- [[Luis Caffarelli]]: UT Austin analyst of free boundaries (melting ice, soap films on obstacles); 2023 Abel Prize
 - [[Alessio Figalli]]: ETH analyst of optimal transport and melting ice; 2018 Fields Medalist
 - [[Martin Hairer]]: EPFL and Imperial analyst who made sense of equations driven by noise (2014 Fields Medal), and a leading voice on AI in mathematics
 - Maria Colombo (EPFL): holds the chair of analysis, calculus of variations, and PDEs. With Dallas Albritton and Elia Brué she showed that Leray's weak solutions of the *forced* Navier-Stokes equations need not be unique (*Annals of Mathematics*, 2022). 2024 EMS Prize ([EPFL news](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize)). See [[Navier-Stokes Smoothness Problem]]

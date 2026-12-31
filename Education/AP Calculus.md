@@ -1,7 +1,7 @@
 ---
 type: topic
 status: draft
-updated: 2026-12-29
+updated: 2026-12-31
 last_checked: 2026-11-23
 tags: [ap-calculus, ap-precalculus, exams, high-school, college-board]
 sources: [apcentral.collegeboard.org, apstudents.collegeboard.org, allaccess.collegeboard.org, edweek.org]
@@ -58,5 +58,6 @@ Launched in **2023-24**, AP Precalculus is College Board's most popular course l
 - [[Calculus and College Admissions]]: how much not having it costs
 - [[Widening Access to Calculus]]: many students attend schools where AP Calculus is not on offer
 - [[Active Learning in Calculus]]: what a randomized trial found about how to teach the course
+- [[Calculus Around the World]]: how other countries fit it in
 - [[Jaime Escalante]]: the teacher who made this exam famous
 - [[Education]]

@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 sources: unverified-seed
 ---
 
@@ -120,6 +120,9 @@ The curve a thin, springy rod takes when it is bent: Latin for a thin elastic st
 ### Elementary function
 A function built from *x* and constants using arithmetic, roots, exponentials, logarithms, and trigonometric functions and their inverses, in any combination. The derivative of one is always another; the antiderivative often is not. See [[Integrals With No Formula]].
 
+### Error function (erf)
+erf(*x*) = (2/√π) ∫₀ˣ *e*^(−*t*²) d*t*: the area under a bell curve, scaled so that it approaches 1. A [[Glossary#Special function|special function]], given a name because the integral has no elementary formula. See [[Integrals With No Formula]].
+
 ### Euler's constant
 The number γ ≈ 0.5772, the limit of (1 + 1/2 + ... + 1/n) − ln n. Nobody knows whether it is irrational. See [[Irrationality of Zeta Values]].
 
@@ -153,7 +156,7 @@ Writing a periodic function as an infinite sum of sines and cosines. Whether tha
 A derivative of non-whole order, such as a half derivative: do it twice and you get the ordinary derivative. Unlike the ordinary kind, it depends on the function's whole history back to a starting point. See [[Fractional Calculus]].
 
 ### Free boundary
-An edge whose position is part of the unknown, such as the surface of melting ice: you solve for the temperature and for where the ice ends at the same time. See [[Alessio Figalli]].
+An edge whose position is part of the unknown, such as the surface of melting ice: you solve for the temperature and for where the ice ends at the same time. See [[Alessio Figalli]] and [[Luis Caffarelli]].
 
 ## G
 
@@ -265,6 +268,9 @@ Seeing one idea several ways: as a formula, a table of numbers, a graph, and (so
 ### Open educational resource (OER)
 Teaching material, such as a textbook, released under a license that lets anyone use, copy, and adapt it, often a Creative Commons license. "Free to read" is not the same thing: [[Pauls Online Notes|Paul's Online Notes]] is free but copyrighted. See [[Free Calculus Textbooks]].
 
+### Obstacle problem
+Find the shape of a stretched film or membrane that has to stay on one side of an obstacle. The hard part is the edge of the contact patch, a [[Glossary#Free boundary|free boundary]]. See [[Luis Caffarelli]].
+
 ### Operator
 A linear map between spaces of vectors or functions: the infinite-dimensional cousin of a matrix. Differentiation (*f* ↦ *f*′) and integration (*f* ↦ ∫₀ˣ *f*) are operators. See [[Invariant Subspace Problem]].
 
@@ -335,6 +341,9 @@ Informally: having derivatives of all orders, with no jumps or kinks. See [[Navi
 
 ### Soliton
 A solitary wave that keeps its shape as it travels, because the wave's tendency to spread out is exactly balanced by a nonlinear effect that pulls it together. Made famous by John Scott Russell, who chased one along a Scottish canal in 1834 (Giorgio Bidone had described one in Turin in 1826). The *soliton resolution* conjecture predicts that, for many wave equations, every solution eventually breaks up into solitons plus ripples that fade away. See [[Frank Merle]] and [[Glossary#Dispersive equation|dispersive equation]].
+
+### Special function
+A function that turns up often enough to earn a name and a page of formulas, usually because it can't be written with the ordinary ones: the error function, Bessel functions, the gamma function. See [[Integral Tables]].
 
 ### Stochastic differential equation (SDE)
 A differential equation with a random term added, so its solutions are random paths rather than single curves. See [[Stochastic Calculus]] and [[Diffusion Models]].

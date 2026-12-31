@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-12-07
+updated: 2026-12-31
 last_checked: 2026-12-07
 cost: free; no login
 aliases: [Paul's Online Notes, Paul's Online Math Notes]
@@ -39,5 +39,6 @@ sources: [tutorial.math.lamar.edu]
 
 - [[Free Calculus Textbooks]]: open-licensed books you can remix
 - [[MIT OCW Single Variable Calculus]]: video lectures to pair with written notes
+- [[Free Homework Systems]]: practice that marks itself
 - [[Trefor Bazett]]: free videos organized course by course
 - [[Resources]]

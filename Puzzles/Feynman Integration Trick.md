@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-11-28
+updated: 2026-12-31
 last_checked: 2026-11-15
 tags: [integration, techniques, feynman, leibniz]
 sources: [kconrad.math.uconn.edu]
@@ -30,7 +30,7 @@ In *Surely You're Joking, Mr. Feynman!*, Feynman says he learned the method from
 
 ## The fine print
 
-Swapping a derivative and an integral is not always allowed. The rule needs the integrand and its partial derivative to behave well (continuity, or domination for improper integrals). When those conditions fail, the method can give wrong answers. Keith Conrad's notes have a section of counterexamples.
+Swapping a derivative and an integral is not always allowed. The rule needs the integrand and its partial derivative to behave well (continuity, or domination for improper integrals). When those conditions fail, the method can give wrong answers. Keith Conrad's notes have a section of counterexamples. Even Cauchy slipped here, and his wrong answers sat in printed tables for well over a century: see [[Integral Tables]].
 
 ## Go deeper
 
@@ -41,5 +41,6 @@ Swapping a derivative and an integral is not always allowed. The rule needs the 
 - [[MIT Integration Bee]]: where tricks like this win trophies
 - [[Fundamental Theorem of Calculus]]: the derivative-integral relationship this trick exploits
 - [[Borwein Integrals]]: start from ∫ sin(x)/x = π/2, multiply in more sincs, and watch the pattern break
+- [[Integral Tables]]: what happened when Cauchy skipped the fine print
 - [[Gaussian Integral]]: ∫ e^(−x²) = √π, which this trick can also crack
 - [[Puzzles]]

@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 last_checked: 2026-12-30
 tags: [integrals, antiderivatives, impossibility, liouville, risch]
 sources: [virtualmath1.stanford.edu/~conrad, math.ucr.edu, arxiv.org, en.wikipedia.org]
@@ -59,7 +59,7 @@ No *R*, so no formula.
 | ∫ d*x*/ln *x* | Counting primes: the "logarithmic integral" |
 | ∫ d*x*/√(cubic or quartic with no repeated root) | Elliptic integrals, which arise from the arc length of an ellipse |
 
-The usual fix is to give the answer a name. Ask a computer algebra system for the first two and it replies **erf** and **li**: not elementary, but well-tabulated functions.
+The usual fix is to give the answer a name. Ask a computer algebra system for the first two and it replies **erf** and **li**: not elementary, but well-tabulated functions (see [[Integral Tables]]).
 
 ## Can a machine decide?
 

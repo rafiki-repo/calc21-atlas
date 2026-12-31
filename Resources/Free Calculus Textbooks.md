@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-12-28
+updated: 2026-12-31
 last_checked: 2026-11-13
 cost: free online; optional paid print
 tags: [textbooks, oer, open-source]
@@ -52,6 +52,8 @@ Not a textbook, but often used like one: [[Pauls Online Notes|Paul's Online Note
 
 - [[MIT OCW Single Variable Calculus]]: lectures to pair with a free text
 - [[CalcPlot3D]]: for when Volume 3 goes three-dimensional
+- [[Free Books After Calculus]]: what to read when you finish
+- [[Free Homework Systems]]: exercises that mark themselves
 - [[Calculus with Code]]: free texts that add a programming language
 - [[Widening Access to Calculus]]: other efforts to lower the barriers
 - [[SIR Epidemic Model]]: the model *Calculus in Context* opens with

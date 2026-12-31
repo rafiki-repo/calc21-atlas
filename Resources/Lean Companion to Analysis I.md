@@ -1,7 +1,7 @@
 ---
 type: resource
 status: draft
-updated: 2026-11-13
+updated: 2026-12-31
 last_checked: 2026-11-13
 cost: free (textbook itself is sold separately)
 tags: [lean, analysis, textbook, proof-assistants]
@@ -31,4 +31,5 @@ sources: [teorth.github.io]
 
 - [[Proof Assistants and Lean]]
 - [[Fundamental Theorem of Calculus]]
+- [[Free Books After Calculus]]: analysis texts with no software required
 - [[Resources]]

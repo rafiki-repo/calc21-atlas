@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-27
+updated: 2026-12-31
 last_checked: 2026-12-27
 tags: [researcher, calculus-of-variations, optimal-transport, pde, free-boundary, fields-medal]
 sources: [quantamagazine.org, mathunion.org, arxiv.org, memoir.icrea.cat, ethz.ch, en.wikipedia.org]
@@ -15,7 +15,7 @@ sources: [quantamagazine.org, mathunion.org, arxiv.org, memoir.icrea.cat, ethz.c
 
 - **Moving dirt, optimally.** In the 18th century Gaspard Monge asked for the cheapest way to move soil from where it is to where it is needed. That is **[[Glossary#Optimal transport|optimal transport]]**, and it doubles as a way to compare shapes: how much work turns one into the other? Figalli's 2018 Fields Medal was for contributions to this theory and its uses in PDEs, geometry, and probability.
 - **Why a nudged crystal stays a crystal.** Soap bubbles and crystals settle into shapes of least energy. With Francesco Maggi and Aldo Pratelli (published 2010) he showed how far such a shape can stray when you add a little energy, with a bound that can't be improved. The proof transports one shape onto the other.
-- **Melting ice.** The **Stefan problem** (Josef Stefan, 1889) models ice melting in water: heat flows, and the edge of the ice moves. That edge is a **[[Glossary#Free boundary|free boundary]]**, an unknown you solve for. An hourglass of ice pinches into sharp points as it breaks, so perfect smoothness is false. In 1977 Luis Caffarelli described what those points look like up close, but not how common they are. Figalli, Xavier Ros-Oton, and Joaquim Serra showed that they are rare: in 3D, the edge is smooth at almost every instant (*Journal of the AMS*, 2024).
+- **Melting ice.** The **Stefan problem** (Josef Stefan, 1889) models ice melting in water: heat flows, and the edge of the ice moves. That edge is a **[[Glossary#Free boundary|free boundary]]**, an unknown you solve for. An hourglass of ice pinches into sharp points as it breaks, so perfect smoothness is false. In 1977 [[Luis Caffarelli]] described what those points look like up close, but not how common they are. Figalli, Xavier Ros-Oton, and Joaquim Serra showed that they are rare: in 3D, the edge is smooth at almost every instant (*Journal of the AMS*, 2024).
 - **Only a ball will do.** Serrin's theorem says that if a certain equation can be solved on a shape with the same slope all along its edge, the shape is a ball. The proof needed a smooth edge. Figalli and Yi Ru-Ya Zhang extended it to shapes with corners and rougher edges (*Journal of the European Mathematical Society*, 2025), and other teams have since posted different proofs.
 
 ## On AI
@@ -37,6 +37,7 @@ Born in Rome, 1984. A classics high school, then the Math Olympiad, then the Scu
 
 ## Next stop
 
+- [[Luis Caffarelli]]: the 1977 work this built on
 - [[Cristiana De Filippis]]: the same question, "is it smooth?", for uneven materials
 - [[Brachistochrone]]: the 1696 dare that started the search for best shapes
 - [[Navier-Stokes Smoothness Problem]]: where the smoothness question is still contested

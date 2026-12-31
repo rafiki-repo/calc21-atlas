@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Calc21 Atlas
@@ -137,6 +137,11 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Why can't anyone integrate *e*^(*x*²)? And how do you prove nobody ever will?** → [[Integrals With No Formula]]
 - **What did AI score on its first calculus exam, in 1961?** → [[Machines That Integrate]]
 - **Could an AI grade your handwritten calculus exam fairly?** → [[AI Graders in Calculus]]
+- **Which mistake by Cauchy was reprinted for more than a century?** → [[Integral Tables]]
+- **You finished calculus. Now what? Five free books, three doors.** → [[Free Books After Calculus]]
+- **Whose calculus homework marks itself for free?** → [[Free Homework Systems]]
+- **Which country squeezes 26 calculus topics into one semester of high school?** → [[Calculus Around the World]]
+- **Where does a soap film let go of a ball? Nobody can write the edge down, but someone proved things about it.** → [[Luis Caffarelli]]
 
 ---
 

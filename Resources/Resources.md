@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # Resources
@@ -16,6 +16,7 @@ The best places to learn, explore, and compute. Back to [[Home]].
 - [[Pauls Online Notes|Paul's Online Notes]]: one Lamar University instructor's step-by-step notes for Calculus I-III and differential equations, with worked practice problems (free; copyrighted, not open-licensed)
 - [[Gilbert Strang]]'s *Calculus* (3rd ed.): a complete single- and multivariable text, free as PDF on MIT OpenCourseWare
 - Keisler's *Elementary Calculus: An Infinitesimal Approach*: first-year calculus done with infinitesimals instead of limits (free online). See [[Nonstandard Analysis]], which also lists Bryan Dawson's newer infinitesimal textbooks (commercial).
+- [[Free Books After Calculus]]: what to read next: differential equations, real analysis, and complex analysis, five free texts from the AIM approved list
 
 ## Books for general readers
 
@@ -40,6 +41,15 @@ The best places to learn, explore, and compute. Back to [[Home]].
 
 - [[Graphing and Computer Algebra Tools]]: Desmos, GeoGebra, SageMath, SymPy, and Wolfram|Alpha compared (mostly free)
 - [[Calculus with Code]]: free notes and lab manuals that teach calculus through Julia or Python (CSI, Lethbridge, Penn State), plus a new commercial book
+
+## Reference
+
+- [[Integral Tables]]: NIST's free Digital Library of Mathematical Functions, the giant Gradshteyn and Ryzhik (with its famous errors), and Rubi, a table that applies itself
+
+## Practice and homework
+
+- [[Free Homework Systems]]: WeBWorK, MyOpenMath, and Ohio State's Ximera compared, including which ones work without a teacher
+- [[Pauls Online Notes|Paul's Online Notes]]: practice problems with worked solutions
 
 ## Videos and channels
 

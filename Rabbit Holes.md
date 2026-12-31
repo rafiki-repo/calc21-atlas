@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Rabbit Holes
@@ -60,7 +60,8 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 6. [[CalcPlot3D]] — for when calculus goes 3D
 7. [[Graphing and Computer Algebra Tools]] — free graphing and algebra in a browser tab
 8. [[Calculus with Code]] — free notes that teach calculus with Julia or Python open beside you
-9. [[Widening Access to Calculus]] — who is trying to get calculus to more students
+9. [[Free Homework Systems]] — practice that marks itself, no access code to buy
+10. [[Widening Access to Calculus]] — who is trying to get calculus to more students
 
 ## Trail 6: Medal-winning analysis
 
@@ -187,12 +188,13 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 
 1. [[Weierstrass Function]]: the 1872 curve with no smoothness at all
 2. [[Cristiana De Filippis]]: a 2025 proof of exactly when smoothness is guaranteed
-3. [[Alessio Figalli]]: melting ice, where the answer is "almost always"
-4. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
-5. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
-6. [[Strong Cosmic Censorship]]: inside a black hole, continuous but too rough for Einstein's equations
-7. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
-8. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
+3. [[Luis Caffarelli]]: a soap film pressed on a ball, and the edge where it lets go
+4. [[Alessio Figalli]]: melting ice, where the answer is "almost always"
+5. [[Navier-Stokes Smoothness Problem]]: the million-dollar case nobody has settled
+6. [[Frank Merle]]: when smoothness does fail, the exact shape of the blow-up
+7. [[Strong Cosmic Censorship]]: inside a black hole, continuous but too rough for Einstein's equations
+8. [[Ching-Yao Lai]]: hunting the breakdowns with neural networks
+9. [[Physics-Informed Neural Networks]]: how a network is graded on obeying an equation
 
 ## Trail 18: The 18th century argues about calculus
 
@@ -334,11 +336,21 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 1. [[Fundamental Theorem of Calculus]]: every continuous function has an antiderivative
 2. [[Integrals With No Formula]]: but some can't be written down, provably
 3. [[Gaussian Integral]]: the most famous of those, with an exact area anyway
-4. [[Machines That Integrate]]: how computers joined the hunt in 1961
-5. [[Graphing and Computer Algebra Tools]]: their descendants, free in your browser
-6. [[MIT Integration Bee]]: and the people who still do it by hand, for fun
+4. [[Integral Tables]]: the big books of answers, and the errors in them
+5. [[Machines That Integrate]]: how computers joined the hunt in 1961
+6. [[Graphing and Computer Algebra Tools]]: their descendants, free in your browser
+7. [[MIT Integration Bee]]: and the people who still do it by hand, for fun
+
+## Trail 34: After the final exam
+
+1. [[Free Books After Calculus]]: three doors: use it, prove it, or go complex
+2. [[Weierstrass Function]]: the curve that shows why proof matters
+3. [[Riemann and the Integral]]: what "area" means when a function jumps everywhere
+4. [[Lean Companion to Analysis I]]: proofs with a computer as the marker
+5. [[SIR Epidemic Model]]: the other door: one differential equation, one epidemic
+6. [[Stochastic Calculus]]: and what comes after that, when the path is random
 
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Martin Hairer]], [[Burkard Polster]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Luis Caffarelli]], [[Martin Hairer]], [[Burkard Polster]]; see also Trails 12 and 17)
 - **The rigor revolution, part 2:** [[Riemann and the Integral]], Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

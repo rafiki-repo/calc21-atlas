@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Education
@@ -23,6 +23,7 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 - [[Arriving Without Calculus]]: fewer University of California students arrive having taken calculus, one campus now teaches grade-school math, and four suspects
 - [[Mastery Grading]]: replacing averages with a checklist and retries; calmer students, similar exam scores
 - [[Leaving STEM After Calculus]]: a national MAA study found Calculus I lowers students' confidence, and women more often drop plans for Calculus II; plus seven habits of programs that bucked the trend
+- [[Calculus Around the World]]: 31 topics, four countries, and who meets 9 of them or 26, plus snapshots from England and India
 - [[Calculus Misconceptions]]: "you never reach the limit," "a tangent touches once," and other well-documented wrong ideas, from 40 years of research
 - [[Calculus or Statistics Debate]]: is high school calculus the ticket to college? A Texas study, Caltech's 2023 rule change, and what is still unknown; UC's 2025 restatement of its math rules; California data on whether statistics is replacing calculus
 
@@ -30,6 +31,7 @@ How calculus is taught and learned, and what people argue about. Back to [[Home]
 
 - [[Calculus and AI#Where chatbots stumble]]: what studies say about AI as a calculus solver and tutor, and where it goes wrong
 - [[Free Calculus Textbooks]]: open textbooks that many courses use
+- [[Free Homework Systems]]: open-source homework that marks itself
 - [[Deborah Hughes Hallett]]: the 1990s calculus reform fight, the Rule of Three (and Four), and what stuck
 - [[Jaime Escalante]]: how one Los Angeles high school built a large AP Calculus program, and lost it
 - [[James Stewart]]: the textbook that became the default

@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 last_checked: 2026-12-28
 tags: [pde, millennium-prize, ai]
 sources: [claymath.org, quantamagazine.org, sciencenews.org, scientificamerican.com, arxiv.org, terrytao.wordpress.com, github.com]
@@ -32,6 +32,8 @@ The Navier-Stokes equations model fluid motion. In three dimensions, can a smoot
 **Earlier AI work (not a solution):** In Sep 2025, a Google DeepMind-led team including [[Tristan Buckmaster]] and [[Javier Gomez-Serrano|Javier Gómez-Serrano]] found *unstable* blow-up candidates in related fluid equations (arXiv 2509.14185). See [[AI as Research Collaborator]].
 
 **A related crack (refereed):** Dallas Albritton, Elia Brué, and Maria Colombo showed that with a specially built outside force, two different Leray weak solutions can start from the same (zero) initial state, so that classical class of solutions is not always unique (arXiv 2112.03116; *Annals of Mathematics*, 2022). It says nothing about blow-up of smooth solutions, but it shows limits of the standard "weak" framework. Colombo is listed on the [[People]] hub.
+
+**How bad could it be? (refereed, 1982):** [[Luis Caffarelli]], Robert Kohn, and Louis Nirenberg showed that for a well-behaved ("suitable") class of solutions, any singular points in space and time are too rare to form even a curve ([Abel Prize citation](https://abelprize.no/node/351)). It limits a breakdown; it doesn't rule one out.
 
 **Related but different:** [[Hilbert Sixth Problem]] asks where these equations *come from* (colliding particles), not whether their solutions stay smooth.
 

@@ -1,12 +1,20 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2026-12-31
+- **The big book of answers.** New [[Resources]] note: [[Integral Tables]]. A 1938 jobs program that hired 450 clerks to compute by hand, a slip by Cauchy that went uncaught for about 185 years, and a printed misprint to test yourself on.
+- **Now what?** New note: [[Free Books After Calculus]]. Five free, vetted textbooks for differential equations, real analysis, and complex analysis.
+- **Homework that marks itself.** New note: [[Free Homework Systems]]. WeBWorK, MyOpenMath, and Ximera, and which ones let you in without a teacher.
+- **26 topics in one semester.** New [[Education]] note: [[Calculus Around the World]]. What the Philippines, New Zealand, Ireland, and South Africa each plan to teach, plus snapshots of England and India.
+- **Where the film lets go.** New [[People]] note: [[Luis Caffarelli]]. The 2023 Abel laureate who pinned down edges nobody can write a formula for. [[Navier-Stokes Smoothness Problem]] adds his 1982 result on how rare any breakdown must be.
+- **Also:** The [[Glossary]] adds *error function*, *obstacle problem*, and *special function*. New Trail 34 in [[Rabbit Holes]], "After the final exam."
 
 ## 2026-12-30
 - **Nobody will ever integrate this.** New [[Puzzles]] note: [[Integrals With No Formula]]. *e*^(*x*²) has no antiderivative you can write down, and Liouville showed how to prove it in the 1830s. Includes the proof, and two impossible integrals that add up to an easy one.
