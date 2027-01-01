@@ -1,8 +1,8 @@
 ---
 type: map
 status: draft
-updated: 2026-12-27
-last_checked: 2026-12-27
+updated: 2027-01-01
+last_checked: 2027-01-01
 tags: [research, prizes, analysis, pde]
 sources: [github.com/anthropics/formal-math, chinadailyhk.com, euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
 ---
@@ -17,6 +17,8 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 
 | Result | Who | Status | Atlas note |
 |---|---|---|---|
+| A short new proof of the key estimate behind Carleson's theorem (Fourier series converge almost everywhere) | Anastasios Fragkos, Ben Krause | Preprint (Dec 27, 2026); the authors credit ChatGPT with help on one step | [[Do Fourier Series Converge]] |
+| Erdős similarity conjecture for Cantor sets and other perfect sets; geometric sequences such as 1/2, 1/4, 1/8, ... | Alexia Yavicoli (perfect sets); OpenAI (geometric), explained by Alex Iosevich and Yavicoli | Preprint (Dec 27, 2026); claimed (Oct 6, 2026). Neither is peer reviewed; the general conjecture is open | [[Erdos Similarity Conjecture\|Erdős Similarity Conjecture]] |
 | Schanuel's conjecture (so π + *e* and π*e* are transcendental) | OpenAI | Claimed (Dec 12, 2026); Lean statements independently checked by Andrew Sutherland (MIT). Not peer reviewed | [[Is Pi Plus e a Fraction\|Is π + e a Fraction?]] |
 | Planar systems with cubic formulas can have at least 25 limit cycles (record was 13) | Hebai Chen, Hongjin He, Man Jia | Preprint (Dec 10, 2026) | [[Hilbert Sixteenth Problem]] |
 | Invariant subspace problem on Hilbert space: **no**, some operator on ℓ² leaves no closed subspace alone | Claude (Anthropic); explained by [[Terence Tao]] | Claimed (Dec 2, 2026) with a five-page paper and a Lean proof; Tao's 35-page explanation and three follow-up preprints by other mathematicians within two weeks. Not peer reviewed | [[Invariant Subspace Problem]] |
@@ -49,6 +51,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - **Breakthrough Prize in Mathematics** (announced Apr 18, 2026): [[Frank Merle]], "for breakthroughs in nonlinear evolution equations, with regards to their stability, singularity formation, or resolution into solitons." Among the **New Horizons** prizes for early-career mathematicians, [[Hong Wang]] was cited for harmonic analysis, including the local smoothing, Furstenberg, and Kakeya conjectures. A **Maryam Mirzakhani New Frontiers Prize** went to Anna Skorobogatova (a Clay Research Fellow) for geometric measure theory.
 - **Bôcher Memorial Prize** (AMS, every 3 years, for analysis papers from the past six years). **2026:** Mihalis Dafermos (Princeton) and Jonathan Luk (Stanford), for the black-hole result above, and [[Semyon Dyatlov]] (MIT), for linking how geodesics (straightest paths) behave on a curved surface to how waves behave there. His cited papers include Dyatlov and Zahl's 2016 fractal uncertainty principle, which [[Alex Cohen]]'s result above extends. The 2023 round went to blow-up results, among them [[Frank Merle]]'s.
 - **Clay Research Awards** (announced Apr 14, 2026): Tuomas Orponen, Pablo Shmerkin, [[Hong Wang]], and Joshua Zahl, for harmonic-analysis work that proved the Furstenberg set conjecture in the plane and the Kakeya conjecture in 3D; and [[Yu Deng]] and Zaher Hani, for deriving the Boltzmann equation from hard spheres. (A third award, in topology, went to Burklund, Hahn, Levy, and Schlank.)
+- **Shaw Prize in Mathematical Sciences** (yearly; announced May 27, 2026): [[Camillo De Lellis]] (Institute for Advanced Study), for work on singularities in geometric measure theory and fluid dynamics, shared equally with Emmanuel Candès (Stanford), for information theory, signal processing, and statistics ([EMS news](https://euromathsoc.org/news/shaw-prize-in-mathematical-sciences-2026-awarded-to-emmanuel-candes-and-camillo-de-lellis-210)).
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
 - **EMS Prizes** (every 4 years, at the European Congress of Mathematics, for young researchers): the 2024 round (Seville) included analysts [[Cristiana De Filippis]] (elliptic regularity), Maria Colombo (fluid dynamics, optimal transport, kinetic theory), and Jacek Jendrej (soliton resolution for wave maps).
 - **Joseph L. Doob Prize** (AMS, for a single recent research book). **2026:** [[Semyon Dyatlov]] and Maciej Zworski, for *Mathematical Theory of Scattering Resonances* (AMS, 2019), [free as a PDF](https://math.mit.edu/~dyatlov/res/res_final.pdf) on Dyatlov's site.

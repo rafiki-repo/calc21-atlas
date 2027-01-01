@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-25
+updated: 2027-01-01
 last_checked: 2026-11-30
 tags: [history, rigor, continuity, differentiability, fractals]
 sources: [mathshistory.st-andrews.ac.uk (Weierstrass), quantamagazine.org (Jan 23, 2025), en.wikipedia.org (Weierstrass function), math.cmu.edu (Tice notes)]
@@ -47,6 +47,7 @@ Weierstrass taught at secondary schools until he was about 40, and later recalle
 
 ## Next stop
 
+- [[Do Fourier Series Converge]]: when adding up waves gives back the function, and when it fails
 - [[Calculus on Fractals]]: what calculus does when there is no tangent line
 - [[Riemann and the Integral]]: a monster from 1854 that jumps everywhere and still has an area
 - [[Cauchy and Bolzano]]: the first definitions of limit and continuity, 50 years earlier

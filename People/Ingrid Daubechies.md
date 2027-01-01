@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-27
+updated: 2027-01-01
 last_checked: 2026-12-27
 tags: [researcher, wavelets, harmonic-analysis, signal-processing, art-conservation]
 sources: [mathshistory.st-andrews.ac.uk, simonsfoundation.org, math.duke.edu, news.cgtn.com, yicaiglobal.com, nsf.gov, en.wikipedia.org]
@@ -45,6 +45,7 @@ Born in Houthalen, Belgium, in 1954. PhD in theoretical physics, Vrije Universit
 
 ## Next stop
 
+- [[Do Fourier Series Converge]]: how well the endless waves do on their own
 - [[Martin Hairer]]: borrowed the wavelet idea to make sense of impossible equations
 - [[CT Scans]]: another picture rebuilt from cleverly chosen integrals
 - [[Weierstrass Function]]: what you get when the wiggles never stop, at any scale

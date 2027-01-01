@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2027-01-01
+- **Fifteen years chasing the wrong answer.** New [[Stories]] note: [[Do Fourier Series Converge]]. Split a function into waves, add them back up, and do you get it back? Lennart Carleson tried to prove you don't, and in 1966 proved you (almost always) do. Includes a 2025 computer check and a brand-new preprint claiming a much shorter route.
+- **The pattern you can't avoid.** New [[Open Problems]] note: [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]. Any finite pattern hides somewhere in any set of positive length. Erdős bet that no infinite one does. Two new cases were claimed in late 2026; the full question is open.
+- **The fluid that moves by itself.** New [[People]] note: [[Camillo De Lellis]]. The 2026 Shaw laureate who turned Nash's trick for crumpling a sphere into a recipe for impossible-looking fluids.
+- **Also:** [[Research Watch]] adds two results and the Shaw Prize. The [[Glossary]] adds *almost everywhere* and *convex integration*. New Trail 35 in [[Rabbit Holes]], "Almost everywhere."
 
 ## 2026-12-31
 - **The big book of answers.** New [[Resources]] note: [[Integral Tables]]. A 1938 jobs program that hired 450 clerks to compute by hand, a slip by Cauchy that went uncaught for about 185 years, and a printed misprint to test yourself on.

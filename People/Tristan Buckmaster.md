@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-03
+updated: 2027-01-01
 last_checked: 2026-11-21
 tags: [researcher, pde, fluids, blow-up, ai]
 sources: [cims.nyu.edu, mis.mpg.de, claymath.org, quantamagazine.org, deepmind.google]
@@ -38,6 +38,7 @@ Studied in Australia (Monash, ANU), then Bonn and Leipzig. He was a Courant Inst
 
 ## Next stop
 
+- [[Camillo De Lellis]]: who brought convex integration to fluids
 - [[Javier Gomez-Serrano]]: his partner on the neural-network blow-up hunt
 - [[Levent Alpoge]]: his partner on the forced Euler claim
 - [[Navier-Stokes Smoothness Problem]]: the prize problem this all circles

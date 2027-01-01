@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-12-25
+updated: 2027-01-01
 last_checked: 2026-12-25
 tags: [history, rigor, integral, fourier-series, 19th-century]
 sources: ["arXiv 1710.03982 and 2611.37422 (Papadopoulos)", "zenodo.org (H. J. S. Smith 1875)", mathshistory.st-andrews.ac.uk (Riemann), en.wikipedia.org (Riemann integral)]
@@ -60,6 +60,7 @@ September 17, 2026 was Riemann's 200th birthday. The same man's 1859 question ab
 
 ## Next stop
 
+- [[Do Fourier Series Converge]]: the question behind his 1854 essay, finally answered in 1966
 - [[Weierstrass Function]]: the next monster, with a slope nowhere
 - [[Cauchy and Bolzano]]: the definition Riemann loosened
 - [[Fundamental Theorem of Calculus]]: why areas and slopes are linked at all

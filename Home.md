@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Calc21 Atlas
@@ -142,6 +142,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Whose calculus homework marks itself for free?** → [[Free Homework Systems]]
 - **Which country squeezes 26 calculus topics into one semester of high school?** → [[Calculus Around the World]]
 - **Where does a soap film let go of a ball? Nobody can write the edge down, but someone proved things about it.** → [[Luis Caffarelli]]
+- **Break a function into waves and add them back up. Do you get it back? One man spent 15 years, on and off, trying to show you don't.** → [[Do Fourier Series Converge]]
+- **Which patterns turn up in every cloud of dust, however it is scattered?** → [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]
+- **Can a still fluid start swirling with nothing pushing it? On paper, yes.** → [[Camillo De Lellis]]
 
 ---
 

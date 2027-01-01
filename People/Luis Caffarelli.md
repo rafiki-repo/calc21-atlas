@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 last_checked: 2026-12-31
 tags: [researcher, pde, free-boundary, regularity, abel-prize]
 sources: [abelprize.no, mathshistory.st-andrews.ac.uk, en.wikipedia.org]
@@ -34,6 +34,7 @@ Nirenberg's summary: "Fantastic intuition, just remarkable."
 
 ## Next stop
 
+- [[Camillo De Lellis]]: singular points again, in soap films and in fluids
 - [[Alessio Figalli]]: took the melting-ice version further, 44 years later
 - [[Navier-Stokes Smoothness Problem]]: where the 2026 claims stand
 - [[Cristiana De Filippis]]: smoothness for uneven materials

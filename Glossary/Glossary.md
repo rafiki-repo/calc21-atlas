@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 sources: unverified-seed
 ---
 
@@ -15,6 +15,9 @@ Plain-language definitions. Link to a term from any note with `[[Glossary#Term]]
 
 ### Accumulation function
 A function that gives the running total of a quantity, such as the area under a rate curve from a fixed start up to *x*. The [[Fundamental Theorem of Calculus]] says its derivative is the rate you started with. [[David Bressoud]] argues that accumulation, not limits, is the historical starting point of calculus.
+
+### Almost everywhere
+True at every point except for a set of total length zero. Such a set can still be infinite: the fractions, for example. See [[Do Fourier Series Converge]].
 
 ### Antiderivative
 A function whose derivative is the one you started with. Not unique: adding a constant gives another. See [[Fundamental Theorem of Calculus]].
@@ -64,6 +67,9 @@ A function is continuous if you can draw its graph without lifting your pencil: 
 
 ### Convergence
 A sequence or series *converges* if it settles toward a single finite value. If it doesn't, it *diverges*. See [[Basel Problem]].
+
+### Convex integration
+A way to build rough solutions of an equation: start with something that falls short, then add finer and finer ripples until, in the limit, the equation holds. It grew out of Nash's 1954 work on crumpled surfaces, and it now builds strange fluid flows. See [[Camillo De Lellis]].
 
 ### Convolution
 A way of blending two functions by sliding one across the other and adding up the overlap, a kind of moving average. It explains why the [[Borwein Integrals]] pattern breaks.
@@ -150,7 +156,7 @@ A proof written in a precise language in which software can check every step. Se
 Breaking a complicated signal or function into a sum of simple waves (sines and cosines), then studying it piece by piece. The wider field is called *harmonic analysis*. See [[Kakeya Conjecture]].
 
 ### Fourier series
-Writing a periodic function as an infinite sum of sines and cosines. Whether that sum actually adds back up to the function, point by point, was a 150-year puzzle that Carleson settled in 1966 ("almost everywhere"). See [[Proof Assistants and Lean]].
+Writing a periodic function as an infinite sum of sines and cosines. Whether that sum actually adds back up to the function, point by point, was a 150-year puzzle that Carleson settled in 1966 ("almost everywhere"). See [[Do Fourier Series Converge]].
 
 ### Fractional derivative
 A derivative of non-whole order, such as a half derivative: do it twice and you get the ordinary derivative. Unlike the ordinary kind, it depends on the function's whole history back to a starting point. See [[Fractional Calculus]].
@@ -387,4 +393,4 @@ The [[Glossary#Partial differential equation (PDE)|PDE]] for things that ripple:
 A short wiggle that dies out, stretched and shifted to build up a signal. Unlike the endless sines of [[Glossary#Fourier analysis|Fourier analysis]], wavelets can zoom in on a sudden edge. Used in the JPEG 2000 image standard. See [[Ingrid Daubechies]].
 
 ### Weak solution
-A looser kind of solution to a differential equation. It only has to satisfy the equation "on average" (after integrating against test functions), so it may have kinks or jumps where derivatives do not exist. Weak solutions of fluid equations can be strangely non-unique; see [[Tristan Buckmaster]].
+A looser kind of solution to a differential equation. It only has to satisfy the equation "on average" (after integrating against test functions), so it may have kinks or jumps where derivatives do not exist. Weak solutions of fluid equations can be strangely non-unique; see [[Camillo De Lellis]] and [[Tristan Buckmaster]].

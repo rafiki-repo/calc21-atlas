@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Rabbit Holes
@@ -216,11 +216,12 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 ## Trail 20: Where waves go
 
 1. [[Glossary#Fourier analysis|Fourier analysis]]: every signal is a sum of simple waves
-2. [[Glossary#Uncertainty principle|Uncertainty principle]]: squeeze a wave in space and its frequencies spread out
-3. [[Semyon Dyatlov]]: the fractal version, and why a wave can't stay trapped where a pinball can
-4. [[Alex Cohen]]: the same principle in every dimension, from a PhD thesis
-5. [[Local Smoothing Conjecture]]: how much smoother a wave gets over time, and an AI's claim to know
-6. [[Kakeya Conjecture]]: the needle-turning question at the bottom of the tower
+2. [[Do Fourier Series Converge]]: but does the sum give the signal back?
+3. [[Glossary#Uncertainty principle|Uncertainty principle]]: squeeze a wave in space and its frequencies spread out
+4. [[Semyon Dyatlov]]: the fractal version, and why a wave can't stay trapped where a pinball can
+5. [[Alex Cohen]]: the same principle in every dimension, from a PhD thesis
+6. [[Local Smoothing Conjecture]]: how much smoother a wave gets over time, and an AI's claim to know
+7. [[Kakeya Conjecture]]: the needle-turning question at the bottom of the tower
 
 ---
 
@@ -350,7 +351,16 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 5. [[SIR Epidemic Model]]: the other door: one differential equation, one epidemic
 6. [[Stochastic Calculus]]: and what comes after that, when the path is random
 
+## Trail 35: Almost everywhere
+
+1. [[Glossary#Almost everywhere|Almost everywhere]]: true except on a set of length zero, which is not the same as "always"
+2. [[Riemann and the Integral]]: a function that jumps in every interval and still has an area
+3. [[Do Fourier Series Converge]]: the 1966 theorem that made these two words famous
+4. [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]: what a set of positive length can and can't avoid
+5. [[Kakeya Conjecture]]: needles in every direction, in a set of zero area
+6. [[Alessio Figalli]]: melting ice, smooth at almost every instant
+
 ## Trails we want to build
 
-- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Luis Caffarelli]], [[Martin Hairer]], [[Burkard Polster]]; see also Trails 12 and 17)
+- **Who's who now:** today's voices in analysis and in explaining calculus (started: [[Grant Sanderson]], [[Gilbert Strang]], [[Trefor Bazett]], [[Ben Orlin]], [[David Bressoud]], [[Terence Tao]], [[Javier Gomez-Serrano]], [[Cristiana De Filippis]], [[Ching-Yao Lai]], [[Frank Merle]], [[Semyon Dyatlov]], [[Alex Cohen]], [[Deborah Hughes Hallett]], [[Robert Ghrist]], [[Ingrid Daubechies]], [[Alessio Figalli]], [[Luis Caffarelli]], [[Camillo De Lellis]], [[Martin Hairer]], [[Burkard Polster]]; see also Trails 12 and 17)
 - **The rigor revolution, part 2:** [[Riemann and the Integral]], Seidel and Stokes on uniform convergence (a line in [[Cauchy and Bolzano]]), and more 19th-century "monsters" ([[Space-Filling Curves]] joined Trail 10)

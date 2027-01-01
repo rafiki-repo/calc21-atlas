@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # People
@@ -27,6 +27,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - Bernhard Riemann (1826-1866): the integral in today's textbooks (1854), and the 1859 question about primes. See [[Riemann and the Integral]] and [[Riemann Hypothesis]]
 - Karl Weierstrass (1815-1897): rigorous foundations for analysis, and the 1872 continuous, nowhere-differentiable function. See [[Weierstrass Function]]
 - [[Kiyosi Ito|Kiyosi Itô]] (1915–2008): founder of stochastic calculus, first Gauss Prize winner (2006)
+- Lennart Carleson (born 1928): proved in 1966 that Fourier series converge almost everywhere; 2006 Abel Prize. See [[Do Fourier Series Converge]]
 - Abraham Robinson: made infinitesimals rigorous in the 1960s. See [[Nonstandard Analysis]]
 - F. H. Jackson (1870–1960): Navy chaplain and parish priest who built much of q-calculus. See [[Quantum Calculus]]
 - Terry Lyons (Oxford): created rough path theory in the 1990s; now works on signature methods for data. See [[Rough Paths]]
@@ -51,6 +52,7 @@ Each person note says **what they contributed or are known for**, with sources, 
 - [[Semyon Dyatlov]]: MIT analyst linking chaotic paths and waves; the fractal uncertainty principle (2016); 2026 Bôcher and Doob Prizes
 - [[Ingrid Daubechies]]: Duke mathematician who built the wavelets behind JPEG 2000; 2026 World Laureates Foundation Prize
 - [[Luis Caffarelli]]: UT Austin analyst of free boundaries (melting ice, soap films on obstacles); 2023 Abel Prize
+- [[Camillo De Lellis]]: Institute for Advanced Study analyst of wild fluid flows and flawed soap films; 2026 Shaw Prize (shared)
 - [[Alessio Figalli]]: ETH analyst of optimal transport and melting ice; 2018 Fields Medalist
 - [[Martin Hairer]]: EPFL and Imperial analyst who made sense of equations driven by noise (2014 Fields Medal), and a leading voice on AI in mathematics
 - Maria Colombo (EPFL): holds the chair of analysis, calculus of variations, and PDEs. With Dallas Albritton and Elia Brué she showed that Leray's weak solutions of the *forced* Navier-Stokes equations need not be unique (*Annals of Mathematics*, 2022). 2024 EMS Prize ([EPFL news](https://actu.epfl.ch/news/maria-colombo-awarded-ems-prize)). See [[Navier-Stokes Smoothness Problem]]

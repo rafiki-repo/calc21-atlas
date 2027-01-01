@@ -1,7 +1,7 @@
 ---
 type: open-problem
 status: draft
-updated: 2026-12-28
+updated: 2027-01-01
 last_checked: 2026-12-26
 aliases: ["Square peg problem", "Toeplitz conjecture"]
 tags: [geometry, curves, continuity, integrals, limits]
@@ -53,6 +53,7 @@ The squares might **shrink to a point** on the way. Then the limit gives you fou
 
 ## Next stop
 
+- [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]: which patterns can a set of points never avoid?
 - [[Moving Sofa Problem]]: another shape puzzle you can explain in one sentence
 - [[Weierstrass Function]]: the kind of roughness that causes the trouble
 - [[Space-Filling Curves]]: how strange "merely continuous" can get

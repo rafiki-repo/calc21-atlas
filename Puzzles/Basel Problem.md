@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: solid
-updated: 2026-11-20
+updated: 2027-01-01
 last_checked: 2026-11-15
 tags: [series, euler, zeta]
 sources: [en.wikipedia.org, 3blue1brown.com]
@@ -32,6 +32,7 @@ What is the sum of the reciprocals of the perfect squares, 1/n² for n = 1, 2, 3
 
 ## Next stop
 
+- [[Do Fourier Series Converge]]: the theory behind sums like this one, and its 150-year loose end
 - [[Irrationality of Zeta Values]]: what happens with cubes and fifth powers instead of squares
 - [[Riemann Hypothesis]]: the most famous question about the same function
 - [[MIT Integration Bee]]: where π² keeps turning up in answers
