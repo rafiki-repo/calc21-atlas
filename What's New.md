@@ -1,12 +1,18 @@
 ---
 type: changelog
 status: draft
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # What's New
 
 Latest additions and changes to the Atlas, newest first. Back to [[Home]].
+
+## 2027-01-02
+- **Infinity, minus the 9s.** New [[Puzzles]] note: [[Kempner Series]]. 1 + 1/2 + 1/3 + ... grows forever. Cross out every term containing a 9 and it stops at 22.92. Includes a proof you can do with a geometric series.
+- **The ball doesn't matter.** New note: [[Napkin Ring Problem]]. Drill a 6-inch-long hole through any ball, grapefruit or planet, and the same amount is left.
+- **π from a dropped needle.** New note: [[Buffons Needle|Buffon's Needle]]. One easy integral, a shortcut with noodles, a legend that seems to be wrong, and a 1901 result that looks too good to be true.
+- **Also:** [[Putnam Competition]] adds a 2026 integral problem with a sketch proof. The [[Glossary]] adds *geometric probability*. New Trail 36 in [[Rabbit Holes]], "π where nobody ordered it," and new stops on Trails 2 and 22.
 
 ## 2027-01-01
 - **Fifteen years chasing the wrong answer.** New [[Stories]] note: [[Do Fourier Series Converge]]. Split a function into waves, add them back up, and do you get it back? Lennart Carleson tried to prove you don't, and in 1966 proved you (almost always) do. Includes a 2025 computer check and a brand-new preprint claiming a much shorter route.

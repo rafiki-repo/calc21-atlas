@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Rabbit Holes
@@ -25,9 +25,10 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 3. [[Is Pi Plus e a Fraction|Is π + e a Fraction?]] — a sum of just two terms, and it was still too hard until (maybe) December 2026
 4. [[Sophomores Dream|Sophomore's Dream]] — an integral equals 1 + 1/2² + 1/3³ + ..., and the joke name says it shouldn't
 5. [[Block Stacking Problem]] — the harmonic series diverges, so a pile of books can lean out forever
-6. [[Gabriels Horn|Gabriel's Horn]] — 1/x² converges, 1/x doesn't, and a horn ends up with finite volume and infinite skin
-7. [[Glossary]] — "series" and "convergence" in plain words
-8. [[Puzzles]] — more mathematical mischief of this kind
+6. [[Kempner Series]] — strike out the 9s, and the same series suddenly converges
+7. [[Gabriels Horn|Gabriel's Horn]] — 1/x² converges, 1/x doesn't, and a horn ends up with finite volume and infinite skin
+8. [[Glossary]] — "series" and "convergence" in plain words
+9. [[Puzzles]] — more mathematical mischief of this kind
 
 ## Trail 3: The edge of what's known
 
@@ -239,11 +240,12 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 ## Trail 22: Word problems with a twist
 
 1. [[Snowplow Problem]]: "not enough information," except there is, and the golden ratio falls out
-2. [[Ant on a Rubber Rope]]: the rope wins every second and still loses the race
-3. [[Block Stacking Problem]]: the same slow-growing series, built out of books
-4. [[Gabriels Horn|Gabriel's Horn]]: a horn you can fill but never paint
-5. [[Pursuit Curves]]: four mice, one square, infinitely many turns, and an answer of exactly 1
-6. [[International Mathematics Competition]]: where puzzles like these become a five-hour exam
+2. [[Napkin Ring Problem]]: "not enough information" again, and again there is
+3. [[Ant on a Rubber Rope]]: the rope wins every second and still loses the race
+4. [[Block Stacking Problem]]: the same slow-growing series, built out of books
+5. [[Gabriels Horn|Gabriel's Horn]]: a horn you can fill but never paint
+6. [[Pursuit Curves]]: four mice, one square, infinitely many turns, and an answer of exactly 1
+7. [[International Mathematics Competition]]: where puzzles like these become a five-hour exam
 
 ## Trail 23: The body, by calculus
 
@@ -359,6 +361,16 @@ Guided trails through the Atlas. Pick one and just keep clicking. Each trail cro
 4. [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]: what a set of positive length can and can't avoid
 5. [[Kakeya Conjecture]]: needles in every direction, in a set of zero area
 6. [[Alessio Figalli]]: melting ice, smooth at almost every instant
+
+## Trail 36: π where nobody ordered it
+
+1. [[Buffons Needle|Buffon's Needle]]: drop a needle, count the crossings
+2. [[Basel Problem]]: add up 1/*n*² and get π²/6
+3. [[Gaussian Integral]]: the area under the bell curve is √π
+4. [[Borwein Integrals]]: seven integrals give π/2, and the eighth doesn't
+5. [[Kerala School]]: π as an endless sum, centuries before Leibniz
+6. [[Flint Hills Series]]: how 355/113 nearly derails a sum
+7. [[Is Pi Plus e a Fraction|Is π + e a Fraction?]]: and what we still argue about
 
 ## Trails we want to build
 

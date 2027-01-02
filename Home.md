@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Calc21 Atlas
@@ -145,6 +145,9 @@ Calculus is **two ideas and one surprise**. The first idea: you can measure *how
 - **Break a function into waves and add them back up. Do you get it back? One man spent 15 years, on and off, trying to show you don't.** → [[Do Fourier Series Converge]]
 - **Which patterns turn up in every cloud of dust, however it is scattered?** → [[Erdos Similarity Conjecture|Erdős Similarity Conjecture]]
 - **Can a still fluid start swirling with nothing pushing it? On paper, yes.** → [[Camillo De Lellis]]
+- **Cross out every term with a 9 in it, and an infinite sum shrinks to less than 23. Why?** → [[Kempner Series]]
+- **A 6-inch-long hole goes through the middle of a ball. How much is left? (No, you don't need the ball's size.)** → [[Napkin Ring Problem]]
+- **Why does dropping needles on a striped floor give you π, and whose result was too good to be true?** → [[Buffons Needle|Buffon's Needle]]
 
 ---
 

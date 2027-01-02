@@ -1,8 +1,8 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-21
-last_checked: 2026-12-09
+updated: 2027-01-02
+last_checked: 2027-01-02
 tags: [competition, proofs, ai]
 sources: [kskedlaya.org, news.mit.edu, matharena.ai, math.gatech.edu, math.toronto.edu]
 ---
@@ -19,7 +19,7 @@ The **William Lowell Putnam Mathematical Competition** is run by the Mathematica
 
 The **87th Putnam was held on Saturday, Dec 5, 2026**, in a new format: **four 90-minute sessions of three problems each**, labeled A to D, replacing the two 3-hour sessions. The posted problem set has exactly that shape. Georgia Tech reports that the MAA says the changes were made "in anticipation of challenges posed by AI to competition security." The MAA's own page could not be fetched (403), so that wording comes from university pages (Georgia Tech, Toronto).
 
-**The problems are out.** Kiran Kedlaya's archive posted the 2026 problems and unofficial solutions (by Manjul Bhargava, Kedlaya, and Lenny Ng) within days. Winners and scores are not announced yet. Calculus shows up in at least two: **A3** bounds an integral of *f*(*x*)*e*^(−*x*), and **D1** (below) hides a telescoping series in a picture.
+**The problems are out.** Kiran Kedlaya's archive posted the 2026 problems and unofficial solutions (by Manjul Bhargava, Kedlaya, and Lenny Ng) within days. Winners and scores were not announced as of 2027-01-02. Calculus shows up in at least two, both below: **A3** bounds an integral, and **D1** hides a telescoping series in a picture.
 
 ## The 86th Putnam (Dec 6, 2025)
 
@@ -39,6 +39,17 @@ The **87th Putnam was held on Saturday, Dec 5, 2026**, in a new format: **four 9
 <details><summary>Answer</summary>
 
 The sum is **1**. Let *tₙ* be the total width of the first *n* squares. The corner of square *n* is at (*tₙ*, *sₙ*), so *tₙ* = 1/*sₙ*. Each term then becomes 1/*tᵢ* − 1/*tᵢ₊₁*, the series telescopes to 1 − 1/*tₙ₊₁*, and *tₙ* grows without bound. Full solutions: [2026 solutions PDF](https://kskedlaya.org/putnam-archive/2026s.pdf) (unofficial).
+</details>
+
+## Try a harder one: 2026, problem A3
+
+> A continuous function *f* takes no negative values, and *f*(*x*) + *f*(*y*) + *f*(*x* + *y*) ≤ 1 for all *x*, *y* ≥ 0. Prove that ∫₀^∞ *f*(*x*)*e*^(−*x*) d*x* ≤ 1/3.
+
+(Lightly reworded. The constant function *f* = 1/3 hits the bound exactly.)
+
+<details><summary>Sketch</summary>
+
+Call the integral *A*. Multiply the inequality by *e*^(−*y*) and integrate over *y*: *f*(*x*) + *A* + *e*^*x* ∫ₓ^∞ *f*(*t*)*e*^(−*t*) d*t* ≤ 1. Now write *F*(*x*) = ∫₀^*x* *f*(*t*)*e*^(−*t*) d*t* and divide by *e*^(2*x*). The left side becomes *Ae*^(−2*x*) + *Ae*^(−*x*) + (*F*(*x*)*e*^(−*x*))′, and the right side is *e*^(−2*x*). Integrate once more from 0 to ∞: *A*/2 + *A* + 0 ≤ 1/2, so *A* ≤ 1/3. This is the first solution in the [2026 solutions PDF](https://kskedlaya.org/putnam-archive/2026s.pdf) (unofficial).
 </details>
 
 ## Try another: 2025, problem A2

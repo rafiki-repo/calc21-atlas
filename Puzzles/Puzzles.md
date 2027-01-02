@@ -1,7 +1,7 @@
 ---
 type: hub
 status: draft
-updated: 2026-12-30
+updated: 2027-01-02
 ---
 
 # Puzzles
@@ -18,7 +18,10 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 - [[Gabriels Horn|Gabriel's Horn]]: finite volume, infinite surface, and a 1640s argument about paint
 - [[Block Stacking Problem]]: books leaning off a table edge, the harmonic series, and a 2009 twist
 - [[Ant on a Rubber Rope]]: the rope outruns the ant 100,000 to one, and the ant still arrives
+- [[Kempner Series]]: cross out every 9 in the harmonic series, and infinity shrinks to 22.92
 - [[Snowplow Problem]]: 2 miles, then 1 mile; when did the snow start? (Answer: the golden ratio decides)
+- [[Napkin Ring Problem]]: a 6-inch-long hole through a ball of unknown size, and a definite answer anyway
+- [[Buffons Needle|Buffon's Needle]]: drop a needle on a striped floor and π appears
 - [[Brachistochrone]]: the fastest slide between two points is not the straight one (a 1696 dare to Europe)
 - [[Pursuit Curves]]: four mice chase each other round a square, spiral forever, and run exactly one side
 - [[Wobbly Table]]: turn it instead of wedging it; the intermediate value theorem does the rest
@@ -35,4 +38,4 @@ Famous integrals, series, and problems to play with, plus the competitions that 
 
 ## Still to map
 
-More classic "trick" integrals, recreational series, olympiad-style calculus problems, and word problems with a differential equation inside.
+More classic "trick" integrals, olympiad-style calculus problems, and word problems with a differential equation inside.

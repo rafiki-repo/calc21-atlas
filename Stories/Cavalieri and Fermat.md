@@ -1,7 +1,7 @@
 ---
 type: story
 status: draft
-updated: 2026-11-30
+updated: 2027-01-02
 last_checked: 2026-11-30
 tags: [history, integration, derivatives, 17th-century, indivisibles]
 sources: [mathshistory.st-andrews.ac.uk (Cavalieri, Fermat, The rise of calculus), en.wikipedia.org (Adequality)]
@@ -46,4 +46,5 @@ Close, but not quite. Each had one half: Cavalieri the integral, Fermat the deri
 - [[Ibn al-Haytham]]: the same slicing idea, 600 years earlier
 - [[Newton vs Leibniz]]: who joined the two halves, and the fight over credit
 - [[Weierstrass Function]]: the 19th century finally makes "infinitely thin" rigorous, and finds monsters
+- [[Napkin Ring Problem]]: Cavalieri's principle as a party trick
 - [[Stories]]

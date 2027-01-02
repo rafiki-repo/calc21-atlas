@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-updated: 2027-01-01
+updated: 2027-01-02
 last_checked: 2027-01-01
 tags: [research, prizes, analysis, pde]
 sources: [github.com/anthropics/formal-math, chinadailyhk.com, euromathsoc.org, annals.math.princeton.edu, terrytao.wordpress.com, simonsfoundation.org, arxiv.org, plus.maths.org, scientificamerican.com, ias.edu, claymath.org, kingfaisalprize.org, quantamagazine.org, leanprover-community.github.io, breakthroughprize.org, math.princeton.edu, mathematics.stanford.edu]
@@ -55,7 +55,7 @@ Status labels: **published** (refereed journal), **preprint** (arXiv, not yet re
 - **King Faisal Prize in Science, Mathematics** (Jan 2026): [[Carlos Kenig]], "for his contributions to the theory of nonlinear partial differential equations."
 - **EMS Prizes** (every 4 years, at the European Congress of Mathematics, for young researchers): the 2024 round (Seville) included analysts [[Cristiana De Filippis]] (elliptic regularity), Maria Colombo (fluid dynamics, optimal transport, kinetic theory), and Jacek Jendrej (soliton resolution for wave maps).
 - **Joseph L. Doob Prize** (AMS, for a single recent research book). **2026:** [[Semyon Dyatlov]] and Maciej Zworski, for *Mathematical Theory of Scattering Resonances* (AMS, 2019), [free as a PDF](https://math.mit.edu/~dyatlov/res/res_final.pdf) on Dyatlov's site.
-- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; the IAS prize page, as quoted in web search results on 2026-12-22, now lists "No prize awarded" for 2026. (The page itself would not open for us, and we found no reason given.) The 2025 winners were Vesselin Dimitrov and [[Hong Wang]].
+- **Salem Prize** (yearly, IAS): for young researchers in analysis. The 2026 cycle took nominations until September 1, 2026; the IAS prize page, as quoted in web search results on 2026-12-22 and again on 2027-01-02, lists "No prize awarded" for 2026. (The page itself would not open for us, and we found no reason given.) The 2025 winners were Vesselin Dimitrov and [[Hong Wang]].
 - **Pan Prize** (new in 2026, honoring the Chinese number theorist Pan Chengdong): first awarded to Peter Sarnak (Princeton), whose work on zeta functions and automorphic forms sits where analysis meets number theory, at a ceremony in Jinan on Nov 25, 2026 (Xinhua via *China Daily*).
 - **World Laureates Foundation Prize** in computer science or mathematics. **2026:** [[Ingrid Daubechies]] (Duke), for applied harmonic analysis, wavelets, and image compression ([announced Sep 10](https://news.cgtn.com/news/2026-09-12/China-unveils-winners-of-prize-for-global-scientists-1QnnvJQbSg0/p.html)). She also received the 2026 Erwin Schrödinger Institute Medal.
 - **Abel Prize** (yearly): 2026 went to Gerd Faltings for arithmetic geometry, outside calculus' orbit.

@@ -1,7 +1,7 @@
 ---
 type: person
 status: draft
-updated: 2026-12-28
+updated: 2027-01-02
 last_checked: 2026-12-28
 tags: [educator, popularizer, video, geometry, history]
 sources: [en.wikipedia.org, rhed.amsi.org.au, thetvdb.com, hackaday.com, arxiv.org]
@@ -24,7 +24,7 @@ sources: [en.wikipedia.org, rhed.amsi.org.au, thetvdb.com, hackaday.com, arxiv.o
 | **Why is calculus so ... EASY?** (Jul 2022, 39 min) | The basics from a car on a highway, on to the rules and the derivatives and integrals of trig functions and logs. It credits [[Calculus Made Easy]] |
 | **Why don't they teach Newton's calculus of "What comes next?"** (Oct 2021, 47 min) | [[Discrete Calculus]]: differences instead of derivatives, and a formula that predicts the next term of a sequence |
 | **Powell's Pi Paradox** (May 2023) | Why cutting off the Leibniz series for π leaves eerily correct digits, explained with Madhava's work. See [[Kerala School]] |
-| **700 years of secrets of the Sum of Sums** (Nov 2020) | The harmonic series, which also runs the [[Block Stacking Problem]] |
+| **700 years of secrets of the Sum of Sums** (Nov 2020) | The harmonic series, which also runs the [[Block Stacking Problem]]. One chapter covers the [[Kempner Series]] (per Robert Baillie) |
 | **Numberphile v. Math** (Jan 2018) | What "1 + 2 + 3 + ... = −1/12" does and doesn't mean |
 
 *Titles, dates, and topics are from TheTVDB's episode list and a Hackaday review. We have not watched the videos for this note.*

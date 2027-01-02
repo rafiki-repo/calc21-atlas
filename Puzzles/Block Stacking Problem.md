@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-28
+updated: 2027-01-02
 last_checked: 2026-12-09
 tags: [series, harmonic-series, physics, recreational]
 sources: [en.wikipedia.org, arxiv.org, microsoft.com]
@@ -61,4 +61,5 @@ Yes. Put one block on the table, sticking out. Set two blocks side by side on to
 - [[Ant on a Rubber Rope]]: the harmonic series again, this time racing a stretching rope
 - [[Putnam Competition]]: more problems where a series hides inside a picture
 - [[Wobbly Table]]: the other table problem, solved by turning
+- [[Kempner Series]]: delete every 9 and the harmonic series converges
 - [[Puzzles]]

@@ -1,7 +1,7 @@
 ---
 type: puzzle
 status: draft
-updated: 2026-12-30
+updated: 2027-01-02
 last_checked: 2026-11-28
 tags: [integrals, multivariable, probability, history]
 sources: [kconrad.math.uconn.edu]
@@ -44,4 +44,5 @@ It is the normalizing constant of the **normal distribution**, the bell curve of
 - [[Feynman Integration Trick]]: Conrad's third and fourth proofs use it
 - [[Basel Problem]]: another place π turns up where nobody ordered it
 - [[Diffusion Models]]: Gaussian noise, put to work in AI image generators
+- [[Buffons Needle|Buffon's Needle]]: π from a dropped needle
 - [[Puzzles]]

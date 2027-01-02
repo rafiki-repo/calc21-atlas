@@ -1,7 +1,7 @@
 ---
 type: glossary
 status: draft
-updated: 2027-01-01
+updated: 2027-01-02
 sources: unverified-seed
 ---
 
@@ -51,7 +51,7 @@ In general relativity, a boundary inside some black holes past which Einstein's 
 A sequence whose terms get, and stay, as close to each other as you like. In the real numbers, every such sequence converges. Bolzano described the idea in 1817, Cauchy in 1821; see [[Cauchy and Bolzano]].
 
 ### Cavalieri's principle
-If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]].
+If two solids have the same height and every matching horizontal slice has the same area, they have the same volume (and likewise for areas, with lines). Named for Bonaventura Cavalieri (1635); see [[Cavalieri and Fermat]], and the [[Napkin Ring Problem]] for a surprise it explains.
 
 ### Chain rule
 The rule for differentiating a function inside another function: multiply the rates of change of each link in the chain. It is the engine of neural-network training; see [[Backpropagation and the Chain Rule]].
@@ -166,6 +166,9 @@ An edge whose position is part of the unknown, such as the surface of melting ic
 
 ## G
 
+### Geometric probability
+Probability found by comparing lengths, areas, or volumes instead of counting cases. The chance of landing in a region is its share of the whole, so integrals do the work. See [[Buffons Needle|Buffon's Needle]].
+
 ### Geodesic
 The straightest possible path on a curved surface or space, like a great circle on a globe. How geodesics spread apart or bunch together shapes how waves behave on that surface. See [[Research Watch]] (Dyatlov's 2026 Bôcher Prize).
 
@@ -184,7 +187,7 @@ The line integral of a [[#Vector field|vector field]] around a closed curve equa
 ## H
 
 ### Harmonic series
-The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]], the [[Ant on a Rubber Rope]], and the infinite surface of [[Gabriels Horn|Gabriel's Horn]].
+The sum 1 + 1/2 + 1/3 + 1/4 + ..., which grows without bound, though only about as fast as the natural logarithm. Its slow divergence powers the [[Block Stacking Problem]], the [[Ant on a Rubber Rope]], and the infinite surface of [[Gabriels Horn|Gabriel's Horn]]. Remove every term containing a 9 and it converges: see [[Kempner Series]].
 
 ### Hausdorff dimension
 A way to give a size-exponent to irregular sets such as fractals: a line has dimension 1, a plane 2, and some fractals land in between. The Sierpinski gasket's is about 1.585. See [[Kakeya Conjecture]] and [[Calculus on Fractals]].
